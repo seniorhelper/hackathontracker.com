@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:super{set} Hackathon: Making Agents Reliable in the Enterprise
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:super-set-hackathon-making-agents-reliable-in-the-enterprise-1u5y1@hack
+ athontracker.com
+DTSTAMP:20261204T205113Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Deadline: super{set} Hackathon: Making Agents Reliable in the Enter
+ prise
+DESCRIPTION:San Francisco\nOfficial page: https://superset-reliable-enterpr
+ ise.devpost.com/\nCheck the official rules for the exact closing time and 
+ time zone.\nDetails: https://hackathontracker.com/hackathons/super-set-hac
+ kathon-making-agents-reliable-in-the-enterprise-1u5y1/
+URL:https://superset-reliable-enterprise.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: super{set} Hackathon: Making Agents Reliable in th
+ e Enterprise
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

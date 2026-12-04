@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Unscripted '26
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:unscripted-26-mrdqe@hackathontracker.com
+DTSTAMP:20261204T205114Z
+DTSTART:20261215T103000Z
+DTEND:20261215T113000Z
+SUMMARY:Deadline: Unscripted '26
+DESCRIPTION:Chennai\, Tamil Nadu\, India\nCloses Dec 15\, 2026\, 11:30 AM U
+ TC\nOfficial page: https://unstop.com/hackathons/fourth-wall27-vellore-ins
+ titute-of-technology-vit-chennai-1823779\nCheck the official rules for the
+  exact closing time and time zone.\nDetails: https://hackathontracker.com/
+ hackathons/unscripted-26-mrdqe/
+URL:https://unstop.com/hackathons/fourth-wall27-vellore-institute-of-techno
+ logy-vit-chennai-1823779
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Unscripted '26
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

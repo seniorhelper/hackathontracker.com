@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PromptWarsXSyntaxSquad
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:promptwarsxsyntaxsquad-1osgd@hackathontracker.com
+DTSTAMP:20261204T205113Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Deadline: PromptWarsXSyntaxSquad
+DESCRIPTION:₹ 30\,000\nOnline\nOfficial page: https://promptwarsxsyntaxsq
+ uad.devpost.com/\nCheck the official rules for the exact closing time and 
+ time zone.\nDetails: https://hackathontracker.com/hackathons/promptwarsxsy
+ ntaxsquad-1osgd/
+URL:https://promptwarsxsyntaxsquad.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: PromptWarsXSyntaxSquad
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

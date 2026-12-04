@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aurelion 2.0 International AI Innovation Camp and Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:aurelion-2-0-international-ai-innovation-camp-and-hackathon-x91s0@hacka
+ thontracker.com
+DTSTAMP:20261204T205113Z
+DTSTART:20270209T173000Z
+DTEND:20270209T183000Z
+SUMMARY:Deadline: Aurelion 2.0 International AI Innovation Camp and Hackath
+ on
+DESCRIPTION:Coimbatore\, Tamil Nadu\, India\nCloses Feb 9\, 2027\, 6:30 PM 
+ UTC\nOfficial page: https://unstop.com/hackathons/aurelion-20-internationa
+ l-ai-innovation-camp-and-hackathon-karunya-institute-of-technology-and-sci
+ ences-kits--1839104\nCheck the official rules for the exact closing time a
+ nd time zone.\nDetails: https://hackathontracker.com/hackathons/aurelion-2
+ -0-international-ai-innovation-camp-and-hackathon-x91s0/
+URL:https://unstop.com/hackathons/aurelion-20-international-ai-innovation-c
+ amp-and-hackathon-karunya-institute-of-technology-and-sciences-kits--18391
+ 04
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Aurelion 2.0 International AI Innovation Camp and 
+ Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

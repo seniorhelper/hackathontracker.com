@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Operation Blackout: Doomsday Protocol CTF
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:operation-blackout-doomsday-protocol-ctf-zbzc7@hackathontracker.com
+DTSTAMP:20261204T205113Z
+DTSTART:20270102T172900Z
+DTEND:20270102T182900Z
+SUMMARY:Deadline: Operation Blackout: Doomsday Protocol CTF
+DESCRIPTION:Online\nCloses Jan 2\, 2027\, 6:29 PM UTC\nOfficial page: https
+ ://unstop.com/hackathons/operation-blackout-doomsday-protocol-ctf-operatio
+ n-blackout-doomsday-protocol-ctf-exoquest-1841367\nCheck the official rule
+ s for the exact closing time and time zone.\nDetails: https://hackathontra
+ cker.com/hackathons/operation-blackout-doomsday-protocol-ctf-zbzc7/
+URL:https://unstop.com/hackathons/operation-blackout-doomsday-protocol-ctf-
+ operation-blackout-doomsday-protocol-ctf-exoquest-1841367
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Operation Blackout: Doomsday Protocol CTF
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DSA WAR
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:dsa-war-o02mx@hackathontracker.com
+DTSTAMP:20261204T205114Z
+DTSTART:20270109T173000Z
+DTEND:20270109T183000Z
+SUMMARY:Deadline: DSA WAR
+DESCRIPTION:Online\nCloses Jan 9\, 2027\, 6:30 PM UTC\nOfficial page: https
+ ://unstop.com/hackathons/dsa-war-gla-university-glau-uttar-pradesh-1831784
+ \nCheck the official rules for the exact closing time and time zone.\nDeta
+ ils: https://hackathontracker.com/hackathons/dsa-war-o02mx/
+URL:https://unstop.com/hackathons/dsa-war-gla-university-glau-uttar-pradesh
+ -1831784
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: DSA WAR
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Smart Mobility Innovation Challenge 2026
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:smart-mobility-innovation-challenge-2026-1ary5@hackathontracker.com
+DTSTAMP:20261204T205114Z
+DTSTART:20261221T145600Z
+DTEND:20261221T155600Z
+SUMMARY:Deadline: Smart Mobility Innovation Challenge 2026
+DESCRIPTION:INR 22\,000\nPune\, Maharashtra\, India\nCloses Dec 21\, 2026\,
+  3:56 PM UTC\nOfficial page: https://unstop.com/hackathons/smart-mobility-
+ innovation-challenge-2026-army-institute-of-technology-pune-1836830\nCheck
+  the official rules for the exact closing time and time zone.\nDetails: ht
+ tps://hackathontracker.com/hackathons/smart-mobility-innovation-challenge-
+ 2026-1ary5/
+URL:https://unstop.com/hackathons/smart-mobility-innovation-challenge-2026-
+ army-institute-of-technology-pune-1836830
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Smart Mobility Innovation Challenge 2026
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

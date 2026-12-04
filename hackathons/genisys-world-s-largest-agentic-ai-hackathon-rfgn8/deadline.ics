@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Genisys - World's Largest Agentic AI Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:genisys-world-s-largest-agentic-ai-hackathon-rfgn8@hackathontracker.com
+DTSTAMP:20261204T205113Z
+DTSTART:20270117T013000Z
+DTEND:20270117T023000Z
+SUMMARY:Deadline: Genisys - World's Largest Agentic AI Hackathon
+DESCRIPTION:Jaipur\, Rajasthan\, India\nCloses Jan 17\, 2027\, 2:30 AM UTC\
+ nOfficial page: https://unstop.com/hackathons/genisys-esummit27-malaviya-n
+ ational-institute-of-technology-mnit-jaipur-1833609\nCheck the official ru
+ les for the exact closing time and time zone.\nDetails: https://hackathont
+ racker.com/hackathons/genisys-world-s-largest-agentic-ai-hackathon-rfgn8/
+URL:https://unstop.com/hackathons/genisys-esummit27-malaviya-national-insti
+ tute-of-technology-mnit-jaipur-1833609
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Genisys - World's Largest Agentic AI Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

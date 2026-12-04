@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hack for Good: Open Innovation Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hack-for-good-open-innovation-hackathon-1dxj2@hackathontracker.com
+DTSTAMP:20261204T205114Z
+DTSTART:20261211T172900Z
+DTEND:20261211T182900Z
+SUMMARY:Deadline: Hack for Good: Open Innovation Hackathon
+DESCRIPTION:INR 30\,000\nHyderabad\, Telangana\, India + online\nCloses Dec
+  11\, 2026\, 6:29 PM UTC\nOfficial page: https://unstop.com/hackathons/hac
+ k-for-good-open-innovation-hackathon-ibs-hyderabad-1828382\nCheck the offi
+ cial rules for the exact closing time and time zone.\nDetails: https://hac
+ kathontracker.com/hackathons/hack-for-good-open-innovation-hackathon-1dxj2
+ /
+URL:https://unstop.com/hackathons/hack-for-good-open-innovation-hackathon-i
+ bs-hyderabad-1828382
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Hack for Good: Open Innovation Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

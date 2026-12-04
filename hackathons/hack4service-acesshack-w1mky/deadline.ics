@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hack4Service: AcessHack
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hack4service-acesshack-w1mky@hackathontracker.com
+DTSTAMP:20261204T205113Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Deadline: Hack4Service: AcessHack
+DESCRIPTION:$35 in prizes\nOnline\nOfficial page: https://hack4service-neur
+ ohack.devpost.com/\nCheck the official rules for the exact closing time an
+ d time zone.\nDetails: https://hackathontracker.com/hackathons/hack4servic
+ e-acesshack-w1mky/
+URL:https://hack4service-neurohack.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Hack4Service: AcessHack
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

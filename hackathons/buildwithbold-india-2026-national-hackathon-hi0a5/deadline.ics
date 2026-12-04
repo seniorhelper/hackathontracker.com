@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BuildWithBold India 2026 - National Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:buildwithbold-india-2026-national-hackathon-hi0a5@hackathontracker.com
+DTSTAMP:20261204T205114Z
+DTSTART:20270107T033042Z
+DTEND:20270107T043042Z
+SUMMARY:Deadline: BuildWithBold India 2026 - National Hackathon
+DESCRIPTION:Online\nCloses Jan 7\, 2027\, 4:30 AM UTC\nOfficial page: https
+ ://unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-build
+ x-1832178\nCheck the official rules for the exact closing time and time zo
+ ne.\nDetails: https://hackathontracker.com/hackathons/buildwithbold-india-
+ 2026-national-hackathon-hi0a5/
+URL:https://unstop.com/hackathons/buildwithbold-india-2026-national-hackath
+ on-buildx-1832178
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: BuildWithBold India 2026 - National Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

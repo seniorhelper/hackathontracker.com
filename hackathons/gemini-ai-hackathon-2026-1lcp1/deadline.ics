@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gemini AI Hackathon 2026
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:gemini-ai-hackathon-2026-1lcp1@hackathontracker.com
+DTSTAMP:20261204T205113Z
+DTSTART:20270131T011900Z
+DTEND:20270131T021900Z
+SUMMARY:Deadline: Gemini AI Hackathon 2026
+DESCRIPTION:INR 16\,000\nOnline\nCloses Jan 31\, 2027\, 2:19 AM UTC\nOffici
+ al page: https://unstop.com/hackathons/gemini-ai-hackathon-2026-anna-unive
+ rsity-au-chennai-1841214\nCheck the official rules for the exact closing t
+ ime and time zone.\nDetails: https://hackathontracker.com/hackathons/gemin
+ i-ai-hackathon-2026-1lcp1/
+URL:https://unstop.com/hackathons/gemini-ai-hackathon-2026-anna-university-
+ au-chennai-1841214
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Gemini AI Hackathon 2026
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

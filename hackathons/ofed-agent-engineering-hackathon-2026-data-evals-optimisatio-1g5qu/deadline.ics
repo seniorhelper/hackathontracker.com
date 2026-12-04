@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OfEd Agent Engineering Hackathon 2026: Data\, Evals & Optimisa
+ tion – Build and Measure AI Agents
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:ofed-agent-engineering-hackathon-2026-data-evals-optimisatio-1g5qu@hack
+ athontracker.com
+DTSTAMP:20261204T205113Z
+DTSTART:20261223T120700Z
+DTEND:20261223T130700Z
+SUMMARY:Deadline: OfEd Agent Engineering Hackathon 2026: Data\, Evals & Opt
+ imisation – Build and Measure AI Agents
+DESCRIPTION:INR 25\,000\nOnline\nCloses Dec 23\, 2026\, 1:07 PM UTC\nOffici
+ al page: https://unstop.com/hackathons/ofed-agent-engineering-hackathon-20
+ 26-data-evals-optimisation-build-and-measure-ai-agents-ofpeople-foundation
+ -1840412\nCheck the official rules for the exact closing time and time zon
+ e.\nDetails: https://hackathontracker.com/hackathons/ofed-agent-engineerin
+ g-hackathon-2026-data-evals-optimisatio-1g5qu/
+URL:https://unstop.com/hackathons/ofed-agent-engineering-hackathon-2026-dat
+ a-evals-optimisation-build-and-measure-ai-agents-ofpeople-foundation-18404
+ 12
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: OfEd Agent Engineering Hackathon 2026: Data\, Eval
+ s & Optimisation – Build and Measure AI Agents
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

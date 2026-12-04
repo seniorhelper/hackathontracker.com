@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DATAFORGE || E-Summit'27
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:dataforge-e-summit-27-gsb14@hackathontracker.com
+DTSTAMP:20261204T205113Z
+DTSTART:20270131T172900Z
+DTEND:20270131T182900Z
+SUMMARY:Deadline: DATAFORGE || E-Summit'27
+DESCRIPTION:Roorkee\, Uttarakhand\, India + online\nCloses Jan 31\, 2027\, 
+ 6:29 PM UTC\nOfficial page: https://unstop.com/hackathons/dataforge-e-summ
+ it-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-183228
+ 5\nCheck the official rules for the exact closing time and time zone.\nDet
+ ails: https://hackathontracker.com/hackathons/dataforge-e-summit-27-gsb14/
+URL:https://unstop.com/hackathons/dataforge-e-summit-27-e-summit27-iit-roor
+ kee-indian-institute-of-technology-roorkee-1832285
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: DATAFORGE || E-Summit'27
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

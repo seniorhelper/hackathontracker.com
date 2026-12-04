@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AI CodeStorm 2026
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:ai-codestorm-2026-bavfh@hackathontracker.com
+DTSTAMP:20261204T205114Z
+DTSTART:20270130T173100Z
+DTEND:20270130T183100Z
+SUMMARY:Deadline: AI CodeStorm 2026
+DESCRIPTION:INR 24\,000\nOnline\nCloses Jan 30\, 2027\, 6:31 PM UTC\nOffici
+ al page: https://unstop.com/hackathons/ai-codestorm-2026-proton-solutions-
+ 1826401\nCheck the official rules for the exact closing time and time zone
+ .\nDetails: https://hackathontracker.com/hackathons/ai-codestorm-2026-bavf
+ h/
+URL:https://unstop.com/hackathons/ai-codestorm-2026-proton-solutions-182640
+ 1
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: AI CodeStorm 2026
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

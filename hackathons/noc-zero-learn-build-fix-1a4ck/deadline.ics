@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NOC Zero: Learn. Build. Fix.
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:noc-zero-learn-build-fix-1a4ck@hackathontracker.com
+DTSTAMP:20261204T205114Z
+DTSTART:20270105T113000Z
+DTEND:20270105T123000Z
+SUMMARY:Deadline: NOC Zero: Learn. Build. Fix.
+DESCRIPTION:Chennai\, Tamil Nadu\, India\nCloses Jan 5\, 2027\, 12:30 PM UT
+ C\nOfficial page: https://unstop.com/hackathons/noc-zero-learn-build-fix-i
+ it-madras-1836653\nCheck the official rules for the exact closing time and
+  time zone.\nDetails: https://hackathontracker.com/hackathons/noc-zero-lea
+ rn-build-fix-1a4ck/
+URL:https://unstop.com/hackathons/noc-zero-learn-build-fix-iit-madras-18366
+ 53
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: NOC Zero: Learn. Build. Fix.
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

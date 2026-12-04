@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Webverse 2026
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:webverse-2026-gld00@hackathontracker.com
+DTSTAMP:20261204T205113Z
+DTSTART:20261209T113000Z
+DTEND:20261209T123000Z
+SUMMARY:Deadline: Webverse 2026
+DESCRIPTION:Pune\, Maharashtra\, India\nCloses Dec 9\, 2026\, 12:30 PM UTC\
+ nOfficial page: https://unstop.com/hackathons/webverse-vishwakarma-institu
+ te-of-technology-pune-1837898\nCheck the official rules for the exact clos
+ ing time and time zone.\nDetails: https://hackathontracker.com/hackathons/
+ webverse-2026-gld00/
+URL:https://unstop.com/hackathons/webverse-vishwakarma-institute-of-technol
+ ogy-pune-1837898
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Webverse 2026
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

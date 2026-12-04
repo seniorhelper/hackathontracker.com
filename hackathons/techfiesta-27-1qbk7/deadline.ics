@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TechFiesta'27
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:techfiesta-27-1qbk7@hackathontracker.com
+DTSTAMP:20261204T205113Z
+DTSTART:20270220T182400Z
+DTEND:20270220T192400Z
+SUMMARY:Deadline: TechFiesta'27
+DESCRIPTION:INR 350\,000\nOnline\nCloses Feb 20\, 2027\, 7:24 PM UTC\nOffic
+ ial page: https://unstop.com/hackathons/techfiesta27-pune-institute-of-com
+ puter-technology-pict-pune-1842625\nCheck the official rules for the exact
+  closing time and time zone.\nDetails: https://hackathontracker.com/hackat
+ hons/techfiesta-27-1qbk7/
+URL:https://unstop.com/hackathons/techfiesta27-pune-institute-of-computer-t
+ echnology-pict-pune-1842625
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: TechFiesta'27
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

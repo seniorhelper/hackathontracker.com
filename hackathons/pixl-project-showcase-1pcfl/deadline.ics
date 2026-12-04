@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PIXL Project Showcase
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:pixl-project-showcase-1pcfl@hackathontracker.com
+DTSTAMP:20261204T205113Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Deadline: PIXL Project Showcase
+DESCRIPTION:Online\nOfficial page: https://pixl-project-showcase.devpost.co
+ m/\nCheck the official rules for the exact closing time and time zone.\nDe
+ tails: https://hackathontracker.com/hackathons/pixl-project-showcase-1pcfl
+ /
+URL:https://pixl-project-showcase.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: PIXL Project Showcase
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

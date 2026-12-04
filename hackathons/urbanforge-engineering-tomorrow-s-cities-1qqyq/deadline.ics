@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UrbanForge: Engineering Tomorrow's Cities
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:urbanforge-engineering-tomorrow-s-cities-1qqyq@hackathontracker.com
+DTSTAMP:20261204T205113Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Deadline: UrbanForge: Engineering Tomorrow's Cities
+DESCRIPTION:Online\nOfficial page: https://urbanforge.devpost.com/\nCheck t
+ he official rules for the exact closing time and time zone.\nDetails: http
+ s://hackathontracker.com/hackathons/urbanforge-engineering-tomorrow-s-citi
+ es-1qqyq/
+URL:https://urbanforge.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: UrbanForge: Engineering Tomorrow's Cities
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

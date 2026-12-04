@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NeuroHack Fall 2026 - Rewiring Pathways: Innovative Neuroscien
+ ce
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:neurohack-fall-2026-rewiring-pathways-innovative-neuroscienc-ia812@hack
+ athontracker.com
+DTSTAMP:20261204T205113Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Deadline: NeuroHack Fall 2026 - Rewiring Pathways: Innovative Neuro
+ science
+DESCRIPTION:Online\nOfficial page: https://neurohack-fall-2026.devpost.com/
+ \nCheck the official rules for the exact closing time and time zone.\nDeta
+ ils: https://hackathontracker.com/hackathons/neurohack-fall-2026-rewiring-
+ pathways-innovative-neuroscienc-ia812/
+URL:https://neurohack-fall-2026.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: NeuroHack Fall 2026 - Rewiring Pathways: Innovativ
+ e Neuroscience
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

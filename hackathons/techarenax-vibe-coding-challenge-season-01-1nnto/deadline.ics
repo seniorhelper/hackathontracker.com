@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TechArenaX Vibe Coding Challenge — Season 01
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:techarenax-vibe-coding-challenge-season-01-1nnto@hackathontracker.com
+DTSTAMP:20261204T205113Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Deadline: TechArenaX Vibe Coding Challenge — Season 01
+DESCRIPTION:$50 in prizes\nOnline\nOfficial page: https://techarenax-vcc-s0
+ 1.devpost.com/\nCheck the official rules for the exact closing time and ti
+ me zone.\nDetails: https://hackathontracker.com/hackathons/techarenax-vibe
+ -coding-challenge-season-01-1nnto/
+URL:https://techarenax-vcc-s01.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: TechArenaX Vibe Coding Challenge — Season 01
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

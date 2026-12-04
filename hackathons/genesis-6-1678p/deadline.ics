@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GENESIS 6
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:genesis-6-1678p@hackathontracker.com
+DTSTAMP:20261204T205113Z
+DTSTART:20270305T173100Z
+DTEND:20270305T183100Z
+SUMMARY:Deadline: GENESIS 6
+DESCRIPTION:Pune Division\, Maharashtra\, India + online\nCloses Mar 5\, 20
+ 27\, 6:31 PM UTC\nOfficial page: https://unstop.com/hackathons/genesis-6-a
+ rmy-institute-of-technologypune-1836681\nCheck the official rules for the 
+ exact closing time and time zone.\nDetails: https://hackathontracker.com/h
+ ackathons/genesis-6-1678p/
+URL:https://unstop.com/hackathons/genesis-6-army-institute-of-technologypun
+ e-1836681
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: GENESIS 6
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

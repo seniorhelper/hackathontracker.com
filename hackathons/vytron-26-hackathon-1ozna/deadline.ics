@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VYTRON'26 Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:vytron-26-hackathon-1ozna@hackathontracker.com
+DTSTAMP:20261204T205114Z
+DTSTART:20261205T173005Z
+DTEND:20261205T183005Z
+SUMMARY:Deadline: VYTRON'26 Hackathon
+DESCRIPTION:INR 100\,000\nOnline\nCloses Dec 5\, 2026\, 6:30 PM UTC\nOffici
+ al page: https://unstop.com/hackathons/vytron26-droidecks-1786652\nCheck t
+ he official rules for the exact closing time and time zone.\nDetails: http
+ s://hackathontracker.com/hackathons/vytron-26-hackathon-1ozna/
+URL:https://unstop.com/hackathons/vytron26-droidecks-1786652
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: VYTRON'26 Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

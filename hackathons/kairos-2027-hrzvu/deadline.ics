@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kairos 2027
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:kairos-2027-hrzvu@hackathontracker.com
+DTSTAMP:20261204T205114Z
+DTSTART:20261228T163000Z
+DTEND:20261228T173000Z
+SUMMARY:Deadline: Kairos 2027
+DESCRIPTION:Gandhi Nagar\, Tamil Nadu\, India\nCloses Dec 28\, 2026\, 5:30 
+ PM UTC\nOfficial page: https://unstop.com/hackathons/kairos-2027-kairos-20
+ 27-sathyabama-institute-of-science-and-technology-chennai-tamil-nadu-18321
+ 79\nCheck the official rules for the exact closing time and time zone.\nDe
+ tails: https://hackathontracker.com/hackathons/kairos-2027-hrzvu/
+URL:https://unstop.com/hackathons/kairos-2027-kairos-2027-sathyabama-instit
+ ute-of-science-and-technology-chennai-tamil-nadu-1832179
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Kairos 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

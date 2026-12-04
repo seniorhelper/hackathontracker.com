@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BOTFOLIO: The Game Theory X Finance Competition
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:botfolio-the-game-theory-x-finance-competition-tp1r4@hackathontracker.c
+ om
+DTSTAMP:20261204T205113Z
+DTSTART:20270214T172900Z
+DTEND:20270214T182900Z
+SUMMARY:Deadline: BOTFOLIO: The Game Theory X Finance Competition
+DESCRIPTION:Cochin\, Kerala\, India + online\nCloses Feb 14\, 2027\, 6:29 P
+ M UTC\nOfficial page: https://unstop.com/hackathons/bot-folio-indian-insti
+ tute-of-management-iim-kozhikode-kochi-campus-1837310\nCheck the official 
+ rules for the exact closing time and time zone.\nDetails: https://hackatho
+ ntracker.com/hackathons/botfolio-the-game-theory-x-finance-competition-tp1
+ r4/
+URL:https://unstop.com/hackathons/bot-folio-indian-institute-of-management-
+ iim-kozhikode-kochi-campus-1837310
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: BOTFOLIO: The Game Theory X Finance Competition
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

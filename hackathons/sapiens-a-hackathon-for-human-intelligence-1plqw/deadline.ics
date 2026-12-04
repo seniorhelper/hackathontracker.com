@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sapiens: A hackathon for human intelligence
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:sapiens-a-hackathon-for-human-intelligence-1plqw@hackathontracker.com
+DTSTAMP:20261204T205113Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Deadline: Sapiens: A hackathon for human intelligence
+DESCRIPTION:Entrepreneurs First\nOfficial page: https://sapiens-hackathon.d
+ evpost.com/\nCheck the official rules for the exact closing time and time 
+ zone.\nDetails: https://hackathontracker.com/hackathons/sapiens-a-hackatho
+ n-for-human-intelligence-1plqw/
+URL:https://sapiens-hackathon.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Sapiens: A hackathon for human intelligence
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

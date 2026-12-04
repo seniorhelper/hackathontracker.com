@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Build Setu 2026: National Prototype & AI Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:build-setu-2026-national-prototype-ai-hackathon-pvssm@hackathontracker.
+ com
+DTSTAMP:20261204T205114Z
+DTSTART:20270108T040000Z
+DTEND:20270108T050000Z
+SUMMARY:Deadline: Build Setu 2026: National Prototype & AI Hackathon
+DESCRIPTION:INR 199\,800\nOnline\nCloses Jan 8\, 2027\, 5:00 AM UTC\nOffici
+ al page: https://unstop.com/hackathons/build-setu-2026-national-prototype-
+ ai-hackathon-gyan-setu-1837448\nCheck the official rules for the exact clo
+ sing time and time zone.\nDetails: https://hackathontracker.com/hackathons
+ /build-setu-2026-national-prototype-ai-hackathon-pvssm/
+URL:https://unstop.com/hackathons/build-setu-2026-national-prototype-ai-hac
+ kathon-gyan-setu-1837448
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Build Setu 2026: National Prototype & AI Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

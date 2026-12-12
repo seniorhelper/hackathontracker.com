@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kalpa 2026: Deep Tech Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:kalpa-2026-deep-tech-hackathon-97tzw@hackathontracker.com
+DTSTAMP:20261212T055401Z
+DTSTART:20270124T170800Z
+DTEND:20270124T180800Z
+SUMMARY:Deadline: Kalpa 2026: Deep Tech Hackathon
+DESCRIPTION:INR 450\,000\nOnline\nCloses Jan 24\, 2027\, 6:08 PM UTC\nOffic
+ ial page: https://unstop.com/hackathons/kalpa-2026-deep-tech-hackathon-kai
+ ros-creative-1829531\nCheck the official rules for the exact closing time 
+ and time zone.\nDetails: https://hackathontracker.com/hackathons/kalpa-202
+ 6-deep-tech-hackathon-97tzw/
+URL:https://unstop.com/hackathons/kalpa-2026-deep-tech-hackathon-kairos-cre
+ ative-1829531
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Kalpa 2026: Deep Tech Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

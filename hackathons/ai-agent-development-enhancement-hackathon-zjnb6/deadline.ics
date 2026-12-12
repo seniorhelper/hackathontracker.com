@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AI Agent Development & Enhancement Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:ai-agent-development-enhancement-hackathon-zjnb6@hackathontracker.com
+DTSTAMP:20261212T055401Z
+DTSTART:20261218T173000Z
+DTEND:20261218T183000Z
+SUMMARY:Deadline: AI Agent Development & Enhancement Hackathon
+DESCRIPTION:INR 24\,000\nOnline\nCloses Dec 18\, 2026\, 6:30 PM UTC\nOffici
+ al page: https://unstop.com/hackathons/ai-agent-development-enhancement-ha
+ ckathon-proton-solutions-1829674\nCheck the official rules for the exact c
+ losing time and time zone.\nDetails: https://hackathontracker.com/hackatho
+ ns/ai-agent-development-enhancement-hackathon-zjnb6/
+URL:https://unstop.com/hackathons/ai-agent-development-enhancement-hackatho
+ n-proton-solutions-1829674
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: AI Agent Development & Enhancement Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Minefesto 2K27
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:minefesto-2k27-6tjzs@hackathontracker.com
+DTSTAMP:20261212T055359Z
+DTSTART:20270213T233000Z
+DTEND:20270214T003000Z
+SUMMARY:Deadline: Minefesto 2K27
+DESCRIPTION:Kolkata\, West Bengal\, India\nCloses Feb 14\, 2027\, 12:30 AM 
+ UTC\nOfficial page: https://minefesto2k27.devfolio.co/\nCheck the official
+  rules for the exact closing time and time zone.\nDetails: https://hackath
+ ontracker.com/hackathons/minefesto-2k27-6tjzs/
+URL:https://minefesto2k27.devfolio.co/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Minefesto 2K27
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

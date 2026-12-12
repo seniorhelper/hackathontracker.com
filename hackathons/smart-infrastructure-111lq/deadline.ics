@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Smart Infrastructure
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:smart-infrastructure-111lq@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Deadline: Smart Infrastructure
+DESCRIPTION:Online\nOfficial page: https://smart-infrastructure.devpost.com
+ /\nCheck the official rules for the exact closing time and time zone.\nDet
+ ails: https://hackathontracker.com/hackathons/smart-infrastructure-111lq/
+URL:https://smart-infrastructure.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Smart Infrastructure
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

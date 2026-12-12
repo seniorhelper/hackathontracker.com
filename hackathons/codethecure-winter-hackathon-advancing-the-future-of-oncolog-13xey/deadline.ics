@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CodeTheCure Winter Hackathon: Advancing the Future of Oncology
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:codethecure-winter-hackathon-advancing-the-future-of-oncolog-13xey@hack
+ athontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Deadline: CodeTheCure Winter Hackathon: Advancing the Future of Onc
+ ology
+DESCRIPTION:Online\nOfficial page: https://codethecure-winter-hackathon.dev
+ post.com/\nCheck the official rules for the exact closing time and time zo
+ ne.\nDetails: https://hackathontracker.com/hackathons/codethecure-winter-h
+ ackathon-advancing-the-future-of-oncolog-13xey/
+URL:https://codethecure-winter-hackathon.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: CodeTheCure Winter Hackathon: Advancing the Future
+  of Oncology
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

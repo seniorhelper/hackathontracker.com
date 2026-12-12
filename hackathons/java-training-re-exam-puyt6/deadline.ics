@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Java training Re-Exam
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:java-training-re-exam-puyt6@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART:20261212T132500Z
+DTEND:20261212T142500Z
+SUMMARY:Deadline: Java training Re-Exam
+DESCRIPTION:Online\nCloses Dec 12\, 2026\, 2:25 PM UTC\nOfficial page: http
+ s://unstop.com/hackathons/java-training-re-exam-aditya-university-1849795\
+ nCheck the official rules for the exact closing time and time zone.\nDetai
+ ls: https://hackathontracker.com/hackathons/java-training-re-exam-puyt6/
+URL:https://unstop.com/hackathons/java-training-re-exam-aditya-university-1
+ 849795
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Java training Re-Exam
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:STEM For Tomorrow
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:stem-for-tomorrow-sldv7@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Deadline: STEM For Tomorrow
+DESCRIPTION:$100 in prizes\nOnline\nOfficial page: https://stem-for-tomorro
+ w.devpost.com/\nCheck the official rules for the exact closing time and ti
+ me zone.\nDetails: https://hackathontracker.com/hackathons/stem-for-tomorr
+ ow-sldv7/
+URL:https://stem-for-tomorrow.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: STEM For Tomorrow
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Digital Safety Hackathon 2026 (Sample Listing)
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:digital-safety-hackathon-2026-sample-listing-w0cou@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART:20261224T133600Z
+DTEND:20261224T143600Z
+SUMMARY:Deadline: Digital Safety Hackathon 2026 (Sample Listing)
+DESCRIPTION:Online\nCloses Dec 24\, 2026\, 2:36 PM UTC\nOfficial page: http
+ s://unstop.com/hackathons/digital-safety-hackathon-2026-sample-listing-bit
+ s-1852528\nCheck the official rules for the exact closing time and time zo
+ ne.\nDetails: https://hackathontracker.com/hackathons/digital-safety-hacka
+ thon-2026-sample-listing-w0cou/
+URL:https://unstop.com/hackathons/digital-safety-hackathon-2026-sample-list
+ ing-bits-1852528
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Digital Safety Hackathon 2026 (Sample Listing)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

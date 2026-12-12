@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VERSEHACK 1.0 -Open Innovation Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:versehack-1-0-open-innovation-hackathon-931cd@hackathontracker.com
+DTSTAMP:20261212T055401Z
+DTSTART:20270106T172900Z
+DTEND:20270106T182900Z
+SUMMARY:Deadline: VERSEHACK 1.0 -Open Innovation Hackathon
+DESCRIPTION:Online\nCloses Jan 6\, 2027\, 6:29 PM UTC\nOfficial page: https
+ ://unstop.com/hackathons/versehack-10-open-innovation-hackathon-buildverse
+ -community-1845342\nCheck the official rules for the exact closing time an
+ d time zone.\nDetails: https://hackathontracker.com/hackathons/versehack-1
+ -0-open-innovation-hackathon-931cd/
+URL:https://unstop.com/hackathons/versehack-10-open-innovation-hackathon-bu
+ ildverse-community-1845342
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: VERSEHACK 1.0 -Open Innovation Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

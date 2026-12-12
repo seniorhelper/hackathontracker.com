@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Code Wars
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:code-wars-1iov6@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART:20270227T110000Z
+DTEND:20270227T120000Z
+SUMMARY:Deadline: Code Wars
+DESCRIPTION:Jodhpur\, Rajasthan\, India\nCloses Feb 27\, 2027\, 12:00 PM UT
+ C\nOfficial page: https://unstop.com/hackathons/code-wars-prometeo-70-indi
+ an-institute-of-technology-iit-jodhpur-1852167\nCheck the official rules f
+ or the exact closing time and time zone.\nDetails: https://hackathontracke
+ r.com/hackathons/code-wars-1iov6/
+URL:https://unstop.com/hackathons/code-wars-prometeo-70-indian-institute-of
+ -technology-iit-jodhpur-1852167
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Code Wars
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

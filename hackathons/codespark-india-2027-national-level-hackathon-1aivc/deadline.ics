@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CodeSpark India 2027 – National-Level Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:codespark-india-2027-national-level-hackathon-1aivc@hackathontracker.co
+ m
+DTSTAMP:20261212T055400Z
+DTSTART:20270101T173000Z
+DTEND:20270101T183000Z
+SUMMARY:Deadline: CodeSpark India 2027 – National-Level Hackathon
+DESCRIPTION:Vijayawada\, Andhra Pradesh\, India\nCloses Jan 1\, 2027\, 6:30
+  PM UTC\nOfficial page: https://unstop.com/hackathons/codespark-india-2027
+ -national-level-hackathon-kakaraparti-bhavanarayana-kbn-college-kothapet-v
+ ijayawada-1854332\nCheck the official rules for the exact closing time and
+  time zone.\nDetails: https://hackathontracker.com/hackathons/codespark-in
+ dia-2027-national-level-hackathon-1aivc/
+URL:https://unstop.com/hackathons/codespark-india-2027-national-level-hacka
+ thon-kakaraparti-bhavanarayana-kbn-college-kothapet-vijayawada-1854332
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: CodeSpark India 2027 – National-Level Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

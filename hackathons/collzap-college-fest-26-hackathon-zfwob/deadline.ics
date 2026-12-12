@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Collzap College Fest'26 (Hackathon)
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:collzap-college-fest-26-hackathon-zfwob@hackathontracker.com
+DTSTAMP:20261212T055401Z
+DTSTART:20261219T173100Z
+DTEND:20261219T183100Z
+SUMMARY:Deadline: Collzap College Fest'26 (Hackathon)
+DESCRIPTION:Online\nCloses Dec 19\, 2026\, 6:31 PM UTC\nOfficial page: http
+ s://unstop.com/hackathons/collzap-college-fest26-hackathon-collzap-college
+ -fest26-collzap-1821495\nCheck the official rules for the exact closing ti
+ me and time zone.\nDetails: https://hackathontracker.com/hackathons/collza
+ p-college-fest-26-hackathon-zfwob/
+URL:https://unstop.com/hackathons/collzap-college-fest26-hackathon-collzap-
+ college-fest26-collzap-1821495
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Collzap College Fest'26 (Hackathon)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

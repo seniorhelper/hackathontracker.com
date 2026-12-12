@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HackCrypt 2.0: Beyond the Red Line
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hackcrypt-2-0-beyond-the-red-line-1pjd4@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART:20261221T173000Z
+DTEND:20261221T183000Z
+SUMMARY:Deadline: HackCrypt 2.0: Beyond the Red Line
+DESCRIPTION:INR 100\,000\nMumbai\, Maharashtra\, India\nCloses Dec 21\, 202
+ 6\, 6:30 PM UTC\nOfficial page: https://unstop.com/hackathons/hackcrypt-20
+ -beyond-the-red-line-thakur-ramnarayan-college-of-arts-and-commerce-185069
+ 6\nCheck the official rules for the exact closing time and time zone.\nDet
+ ails: https://hackathontracker.com/hackathons/hackcrypt-2-0-beyond-the-red
+ -line-1pjd4/
+URL:https://unstop.com/hackathons/hackcrypt-20-beyond-the-red-line-thakur-r
+ amnarayan-college-of-arts-and-commerce-1850696
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: HackCrypt 2.0: Beyond the Red Line
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hackathon/Codechallenges
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hackathon-codechallenges-1qdbx@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART:20261223T164200Z
+DTEND:20261223T174200Z
+SUMMARY:Deadline: Hackathon/Codechallenges
+DESCRIPTION:Online\nCloses Dec 23\, 2026\, 5:42 PM UTC\nOfficial page: http
+ s://unstop.com/hackathons/hackathoncodechallenges-axis-institute-of-techno
+ logy-and-management-1850693\nCheck the official rules for the exact closin
+ g time and time zone.\nDetails: https://hackathontracker.com/hackathons/ha
+ ckathon-codechallenges-1qdbx/
+URL:https://unstop.com/hackathons/hackathoncodechallenges-axis-institute-of
+ -technology-and-management-1850693
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Hackathon/Codechallenges
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

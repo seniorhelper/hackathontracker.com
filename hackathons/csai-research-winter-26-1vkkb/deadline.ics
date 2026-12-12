@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CSAI RESEARCH | WINTER 26
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:csai-research-winter-26-1vkkb@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: CSAI RESEARCH | WINTER 26
+DESCRIPTION:$1\,000 in prizes\nOnline\nOfficial page: https://csai-research
+ -winter-26.devpost.com/\nCheck the official rules for the exact closing ti
+ me and time zone.\nDetails: https://hackathontracker.com/hackathons/csai-r
+ esearch-winter-26-1vkkb/
+URL:https://csai-research-winter-26.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: CSAI RESEARCH | WINTER 26
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

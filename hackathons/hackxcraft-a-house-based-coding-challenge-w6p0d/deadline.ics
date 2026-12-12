@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HACKxCRAFT – A House-Based Coding Challenge
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hackxcraft-a-house-based-coding-challenge-w6p0d@hackathontracker.com
+DTSTAMP:20261212T055401Z
+DTSTART:20261226T103100Z
+DTEND:20261226T113100Z
+SUMMARY:Deadline: HACKxCRAFT – A House-Based Coding Challenge
+DESCRIPTION:INR 37\,000\nBhopal\, Madhya Pradesh\, India\nCloses Dec 26\, 2
+ 026\, 11:31 AM UTC\nOfficial page: https://unstop.com/hackathons/hackxcraf
+ t-6-house-house-based-coding-challenge-e-summit26-lnct-group-of-colleges-b
+ hopal-madhya-pradesh-1825414\nCheck the official rules for the exact closi
+ ng time and time zone.\nDetails: https://hackathontracker.com/hackathons/h
+ ackxcraft-a-house-based-coding-challenge-w6p0d/
+URL:https://unstop.com/hackathons/hackxcraft-6-house-house-based-coding-cha
+ llenge-e-summit26-lnct-group-of-colleges-bhopal-madhya-pradesh-1825414
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: HACKxCRAFT – A House-Based Coding Challenge
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

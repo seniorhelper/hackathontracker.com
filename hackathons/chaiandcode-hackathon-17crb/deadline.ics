@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ChaiAndCode Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:chaiandcode-hackathon-17crb@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART:20270119T033041Z
+DTEND:20270119T043041Z
+SUMMARY:Deadline: ChaiAndCode Hackathon
+DESCRIPTION:Online\nCloses Jan 19\, 2027\, 4:30 AM UTC\nOfficial page: http
+ s://unstop.com/hackathons/chaiandcode-hackathon-hackwithpune-1849847\nChec
+ k the official rules for the exact closing time and time zone.\nDetails: h
+ ttps://hackathontracker.com/hackathons/chaiandcode-hackathon-17crb/
+URL:https://unstop.com/hackathons/chaiandcode-hackathon-hackwithpune-184984
+ 7
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: ChaiAndCode Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

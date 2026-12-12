@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hack Sangram
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hack-sangram-1hprq@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART:20261220T133000Z
+DTEND:20261220T143000Z
+SUMMARY:Deadline: Hack Sangram
+DESCRIPTION:INR 10\,000\nKolkata\, West Bengal\, India\nCloses Dec 20\, 202
+ 6\, 2:30 PM UTC\nOfficial page: https://unstop.com/hackathons/hack-sangram
+ -kernel-10-department-of-information-technology-jadavpur-university-182342
+ 4\nCheck the official rules for the exact closing time and time zone.\nDet
+ ails: https://hackathontracker.com/hackathons/hack-sangram-1hprq/
+URL:https://unstop.com/hackathons/hack-sangram-kernel-10-department-of-info
+ rmation-technology-jadavpur-university-1823424
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Hack Sangram
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bitathon 2027
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:bitathon-2027-1q1kl@hackathontracker.com
+DTSTAMP:20261212T055401Z
+DTSTART:20270213T053207Z
+DTEND:20270213T063207Z
+SUMMARY:Deadline: Bitathon 2027
+DESCRIPTION:Sanquelim\, Goa\, India\nCloses Feb 13\, 2027\, 6:32 AM UTC\nOf
+ ficial page: https://unstop.com/hackathons/bitathon-2027-goa-institute-of-
+ management-gim-goa-1842626\nCheck the official rules for the exact closing
+  time and time zone.\nDetails: https://hackathontracker.com/hackathons/bit
+ athon-2027-1q1kl/
+URL:https://unstop.com/hackathons/bitathon-2027-goa-institute-of-management
+ -gim-goa-1842626
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Bitathon 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

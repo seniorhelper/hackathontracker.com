@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AI in Finance: Investing & Financial Decisions
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:ai-in-finance-investing-financial-decisions-1tmjy@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: AI in Finance: Investing & Financial Decisions
+DESCRIPTION:Online\nOfficial page: https://ai-in-finance-investing.devpost.
+ com/\nCheck the official rules for the exact closing time and time zone.\n
+ Details: https://hackathontracker.com/hackathons/ai-in-finance-investing-f
+ inancial-decisions-1tmjy/
+URL:https://ai-in-finance-investing.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: AI in Finance: Investing & Financial Decisions
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

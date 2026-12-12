@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Protocol-03 National Level Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:protocol-03-national-level-hackathon-13prg@hackathontracker.com
+DTSTAMP:20261212T055401Z
+DTSTART:20261219T113100Z
+DTEND:20261219T123100Z
+SUMMARY:Deadline: Protocol-03 National Level Hackathon
+DESCRIPTION:Online\nCloses Dec 19\, 2026\, 12:31 PM UTC\nOfficial page: htt
+ ps://unstop.com/hackathons/protocol-03-code-variant-1836910\nCheck the off
+ icial rules for the exact closing time and time zone.\nDetails: https://ha
+ ckathontracker.com/hackathons/protocol-03-national-level-hackathon-13prg/
+URL:https://unstop.com/hackathons/protocol-03-code-variant-1836910
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Protocol-03 National Level Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

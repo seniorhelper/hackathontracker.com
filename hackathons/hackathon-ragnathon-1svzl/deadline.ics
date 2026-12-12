@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hackathon - RAGNATHON
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hackathon-ragnathon-1svzl@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART:20270102T172900Z
+DTEND:20270102T182900Z
+SUMMARY:Deadline: Hackathon - RAGNATHON
+DESCRIPTION:INR 135\,000\nUjjain\, Madhya Pradesh\, India + online\nCloses 
+ Jan 2\, 2027\, 6:29 PM UTC\nOfficial page: https://unstop.com/hackathons/r
+ agnathon-hackathon-vision-beyond-tommorow-avantika-university-1833928\nChe
+ ck the official rules for the exact closing time and time zone.\nDetails: 
+ https://hackathontracker.com/hackathons/hackathon-ragnathon-1svzl/
+URL:https://unstop.com/hackathons/ragnathon-hackathon-vision-beyond-tommoro
+ w-avantika-university-1833928
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Hackathon - RAGNATHON
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

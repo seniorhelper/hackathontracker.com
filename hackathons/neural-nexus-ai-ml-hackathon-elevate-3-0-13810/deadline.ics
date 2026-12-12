@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Neural Nexus AI/ML Hackathon | Elevate 3.0
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:neural-nexus-ai-ml-hackathon-elevate-3-0-13810@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART:20270110T103000Z
+DTEND:20270110T113000Z
+SUMMARY:Deadline: Neural Nexus AI/ML Hackathon | Elevate 3.0
+DESCRIPTION:INR 80\,000\nKarjat\, Maharashtra\, India\nCloses Jan 10\, 2027
+ \, 11:30 AM UTC\nOfficial page: https://unstop.com/hackathons/neural-nexus
+ -aiml-hackathon-elevate-30-elevate-30-vijaybhoomi-university-1853619\nChec
+ k the official rules for the exact closing time and time zone.\nDetails: h
+ ttps://hackathontracker.com/hackathons/neural-nexus-ai-ml-hackathon-elevat
+ e-3-0-13810/
+URL:https://unstop.com/hackathons/neural-nexus-aiml-hackathon-elevate-30-el
+ evate-30-vijaybhoomi-university-1853619
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Neural Nexus AI/ML Hackathon | Elevate 3.0
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

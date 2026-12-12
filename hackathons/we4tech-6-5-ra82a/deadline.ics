@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:We4Tech 6.5
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:we4tech-6-5-ra82a@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART:20270212T113000Z
+DTEND:20270212T123000Z
+SUMMARY:Deadline: We4Tech 6.5
+DESCRIPTION:INR 160\,000\nMumbai\, Maharashtra\, India + online\nCloses Feb
+  12\, 2027\, 12:30 PM UTC\nOfficial page: https://unstop.com/hackathons/we
+ 4tech-65-webiz-2027-sp-mandalis-prin-l-n-welingkar-institute-of-management
+ -development-research-mumbai-wesc-1849632\nCheck the official rules for th
+ e exact closing time and time zone.\nDetails: https://hackathontracker.com
+ /hackathons/we4tech-6-5-ra82a/
+URL:https://unstop.com/hackathons/we4tech-65-webiz-2027-sp-mandalis-prin-l-
+ n-welingkar-institute-of-management-development-research-mumbai-wesc-18496
+ 32
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: We4Tech 6.5
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:WCE Hackathon 2027
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:wce-hackathon-2027-ifxdg@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART:20270128T023000Z
+DTEND:20270128T033000Z
+SUMMARY:Deadline: WCE Hackathon 2027
+DESCRIPTION:INR 150\,000\nSangli\, Maharashtra\, India\nCloses Jan 28\, 202
+ 7\, 3:30 AM UTC\nOfficial page: https://unstop.com/hackathons/wce-hackatho
+ n-2027-walchand-college-of-engineering-1844833\nCheck the official rules f
+ or the exact closing time and time zone.\nDetails: https://hackathontracke
+ r.com/hackathons/wce-hackathon-2027-ifxdg/
+URL:https://unstop.com/hackathons/wce-hackathon-2027-walchand-college-of-en
+ gineering-1844833
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: WCE Hackathon 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

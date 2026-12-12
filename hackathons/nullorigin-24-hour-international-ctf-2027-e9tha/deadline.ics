@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NullOrigin: 24 hour International CTF 2027
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:nullorigin-24-hour-international-ctf-2027-e9tha@hackathontracker.com
+DTSTAMP:20261212T055401Z
+DTSTART:20270227T153000Z
+DTEND:20270227T163000Z
+SUMMARY:Deadline: NullOrigin: 24 hour International CTF 2027
+DESCRIPTION:Online\nCloses Feb 27\, 2027\, 4:30 PM UTC\nOfficial page: http
+ s://unstop.com/hackathons/nullorigin-beyond-the-earth-ctf-cyberhx-internat
+ ional-space-cybersecurity-challenge-2027-cyber-hx-1832268\nCheck the offic
+ ial rules for the exact closing time and time zone.\nDetails: https://hack
+ athontracker.com/hackathons/nullorigin-24-hour-international-ctf-2027-e9th
+ a/
+URL:https://unstop.com/hackathons/nullorigin-beyond-the-earth-ctf-cyberhx-i
+ nternational-space-cybersecurity-challenge-2027-cyber-hx-1832268
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: NullOrigin: 24 hour International CTF 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

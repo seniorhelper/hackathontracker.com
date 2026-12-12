@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Clone Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:clone-hackathon-hn5ei@hackathontracker.com
+DTSTAMP:20261212T055401Z
+DTSTART:20270106T104700Z
+DTEND:20270106T114700Z
+SUMMARY:Deadline: Clone Hackathon
+DESCRIPTION:INR 180\,000\nOnline\nCloses Jan 6\, 2027\, 11:47 AM UTC\nOffic
+ ial page: https://unstop.com/hackathons/clone-hackathon-hax-baby-1838869\n
+ Check the official rules for the exact closing time and time zone.\nDetail
+ s: https://hackathontracker.com/hackathons/clone-hackathon-hn5ei/
+URL:https://unstop.com/hackathons/clone-hackathon-hax-baby-1838869
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Clone Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

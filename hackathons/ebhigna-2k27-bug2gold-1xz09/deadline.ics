@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:EBHIGNA 2K27 Bug2Gold
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:ebhigna-2k27-bug2gold-1xz09@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART:20261224T173000Z
+DTEND:20261224T183000Z
+SUMMARY:Deadline: EBHIGNA 2K27 Bug2Gold
+DESCRIPTION:Online\nCloses Dec 24\, 2026\, 6:30 PM UTC\nOfficial page: http
+ s://unstop.com/hackathons/ebhigna-2k27-bug2gold-pragati-university-1856112
+ \nCheck the official rules for the exact closing time and time zone.\nDeta
+ ils: https://hackathontracker.com/hackathons/ebhigna-2k27-bug2gold-1xz09/
+URL:https://unstop.com/hackathons/ebhigna-2k27-bug2gold-pragati-university-
+ 1856112
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: EBHIGNA 2K27 Bug2Gold
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

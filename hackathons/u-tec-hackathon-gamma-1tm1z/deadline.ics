@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:U-Tec Hackathon Gamma
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:u-tec-hackathon-gamma-1tm1z@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Deadline: U-Tec Hackathon Gamma
+DESCRIPTION:₹ 100\,000\nBharatpur-11\nOfficial page: https://u-tec-hackat
+ hon-gamma.devpost.com/\nCheck the official rules for the exact closing tim
+ e and time zone.\nDetails: https://hackathontracker.com/hackathons/u-tec-h
+ ackathon-gamma-1tm1z/
+URL:https://u-tec-hackathon-gamma.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: U-Tec Hackathon Gamma
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

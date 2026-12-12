@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dunesday
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:dunesday-60q8m@hackathontracker.com
+DTSTAMP:20261212T055401Z
+DTSTART:20270111T103000Z
+DTEND:20270111T113000Z
+SUMMARY:Deadline: Dunesday
+DESCRIPTION:New Delhi\, Delhi\, India + online\nCloses Jan 11\, 2027\, 11:3
+ 0 AM UTC\nOfficial page: https://unstop.com/hackathons/dunesday-igdtuw-del
+ hi-1843390\nCheck the official rules for the exact closing time and time z
+ one.\nDetails: https://hackathontracker.com/hackathons/dunesday-60q8m/
+URL:https://unstop.com/hackathons/dunesday-igdtuw-delhi-1843390
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Dunesday
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

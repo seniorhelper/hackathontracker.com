@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cryptic Hunt
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:cryptic-hunt-vajs3@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART:20270220T172900Z
+DTEND:20270220T182900Z
+SUMMARY:Deadline: Cryptic Hunt
+DESCRIPTION:Online\nCloses Feb 20\, 2027\, 6:29 PM UTC\nOfficial page: http
+ s://unstop.com/hackathons/cryptic-hunt-prometeo-70-indian-institute-of-tec
+ hnology-iit-jodhpur-1853976\nCheck the official rules for the exact closin
+ g time and time zone.\nDetails: https://hackathontracker.com/hackathons/cr
+ yptic-hunt-vajs3/
+URL:https://unstop.com/hackathons/cryptic-hunt-prometeo-70-indian-institute
+ -of-technology-iit-jodhpur-1853976
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Cryptic Hunt
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

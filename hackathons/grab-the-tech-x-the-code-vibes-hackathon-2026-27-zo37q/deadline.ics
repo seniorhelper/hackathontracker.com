@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GRAB THE TECH X The Code Vibes Hackathon 2026–27
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:grab-the-tech-x-the-code-vibes-hackathon-2026-27-zo37q@hackathontracker
+ .com
+DTSTAMP:20261212T055401Z
+DTSTART:20270113T143100Z
+DTEND:20270113T153100Z
+SUMMARY:Deadline: GRAB THE TECH X The Code Vibes Hackathon 2026–27
+DESCRIPTION:INR 100\,000\nDehradun\, Uttarakhand\, India\nCloses Jan 13\, 2
+ 027\, 3:31 PM UTC\nOfficial page: https://unstop.com/hackathons/grab-the-t
+ ech-hackathon-2026-27-grab-the-tech-1842145\nCheck the official rules for 
+ the exact closing time and time zone.\nDetails: https://hackathontracker.c
+ om/hackathons/grab-the-tech-x-the-code-vibes-hackathon-2026-27-zo37q/
+URL:https://unstop.com/hackathons/grab-the-tech-hackathon-2026-27-grab-the-
+ tech-1842145
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: GRAB THE TECH X The Code Vibes Hackathon 2026–27
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mac-a-Thon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:mac-a-thon-ie6gx@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Deadline: Mac-a-Thon
+DESCRIPTION:Hamilton\, ON\, CA\nOfficial page: https://www.mlh.com/events/m
+ ac-a-thon-06\nCheck the official rules for the exact closing time and time
+  zone.\nDetails: https://hackathontracker.com/hackathons/mac-a-thon-ie6gx/
+URL:https://www.mlh.com/events/mac-a-thon-06
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Mac-a-Thon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

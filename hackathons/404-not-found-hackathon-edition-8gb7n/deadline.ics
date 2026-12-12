@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:404 Not Found:Hackathon edition
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:404-not-found-hackathon-edition-8gb7n@hackathontracker.com
+DTSTAMP:20261212T055401Z
+DTSTART:20270110T043000Z
+DTEND:20270110T053000Z
+SUMMARY:Deadline: 404 Not Found:Hackathon edition
+DESCRIPTION:INR 50\,000\nDelhi\, Delhi\, India\nCloses Jan 10\, 2027\, 5:30
+  AM UTC\nOfficial page: https://unstop.com/hackathons/404-not-foundhackath
+ on-edition-404-afterhours-1828118\nCheck the official rules for the exact 
+ closing time and time zone.\nDetails: https://hackathontracker.com/hackath
+ ons/404-not-found-hackathon-edition-8gb7n/
+URL:https://unstop.com/hackathons/404-not-foundhackathon-edition-404-afterh
+ ours-1828118
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: 404 Not Found:Hackathon edition
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

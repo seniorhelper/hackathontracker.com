@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HackNITR 8.0
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hacknitr-8-0-1pw4w@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART:20261231T173000Z
+DTEND:20261231T183000Z
+SUMMARY:Deadline: HackNITR 8.0
+DESCRIPTION:Rourkela\, Odisha\, India\nCloses Dec 31\, 2026\, 6:30 PM UTC\n
+ Official page: https://unstop.com/hackathons/hacknitr-80-nit-rourkela-1856
+ 976\nCheck the official rules for the exact closing time and time zone.\nD
+ etails: https://hackathontracker.com/hackathons/hacknitr-8-0-1pw4w/
+URL:https://unstop.com/hackathons/hacknitr-80-nit-rourkela-1856976
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: HackNITR 8.0
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

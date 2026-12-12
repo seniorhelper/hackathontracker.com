@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DevSprint 2027 - National Online Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:devsprint-2027-national-online-hackathon-q6k12@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART:20261226T140000Z
+DTEND:20261226T150000Z
+SUMMARY:Deadline: DevSprint 2027 - National Online Hackathon
+DESCRIPTION:Online\nCloses Dec 26\, 2026\, 3:00 PM UTC\nOfficial page: http
+ s://unstop.com/hackathons/devsprint-2027-national-online-hackathon-ibm-use
+ r-group-jalandhar-1854634\nCheck the official rules for the exact closing 
+ time and time zone.\nDetails: https://hackathontracker.com/hackathons/devs
+ print-2027-national-online-hackathon-q6k12/
+URL:https://unstop.com/hackathons/devsprint-2027-national-online-hackathon-
+ ibm-user-group-jalandhar-1854634
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: DevSprint 2027 - National Online Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

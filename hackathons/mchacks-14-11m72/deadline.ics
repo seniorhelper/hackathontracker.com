@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:McHacks 14
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:mchacks-14-11m72@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Deadline: McHacks 14
+DESCRIPTION:Montreal\, Quebec\, CA\nOfficial page: https://www.mlh.com/even
+ ts/mchacks-14\nCheck the official rules for the exact closing time and tim
+ e zone.\nDetails: https://hackathontracker.com/hackathons/mchacks-14-11m72
+ /
+URL:https://www.mlh.com/events/mchacks-14
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: McHacks 14
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

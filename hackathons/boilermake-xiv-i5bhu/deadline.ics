@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Boilermake XIV
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:boilermake-xiv-i5bhu@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Deadline: Boilermake XIV
+DESCRIPTION:West Lafayette\, Indiana\, US\nOfficial page: https://www.mlh.c
+ om/events/boilermake-xiv\nCheck the official rules for the exact closing t
+ ime and time zone.\nDetails: https://hackathontracker.com/hackathons/boile
+ rmake-xiv-i5bhu/
+URL:https://www.mlh.com/events/boilermake-xiv
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Boilermake XIV
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

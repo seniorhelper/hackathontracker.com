@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Code Kombat
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:code-kombat-1teh6@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART:20270207T100000Z
+DTEND:20270207T110000Z
+SUMMARY:Deadline: Code Kombat
+DESCRIPTION:INR 30\,000\nOnline\nCloses Feb 7\, 2027\, 11:00 AM UTC\nOffici
+ al page: https://unstop.com/hackathons/code-kombat-d3-2026-tech-fest-iiit-
+ bhubaneswar-international-institute-of-information-technology-iiit-bhubane
+ -1848744\nCheck the official rules for the exact closing time and time zon
+ e.\nDetails: https://hackathontracker.com/hackathons/code-kombat-1teh6/
+URL:https://unstop.com/hackathons/code-kombat-d3-2026-tech-fest-iiit-bhuban
+ eswar-international-institute-of-information-technology-iiit-bhubane-18487
+ 44
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Code Kombat
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

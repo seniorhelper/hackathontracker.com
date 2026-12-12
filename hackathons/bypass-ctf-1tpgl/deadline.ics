@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bypass CTF
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:bypass-ctf-1tpgl@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART:20261225T170000Z
+DTEND:20261225T180000Z
+SUMMARY:Deadline: Bypass CTF
+DESCRIPTION:INR 250\,000\nPune\, Maharashtra\, India + online\nCloses Dec 2
+ 5\, 2026\, 6:00 PM UTC\nOfficial page: https://unstop.com/hackathons/bypas
+ s-ctf-army-institute-of-technology-ait-pune-1850647\nCheck the official ru
+ les for the exact closing time and time zone.\nDetails: https://hackathont
+ racker.com/hackathons/bypass-ctf-1tpgl/
+URL:https://unstop.com/hackathons/bypass-ctf-army-institute-of-technology-a
+ it-pune-1850647
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Bypass CTF
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Skillinf App Design Challenge 2026 – Design the Future of Sk
+ illinf
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:skillinf-app-design-challenge-2026-design-the-future-of-skil-1bq5f@hack
+ athontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART:20261219T173000Z
+DTEND:20261219T183000Z
+SUMMARY:Deadline: Skillinf App Design Challenge 2026 – Design the Future 
+ of Skillinf
+DESCRIPTION:INR 18\,000\nOnline\nCloses Dec 19\, 2026\, 6:30 PM UTC\nOffici
+ al page: https://unstop.com/hackathons/skillinf-app-design-challenge-2026-
+ design-the-future-of-skillinf-skillinf-1849209\nCheck the official rules f
+ or the exact closing time and time zone.\nDetails: https://hackathontracke
+ r.com/hackathons/skillinf-app-design-challenge-2026-design-the-future-of-s
+ kil-1bq5f/
+URL:https://unstop.com/hackathons/skillinf-app-design-challenge-2026-design
+ -the-future-of-skillinf-skillinf-1849209
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Skillinf App Design Challenge 2026 – Design the 
+ Future of Skillinf
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cosmothon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:cosmothon-mjdgw@hackathontracker.com
+DTSTAMP:20261212T055401Z
+DTSTART:20261212T172900Z
+DTEND:20261212T182900Z
+SUMMARY:Deadline: Cosmothon
+DESCRIPTION:Online\nCloses Dec 12\, 2026\, 6:29 PM UTC\nOfficial page: http
+ s://unstop.com/hackathons/cosmothon-cosmino-1843777\nCheck the official ru
+ les for the exact closing time and time zone.\nDetails: https://hackathont
+ racker.com/hackathons/cosmothon-mjdgw/
+URL:https://unstop.com/hackathons/cosmothon-cosmino-1843777
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Cosmothon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

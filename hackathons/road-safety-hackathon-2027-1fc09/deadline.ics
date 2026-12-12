@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Road Safety Hackathon 2027
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:road-safety-hackathon-2027-1fc09@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART:20261220T172900Z
+DTEND:20261220T182900Z
+SUMMARY:Deadline: Road Safety Hackathon 2027
+DESCRIPTION:Online\nCloses Dec 20\, 2026\, 6:29 PM UTC\nOfficial page: http
+ s://unstop.com/hackathons/road-safety-innovation-challenge-and-hackathon-2
+ 027-iit-madras-1849206\nCheck the official rules for the exact closing tim
+ e and time zone.\nDetails: https://hackathontracker.com/hackathons/road-sa
+ fety-hackathon-2027-1fc09/
+URL:https://unstop.com/hackathons/road-safety-innovation-challenge-and-hack
+ athon-2027-iit-madras-1849206
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Road Safety Hackathon 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

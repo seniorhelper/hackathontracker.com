@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PeakHacks 2027
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:peakhacks-2027-2npk9@hackathontracker.com
+DTSTAMP:20261212T055359Z
+DTSTART:20270117T043000Z
+DTEND:20270117T053000Z
+SUMMARY:Deadline: PeakHacks 2027
+DESCRIPTION:Hamirpur\, Himachal Pradesh\, India\nCloses Jan 17\, 2027\, 5:3
+ 0 AM UTC\nOfficial page: https://peakhacks-2027.devfolio.co/\nCheck the of
+ ficial rules for the exact closing time and time zone.\nDetails: https://h
+ ackathontracker.com/hackathons/peakhacks-2027-2npk9/
+URL:https://peakhacks-2027.devfolio.co/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: PeakHacks 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Craft N Code (Maharashtra)
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:craft-n-code-maharashtra-gwqpi@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART:20270206T093003Z
+DTEND:20270206T103003Z
+SUMMARY:Deadline: Craft N Code (Maharashtra)
+DESCRIPTION:INR 50\,000\nNagpur\, Maharashtra\, India\nCloses Feb 6\, 2027\
+ , 10:30 AM UTC\nOfficial page: https://unstop.com/hackathons/craft-n-code-
+ maharashtra-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-
+ information-technology-1747120\nCheck the official rules for the exact clo
+ sing time and time zone.\nDetails: https://hackathontracker.com/hackathons
+ /craft-n-code-maharashtra-gwqpi/
+URL:https://unstop.com/hackathons/craft-n-code-maharashtra-d3-2026-tech-fes
+ t-iiit-bhubaneswar-international-institute-of-information-technology-17471
+ 20
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Craft N Code (Maharashtra)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

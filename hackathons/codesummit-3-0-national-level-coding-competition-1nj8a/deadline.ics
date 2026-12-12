@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Codesummit 3.0 – National Level Coding Competition
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:codesummit-3-0-national-level-coding-competition-1nj8a@hackathontracker
+ .com
+DTSTAMP:20261212T055401Z
+DTSTART:20270102T063000Z
+DTEND:20270102T073000Z
+SUMMARY:Deadline: Codesummit 3.0 – National Level Coding Competition
+DESCRIPTION:INR 50\,000\nNavi Mumbai\, Maharashtra\, India + online\nCloses
+  Jan 2\, 2027\, 7:30 AM UTC\nOfficial page: https://unstop.com/hackathons/
+ codesummit-30-national-level-coding-competition-dy-patil-ramrao-adik-insti
+ tute-of-technology-rait-navi-mumbai-1844897\nCheck the official rules for 
+ the exact closing time and time zone.\nDetails: https://hackathontracker.c
+ om/hackathons/codesummit-3-0-national-level-coding-competition-1nj8a/
+URL:https://unstop.com/hackathons/codesummit-30-national-level-coding-compe
+ tition-dy-patil-ramrao-adik-institute-of-technology-rait-navi-mumbai-18448
+ 97
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Codesummit 3.0 – National Level Coding Competiti
+ on
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

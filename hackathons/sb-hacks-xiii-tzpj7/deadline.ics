@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SB Hacks XIII
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:sb-hacks-xiii-tzpj7@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: SB Hacks XIII
+DESCRIPTION:Isla Vista\, CA\, US\nOfficial page: https://www.mlh.com/events
+ /sb-hacks-xiii\nCheck the official rules for the exact closing time and ti
+ me zone.\nDetails: https://hackathontracker.com/hackathons/sb-hacks-xiii-t
+ zpj7/
+URL:https://www.mlh.com/events/sb-hacks-xiii
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: SB Hacks XIII
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

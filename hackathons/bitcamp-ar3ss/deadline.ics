@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bitcamp
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:bitcamp-ar3ss@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Deadline: Bitcamp
+DESCRIPTION:College Park\, Maryland\, US\nOfficial page: https://www.mlh.co
+ m/events/bitcamp-1e-d04c\nCheck the official rules for the exact closing t
+ ime and time zone.\nDetails: https://hackathontracker.com/hackathons/bitca
+ mp-ar3ss/
+URL:https://www.mlh.com/events/bitcamp-1e-d04c
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Bitcamp
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

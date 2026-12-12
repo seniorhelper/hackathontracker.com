@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ConUHacksXI
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:conuhacksxi-17jzr@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Deadline: ConUHacksXI
+DESCRIPTION:Montreal\, QC\, CA\nOfficial page: https://www.mlh.com/events/c
+ onuhacksxi\nCheck the official rules for the exact closing time and time z
+ one.\nDetails: https://hackathontracker.com/hackathons/conuhacksxi-17jzr/
+URL:https://www.mlh.com/events/conuhacksxi
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: ConUHacksXI
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

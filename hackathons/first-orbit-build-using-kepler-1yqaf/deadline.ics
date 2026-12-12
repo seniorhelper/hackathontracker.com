@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:First Orbit — Build using Kepler
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:first-orbit-build-using-kepler-1yqaf@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART:20261229T172900Z
+DTEND:20261229T182900Z
+SUMMARY:Deadline: First Orbit — Build using Kepler
+DESCRIPTION:INR 30\,000\nOnline\nCloses Dec 29\, 2026\, 6:29 PM UTC\nOffici
+ al page: https://unstop.com/hackathons/first-orbit-build-using-kepler-ai-c
+ harge-labs-1856637\nCheck the official rules for the exact closing time an
+ d time zone.\nDetails: https://hackathontracker.com/hackathons/first-orbit
+ -build-using-kepler-1yqaf/
+URL:https://unstop.com/hackathons/first-orbit-build-using-kepler-ai-charge-
+ labs-1856637
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: First Orbit — Build using Kepler
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

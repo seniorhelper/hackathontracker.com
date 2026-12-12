@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Protothon 2k26
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:protothon-2k26-14haf@hackathontracker.com
+DTSTAMP:20261212T055401Z
+DTSTART:20270108T063000Z
+DTEND:20270108T073000Z
+SUMMARY:Deadline: Protothon 2k26
+DESCRIPTION:Chennai\, Tamil Nadu\, India\nCloses Jan 8\, 2027\, 7:30 AM UTC
+ \nOfficial page: https://unstop.com/hackathons/protothon-2k26-hindustan-in
+ stitute-of-technology-and-science-hits-chennai-1814983\nCheck the official
+  rules for the exact closing time and time zone.\nDetails: https://hackath
+ ontracker.com/hackathons/protothon-2k26-14haf/
+URL:https://unstop.com/hackathons/protothon-2k26-hindustan-institute-of-tec
+ hnology-and-science-hits-chennai-1814983
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Protothon 2k26
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

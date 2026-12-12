@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CODEATHON '27 – Innovate. Build. Transform.
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:codeathon-27-innovate-build-transform-u2fgz@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART:20270103T173000Z
+DTEND:20270103T183000Z
+SUMMARY:Deadline: CODEATHON '27 – Innovate. Build. Transform.
+DESCRIPTION:INR 35\,000\nCoimbatore\, Tamil Nadu\, India + online\nCloses J
+ an 3\, 2027\, 6:30 PM UTC\nOfficial page: https://unstop.com/hackathons/co
+ deathon-27-innovate-build-transform-sri-eshwar-college-of-engineering-sece
+ -1852523\nCheck the official rules for the exact closing time and time zon
+ e.\nDetails: https://hackathontracker.com/hackathons/codeathon-27-innovate
+ -build-transform-u2fgz/
+URL:https://unstop.com/hackathons/codeathon-27-innovate-build-transform-sri
+ -eshwar-college-of-engineering-sece-1852523
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: CODEATHON '27 – Innovate. Build. Transform.
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

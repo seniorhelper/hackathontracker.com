@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Westlake_Chaparrals_Hack
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:westlake-chaparrals-hack-1s9dj@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Deadline: Westlake_Chaparrals_Hack
+DESCRIPTION:Online\nOfficial page: https://chaparrals.devpost.com/\nCheck t
+ he official rules for the exact closing time and time zone.\nDetails: http
+ s://hackathontracker.com/hackathons/westlake-chaparrals-hack-1s9dj/
+URL:https://chaparrals.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Westlake_Chaparrals_Hack
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

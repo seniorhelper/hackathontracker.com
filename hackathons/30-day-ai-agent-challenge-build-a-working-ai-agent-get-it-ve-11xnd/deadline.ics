@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:30-Day AI Agent Challenge – Build a Working AI Agent\, Get I
+ t Verified | OfEd Professionals
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:30-day-ai-agent-challenge-build-a-working-ai-agent-get-it-ve-11xnd@hack
+ athontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART:20270106T173000Z
+DTEND:20270106T183000Z
+SUMMARY:Deadline: 30-Day AI Agent Challenge – Build a Working AI Agent\, 
+ Get It Verified | OfEd Professionals
+DESCRIPTION:Online\nCloses Jan 6\, 2027\, 6:30 PM UTC\nOfficial page: https
+ ://unstop.com/hackathons/30-day-ai-agent-challenge-build-a-working-ai-agen
+ t-get-it-verified-ofed-professionals-ofpeople-foundation-1850452\nCheck th
+ e official rules for the exact closing time and time zone.\nDetails: https
+ ://hackathontracker.com/hackathons/30-day-ai-agent-challenge-build-a-worki
+ ng-ai-agent-get-it-ve-11xnd/
+URL:https://unstop.com/hackathons/30-day-ai-agent-challenge-build-a-working
+ -ai-agent-get-it-verified-ofed-professionals-ofpeople-foundation-1850452
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: 30-Day AI Agent Challenge – Build a Working AI A
+ gent\, Get It Verified | OfEd Professionals
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

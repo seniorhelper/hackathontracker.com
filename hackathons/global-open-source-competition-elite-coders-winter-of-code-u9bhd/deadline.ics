@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Global Open source competition (Elite Coders Winter of Code)
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:global-open-source-competition-elite-coders-winter-of-code-u9bhd@hackat
+ hontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Global Open source competition (Elite Coders Winter of Co
+ de)
+DESCRIPTION:Online\nOfficial page: https://ecwoc.devpost.com/\nCheck the of
+ ficial rules for the exact closing time and time zone.\nDetails: https://h
+ ackathontracker.com/hackathons/global-open-source-competition-elite-coders
+ -winter-of-code-u9bhd/
+URL:https://ecwoc.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Global Open source competition (Elite Coders Winte
+ r of Code)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

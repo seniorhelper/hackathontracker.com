@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sherlock'D : A Detective-Themed CTF Challenge
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:sherlock-d-a-detective-themed-ctf-challenge-123ij@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART:20270130T172900Z
+DTEND:20270130T182900Z
+SUMMARY:Deadline: Sherlock'D : A Detective-Themed CTF Challenge
+DESCRIPTION:Online\nCloses Jan 30\, 2027\, 6:29 PM UTC\nOfficial page: http
+ s://unstop.com/hackathons/sherlockd-a-detective-themed-capture-the-flag-ch
+ allenge-rv-college-of-engineering-rvce-bangalore-1847407\nCheck the offici
+ al rules for the exact closing time and time zone.\nDetails: https://hacka
+ thontracker.com/hackathons/sherlock-d-a-detective-themed-ctf-challenge-123
+ ij/
+URL:https://unstop.com/hackathons/sherlockd-a-detective-themed-capture-the-
+ flag-challenge-rv-college-of-engineering-rvce-bangalore-1847407
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Sherlock'D : A Detective-Themed CTF Challenge
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

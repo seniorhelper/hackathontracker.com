@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HackNexus’27
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hacknexus-27-jw6x4@hackathontracker.com
+DTSTAMP:20261212T055401Z
+DTSTART:20270126T173000Z
+DTEND:20270126T183000Z
+SUMMARY:Deadline: HackNexus’27
+DESCRIPTION:INR 22\,500\nCoimbatore\, Tamil Nadu\, India\nCloses Jan 26\, 2
+ 027\, 6:30 PM UTC\nOfficial page: https://unstop.com/hackathons/hacknexus2
+ 7-kpr-institution-of-engineering-and-technology-1825823\nCheck the officia
+ l rules for the exact closing time and time zone.\nDetails: https://hackat
+ hontracker.com/hackathons/hacknexus-27-jw6x4/
+URL:https://unstop.com/hackathons/hacknexus27-kpr-institution-of-engineerin
+ g-and-technology-1825823
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: HackNexus’27
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Steel City Codes Healthcare Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:steel-city-codes-healthcare-hackathon-1d9vl@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Steel City Codes Healthcare Hackathon
+DESCRIPTION:Online\nOfficial page: https://scc-healthcare-hackathon.devpost
+ .com/\nCheck the official rules for the exact closing time and time zone.\
+ nDetails: https://hackathontracker.com/hackathons/steel-city-codes-healthc
+ are-hackathon-1d9vl/
+URL:https://scc-healthcare-hackathon.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Steel City Codes Healthcare Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

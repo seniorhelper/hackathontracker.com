@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Realms 2.0 – National XR Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:realms-2-0-national-xr-hackathon-p84h1@hackathontracker.com
+DTSTAMP:20261212T055401Z
+DTSTART:20270118T113000Z
+DTEND:20270118T123000Z
+SUMMARY:Deadline: Realms 2.0 – National XR Hackathon
+DESCRIPTION:INR 150\,000\nMumbai\, Maharashtra\, India + online\nCloses Jan
+  18\, 2027\, 12:30 PM UTC\nOfficial page: https://unstop.com/hackathons/re
+ alms-20-national-xr-hackathon-kj-somaiya-college-of-science-commerce-mumba
+ i-maharashtra-1844916\nCheck the official rules for the exact closing time
+  and time zone.\nDetails: https://hackathontracker.com/hackathons/realms-2
+ -0-national-xr-hackathon-p84h1/
+URL:https://unstop.com/hackathons/realms-20-national-xr-hackathon-kj-somaiy
+ a-college-of-science-commerce-mumbai-maharashtra-1844916
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Realms 2.0 – National XR Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

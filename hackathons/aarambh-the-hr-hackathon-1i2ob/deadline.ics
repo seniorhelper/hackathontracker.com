@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AARAMBH -The HR Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:aarambh-the-hr-hackathon-1i2ob@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART:20270130T173000Z
+DTEND:20270130T183000Z
+SUMMARY:Deadline: AARAMBH -The HR Hackathon
+DESCRIPTION:Online\nCloses Jan 30\, 2027\, 6:30 PM UTC\nOfficial page: http
+ s://unstop.com/hackathons/aarambh-the-hr-hackathon-mishuk-labs-1853268\nCh
+ eck the official rules for the exact closing time and time zone.\nDetails:
+  https://hackathontracker.com/hackathons/aarambh-the-hr-hackathon-1i2ob/
+URL:https://unstop.com/hackathons/aarambh-the-hr-hackathon-mishuk-labs-1853
+ 268
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: AARAMBH -The HR Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

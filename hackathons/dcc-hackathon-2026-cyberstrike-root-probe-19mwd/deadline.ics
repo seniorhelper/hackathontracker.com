@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DCC Hackathon 2026 – CyberStrike | ROOT PROBE
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:dcc-hackathon-2026-cyberstrike-root-probe-19mwd@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART:20261213T172900Z
+DTEND:20261213T182900Z
+SUMMARY:Deadline: DCC Hackathon 2026 – CyberStrike | ROOT PROBE
+DESCRIPTION:Mumbai\, Maharashtra\, India\nCloses Dec 13\, 2026\, 6:29 PM UT
+ C\nOfficial page: https://unstop.com/hackathons/dcc-hackathon-2026-cyberst
+ rike-root-probe-jai-hind-college-mumbai-maharashtra-1840666\nCheck the off
+ icial rules for the exact closing time and time zone.\nDetails: https://ha
+ ckathontracker.com/hackathons/dcc-hackathon-2026-cyberstrike-root-probe-19
+ mwd/
+URL:https://unstop.com/hackathons/dcc-hackathon-2026-cyberstrike-root-probe
+ -jai-hind-college-mumbai-maharashtra-1840666
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: DCC Hackathon 2026 – CyberStrike | ROOT PROBE
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

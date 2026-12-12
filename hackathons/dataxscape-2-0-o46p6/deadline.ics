@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DATAXSCAPE 2.0
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:dataxscape-2-0-o46p6@hackathontracker.com
+DTSTAMP:20261212T055401Z
+DTSTART:20261220T172900Z
+DTEND:20261220T182900Z
+SUMMARY:Deadline: DATAXSCAPE 2.0
+DESCRIPTION:Thiruvallur\, Tamil Nadu\, India\nCloses Dec 20\, 2026\, 6:29 P
+ M UTC\nOfficial page: https://unstop.com/hackathons/dataxscape-20-panimala
+ r-engineering-college-pec-chennai-1834806\nCheck the official rules for th
+ e exact closing time and time zone.\nDetails: https://hackathontracker.com
+ /hackathons/dataxscape-2-0-o46p6/
+URL:https://unstop.com/hackathons/dataxscape-20-panimalar-engineering-colle
+ ge-pec-chennai-1834806
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: DATAXSCAPE 2.0
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

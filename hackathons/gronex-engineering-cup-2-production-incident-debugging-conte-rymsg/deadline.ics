@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gronex Engineering Cup #2: Production Incident Debugging Conte
+ st
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:gronex-engineering-cup-2-production-incident-debugging-conte-rymsg@hack
+ athontracker.com
+DTSTAMP:20261212T055401Z
+DTSTART:20261218T133000Z
+DTEND:20261218T143000Z
+SUMMARY:Deadline: Gronex Engineering Cup #2: Production Incident Debugging 
+ Contest
+DESCRIPTION:Online\nCloses Dec 18\, 2026\, 2:30 PM UTC\nOfficial page: http
+ s://unstop.com/hackathons/gronex-engineering-cup-2-production-incident-deb
+ ugging-contest-gronex-1847086\nCheck the official rules for the exact clos
+ ing time and time zone.\nDetails: https://hackathontracker.com/hackathons/
+ gronex-engineering-cup-2-production-incident-debugging-conte-rymsg/
+URL:https://unstop.com/hackathons/gronex-engineering-cup-2-production-incid
+ ent-debugging-contest-gronex-1847086
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Gronex Engineering Cup #2: Production Incident Deb
+ ugging Contest
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

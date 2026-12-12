@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Beyond Limits 2027
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:beyond-limits-2027-1f53x@hackathontracker.com
+DTSTAMP:20261212T055401Z
+DTSTART:20270424T083300Z
+DTEND:20270424T093300Z
+SUMMARY:Deadline: Beyond Limits 2027
+DESCRIPTION:INR 450\,000\nOnline\nCloses Apr 24\, 2027\, 9:33 AM UTC\nOffic
+ ial page: https://unstop.com/hackathons/beyond-limits-2027-beunwrapd-18440
+ 80\nCheck the official rules for the exact closing time and time zone.\nDe
+ tails: https://hackathontracker.com/hackathons/beyond-limits-2027-1f53x/
+URL:https://unstop.com/hackathons/beyond-limits-2027-beunwrapd-1844080
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Beyond Limits 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GENESIS 6 (2027) – National Game Jam & Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:genesis-6-2027-national-game-jam-hackathon-1678p@hackathontracker.com
+DTSTAMP:20261212T055401Z
+DTSTART:20270306T053100Z
+DTEND:20270306T063100Z
+SUMMARY:Deadline: GENESIS 6 (2027) – National Game Jam & Hackathon
+DESCRIPTION:INR 60\,000\nPune Division\, Maharashtra\, India + online\nClos
+ es Mar 6\, 2027\, 6:31 AM UTC\nOfficial page: https://unstop.com/hackathon
+ s/genesis-6-army-institute-of-technologypune-1836681\nCheck the official r
+ ules for the exact closing time and time zone.\nDetails: https://hackathon
+ tracker.com/hackathons/genesis-6-2027-national-game-jam-hackathon-1678p/
+URL:https://unstop.com/hackathons/genesis-6-army-institute-of-technologypun
+ e-1836681
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: GENESIS 6 (2027) – National Game Jam & Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

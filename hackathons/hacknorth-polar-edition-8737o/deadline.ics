@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HackNorth: Polar Edition
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hacknorth-polar-edition-8737o@hackathontracker.com
+DTSTAMP:20261212T055359Z
+DTSTART:20261218T060000Z
+DTEND:20261218T070000Z
+SUMMARY:Deadline: HackNorth: Polar Edition
+DESCRIPTION:Chennai\, Tamil Nadu\, India\nCloses Dec 18\, 2026\, 7:00 AM UT
+ C\nOfficial page: https://hacknorth.devfolio.co/\nCheck the official rules
+  for the exact closing time and time zone.\nDetails: https://hackathontrac
+ ker.com/hackathons/hacknorth-polar-edition-8737o/
+URL:https://hacknorth.devfolio.co/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: HackNorth: Polar Edition
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

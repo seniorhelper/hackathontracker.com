@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AI-Agentathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:ai-agentathon-107mx@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Deadline: AI-Agentathon
+DESCRIPTION:$375 in prizes\nSri Eshwar College of Engineering\nOfficial pag
+ e: https://ai-agentathon.devpost.com/\nCheck the official rules for the ex
+ act closing time and time zone.\nDetails: https://hackathontracker.com/hac
+ kathons/ai-agentathon-107mx/
+URL:https://ai-agentathon.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: AI-Agentathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

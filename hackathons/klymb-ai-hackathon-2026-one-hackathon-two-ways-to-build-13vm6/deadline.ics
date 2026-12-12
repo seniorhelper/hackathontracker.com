@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Klymb AI Hackathon 2026: One Hackathon\, Two Ways to Build
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:klymb-ai-hackathon-2026-one-hackathon-two-ways-to-build-13vm6@hackathon
+ tracker.com
+DTSTAMP:20261212T055400Z
+DTSTART:20261218T103000Z
+DTEND:20261218T113000Z
+SUMMARY:Deadline: Klymb AI Hackathon 2026: One Hackathon\, Two Ways to Buil
+ d
+DESCRIPTION:Online\nCloses Dec 18\, 2026\, 11:30 AM UTC\nOfficial page: htt
+ ps://unstop.com/hackathons/klymb-ai-hackathon-2026-one-hackathon-two-ways-
+ to-build-klymb-ai-1851398\nCheck the official rules for the exact closing 
+ time and time zone.\nDetails: https://hackathontracker.com/hackathons/klym
+ b-ai-hackathon-2026-one-hackathon-two-ways-to-build-13vm6/
+URL:https://unstop.com/hackathons/klymb-ai-hackathon-2026-one-hackathon-two
+ -ways-to-build-klymb-ai-1851398
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Klymb AI Hackathon 2026: One Hackathon\, Two Ways 
+ to Build
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

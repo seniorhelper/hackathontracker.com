@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NeuroQuest - Exploring the Science of the Mind
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:neuroquest-exploring-the-science-of-the-mind-1v9zl@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Deadline: NeuroQuest - Exploring the Science of the Mind
+DESCRIPTION:Online\nOfficial page: https://neuro-quest.devpost.com/\nCheck 
+ the official rules for the exact closing time and time zone.\nDetails: htt
+ ps://hackathontracker.com/hackathons/neuroquest-exploring-the-science-of-t
+ he-mind-1v9zl/
+URL:https://neuro-quest.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: NeuroQuest - Exploring the Science of the Mind
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

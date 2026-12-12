@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BurHacks - AI For The Little Things
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:burhacks-ai-for-the-little-things-1ors3@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Deadline: BurHacks - AI For The Little Things
+DESCRIPTION:$2\,090 in prizes\nOnline\nOfficial page: https://burhacks.devp
+ ost.com/\nCheck the official rules for the exact closing time and time zon
+ e.\nDetails: https://hackathontracker.com/hackathons/burhacks-ai-for-the-l
+ ittle-things-1ors3/
+URL:https://burhacks.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: BurHacks - AI For The Little Things
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

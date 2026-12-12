@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OrbitX - Premier Hackathon by Cosmos: The Science Club
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:orbitx-premier-hackathon-by-cosmos-the-science-club-m95hg@hackathontrac
+ ker.com
+DTSTAMP:20261212T055400Z
+DTSTART:20270115T113000Z
+DTEND:20270115T123000Z
+SUMMARY:Deadline: OrbitX - Premier Hackathon by Cosmos: The Science Club
+DESCRIPTION:INR 25\,000\nJaipur\, Rajasthan\, India + online\nCloses Jan 15
+ \, 2027\, 12:30 PM UTC\nOfficial page: https://unstop.com/hackathons/orbit
+ x-premier-hackathon-by-cosmos-the-science-club-manipal-university-mu-jaipu
+ r-1801235\nCheck the official rules for the exact closing time and time zo
+ ne.\nDetails: https://hackathontracker.com/hackathons/orbitx-premier-hacka
+ thon-by-cosmos-the-science-club-m95hg/
+URL:https://unstop.com/hackathons/orbitx-premier-hackathon-by-cosmos-the-sc
+ ience-club-manipal-university-mu-jaipur-1801235
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: OrbitX - Premier Hackathon by Cosmos: The Science 
+ Club
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

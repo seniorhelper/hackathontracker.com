@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VishwaNova 2.0 - National Level Project Competition
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:vishwanova-2-0-national-level-project-competition-o65b3@hackathontracke
+ r.com
+DTSTAMP:20261212T055400Z
+DTSTART:20270130T133000Z
+DTEND:20270130T143000Z
+SUMMARY:Deadline: VishwaNova 2.0 - National Level Project Competition
+DESCRIPTION:INR 300\,000\nPune\, Maharashtra\, India\nCloses Jan 30\, 2027\
+ , 2:30 PM UTC\nOfficial page: https://unstop.com/hackathons/vishwanova-20-
+ mit-world-peace-university-pune-maharashtra-1830666\nCheck the official ru
+ les for the exact closing time and time zone.\nDetails: https://hackathont
+ racker.com/hackathons/vishwanova-2-0-national-level-project-competition-o6
+ 5b3/
+URL:https://unstop.com/hackathons/vishwanova-20-mit-world-peace-university-
+ pune-maharashtra-1830666
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: VishwaNova 2.0 - National Level Project Competitio
+ n
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

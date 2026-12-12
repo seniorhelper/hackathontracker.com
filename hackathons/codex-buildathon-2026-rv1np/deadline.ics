@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CODEX Buildathon 2026
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:codex-buildathon-2026-rv1np@hackathontracker.com
+DTSTAMP:20261212T055401Z
+DTSTART:20271130T173000Z
+DTEND:20271130T183000Z
+SUMMARY:Deadline: CODEX Buildathon 2026
+DESCRIPTION:INR 5\,000\nOnline\nCloses Nov 30\, 2027\, 6:30 PM UTC\nOfficia
+ l page: https://unstop.com/hackathons/codex-buildathon-2026-xerox-1839978\
+ nCheck the official rules for the exact closing time and time zone.\nDetai
+ ls: https://hackathontracker.com/hackathons/codex-buildathon-2026-rv1np/
+URL:https://unstop.com/hackathons/codex-buildathon-2026-xerox-1839978
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: CODEX Buildathon 2026
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

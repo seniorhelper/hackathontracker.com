@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PromptWars X AITH Kanpur
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:promptwars-x-aith-kanpur-10vk8@hackathontracker.com
+DTSTAMP:20261212T055401Z
+DTSTART:20261226T110036Z
+DTEND:20261226T120036Z
+SUMMARY:Deadline: PromptWars X AITH Kanpur
+DESCRIPTION:INR 10\,000\nKanpur\, Uttar Pradesh\, India\nCloses Dec 26\, 20
+ 26\, 12:00 PM UTC\nOfficial page: https://unstop.com/hackathons/promptwars
+ -x-aith-dr-ambedkar-institute-of-technology-for-divyangjan-1807596\nCheck 
+ the official rules for the exact closing time and time zone.\nDetails: htt
+ ps://hackathontracker.com/hackathons/promptwars-x-aith-kanpur-10vk8/
+URL:https://unstop.com/hackathons/promptwars-x-aith-dr-ambedkar-institute-o
+ f-technology-for-divyangjan-1807596
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: PromptWars X AITH Kanpur
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

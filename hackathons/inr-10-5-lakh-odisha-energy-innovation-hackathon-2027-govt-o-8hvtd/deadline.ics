@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:INR 10.5 Lakh Odisha Energy Innovation Hackathon 2027 | Govt o
+ f Odisha × PanIIT
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:inr-10-5-lakh-odisha-energy-innovation-hackathon-2027-govt-o-8hvtd@hack
+ athontracker.com
+DTSTAMP:20261212T055401Z
+DTSTART:20261222T172900Z
+DTEND:20261222T182900Z
+SUMMARY:Deadline: INR 10.5 Lakh Odisha Energy Innovation Hackathon 2027 | G
+ ovt of Odisha × PanIIT
+DESCRIPTION:INR 175\,000\nOnline\nCloses Dec 22\, 2026\, 6:29 PM UTC\nOffic
+ ial page: https://unstop.com/hackathons/odisha-energy-innovation-challenge
+ -hackathon-2027-odisha-energy-innovation-challange-hackathon-2027-paniit-a
+ l-1836876\nCheck the official rules for the exact closing time and time zo
+ ne.\nDetails: https://hackathontracker.com/hackathons/inr-10-5-lakh-odisha
+ -energy-innovation-hackathon-2027-govt-o-8hvtd/
+URL:https://unstop.com/hackathons/odisha-energy-innovation-challenge-hackat
+ hon-2027-odisha-energy-innovation-challange-hackathon-2027-paniit-al-18368
+ 76
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: INR 10.5 Lakh Odisha Energy Innovation Hackathon 2
+ 027 | Govt of Odisha × PanIIT
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BioDiscovery: Exploring the Science of Life
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:biodiscovery-exploring-the-science-of-life-1vjz7@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Deadline: BioDiscovery: Exploring the Science of Life
+DESCRIPTION:Online\nOfficial page: https://biodiscovery.devpost.com/\nCheck
+  the official rules for the exact closing time and time zone.\nDetails: ht
+ tps://hackathontracker.com/hackathons/biodiscovery-exploring-the-science-o
+ f-life-1vjz7/
+URL:https://biodiscovery.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: BioDiscovery: Exploring the Science of Life
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

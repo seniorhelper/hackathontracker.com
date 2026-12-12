@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CodeOfDuty Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:codeofduty-hackathon-17ay2@hackathontracker.com
+DTSTAMP:20261212T055401Z
+DTSTART:20270106T033045Z
+DTEND:20270106T043045Z
+SUMMARY:Deadline: CodeOfDuty Hackathon
+DESCRIPTION:Online\nCloses Jan 6\, 2027\, 4:30 AM UTC\nOfficial page: https
+ ://unstop.com/hackathons/codeofduty-hackathon-wecodecoders-1845013\nCheck 
+ the official rules for the exact closing time and time zone.\nDetails: htt
+ ps://hackathontracker.com/hackathons/codeofduty-hackathon-17ay2/
+URL:https://unstop.com/hackathons/codeofduty-hackathon-wecodecoders-1845013
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: CodeOfDuty Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

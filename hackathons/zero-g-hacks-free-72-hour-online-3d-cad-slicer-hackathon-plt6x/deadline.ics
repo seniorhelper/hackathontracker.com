@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Zero-G Hacks — Free 72-Hour Online 3D CAD & Slicer Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:zero-g-hacks-free-72-hour-online-3d-cad-slicer-hackathon-plt6x@hackatho
+ ntracker.com
+DTSTAMP:20261212T055401Z
+DTSTART:20261214T173000Z
+DTEND:20261214T183000Z
+SUMMARY:Deadline: Zero-G Hacks — Free 72-Hour Online 3D CAD & Slicer Hack
+ athon
+DESCRIPTION:Online\nCloses Dec 14\, 2026\, 6:30 PM UTC\nOfficial page: http
+ s://unstop.com/hackathons/zero-g-hacks-free-72-hour-online-3d-cad-slicer-h
+ ackathon-zero-g-hacks-1837449\nCheck the official rules for the exact clos
+ ing time and time zone.\nDetails: https://hackathontracker.com/hackathons/
+ zero-g-hacks-free-72-hour-online-3d-cad-slicer-hackathon-plt6x/
+URL:https://unstop.com/hackathons/zero-g-hacks-free-72-hour-online-3d-cad-s
+ licer-hackathon-zero-g-hacks-1837449
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Zero-G Hacks — Free 72-Hour Online 3D CAD & Slic
+ er Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

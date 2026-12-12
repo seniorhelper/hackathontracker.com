@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MeetAndHack Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:meetandhack-hackathon-1m5tr@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART:20270108T033159Z
+DTEND:20270108T043159Z
+SUMMARY:Deadline: MeetAndHack Hackathon
+DESCRIPTION:Online\nCloses Jan 8\, 2027\, 4:31 AM UTC\nOfficial page: https
+ ://unstop.com/hackathons/meetandhack-hackathon-buildx-1847820\nCheck the o
+ fficial rules for the exact closing time and time zone.\nDetails: https://
+ hackathontracker.com/hackathons/meetandhack-hackathon-1m5tr/
+URL:https://unstop.com/hackathons/meetandhack-hackathon-buildx-1847820
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: MeetAndHack Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

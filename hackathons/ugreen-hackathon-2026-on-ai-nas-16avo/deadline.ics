@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UGREEN Hackathon 2026 on AI NAS
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:ugreen-hackathon-2026-on-ai-nas-16avo@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Deadline: UGREEN Hackathon 2026 on AI NAS
+DESCRIPTION:$46\,000 in prizes\nOnline\nOfficial page: https://ugreenhackat
+ hon.devpost.com/\nCheck the official rules for the exact closing time and 
+ time zone.\nDetails: https://hackathontracker.com/hackathons/ugreen-hackat
+ hon-2026-on-ai-nas-16avo/
+URL:https://ugreenhackathon.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: UGREEN Hackathon 2026 on AI NAS
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

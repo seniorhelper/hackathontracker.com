@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HackTheFuture Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hackthefuture-hackathon-1upob@hackathontracker.com
+DTSTAMP:20261212T055401Z
+DTSTART:20270104T033120Z
+DTEND:20270104T043120Z
+SUMMARY:Deadline: HackTheFuture Hackathon
+DESCRIPTION:Online\nCloses Jan 4\, 2027\, 4:31 AM UTC\nOfficial page: https
+ ://unstop.com/hackathons/hackthefuture-hackathon-buildx-1839918\nCheck the
+  official rules for the exact closing time and time zone.\nDetails: https:
+ //hackathontracker.com/hackathons/hackthefuture-hackathon-1upob/
+URL:https://unstop.com/hackathons/hackthefuture-hackathon-buildx-1839918
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: HackTheFuture Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

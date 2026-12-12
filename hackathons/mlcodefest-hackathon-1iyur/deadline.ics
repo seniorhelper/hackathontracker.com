@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MLCodefest Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:mlcodefest-hackathon-1iyur@hackathontracker.com
+DTSTAMP:20261212T055400Z
+DTSTART:20270226T063000Z
+DTEND:20270226T073000Z
+SUMMARY:Deadline: MLCodefest Hackathon
+DESCRIPTION:Jodhpur\, Rajasthan\, India\nCloses Feb 26\, 2027\, 7:30 AM UTC
+ \nOfficial page: https://unstop.com/hackathons/mlcodefest-hackathon-promet
+ eo-70-indian-institute-of-technology-iit-jodhpur-1852166\nCheck the offici
+ al rules for the exact closing time and time zone.\nDetails: https://hacka
+ thontracker.com/hackathons/mlcodefest-hackathon-1iyur/
+URL:https://unstop.com/hackathons/mlcodefest-hackathon-prometeo-70-indian-i
+ nstitute-of-technology-iit-jodhpur-1852166
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: MLCodefest Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

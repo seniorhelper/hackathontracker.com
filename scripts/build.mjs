@@ -793,6 +793,15 @@ await page({
 <p>The ten scored events with the most sign-ups. Their median is ${money(median(big.map((e) => e.perReg)))} per entrant, against ${money(PEERS.all)} for all scored events.</p>
 <table class="facts-table"><thead><tr><th scope="col">Hackathon</th><th scope="col">Prizes</th><th scope="col">Signed up</th><th scope="col">Per entrant</th></tr></thead><tbody>${big.map(row).join('')}</tbody></table>
 ${orgs.length ? `<h2>Organizers with several open events</h2><ul>${orgs.map(([o, n]) => `<li>${esc(o)}: ${n} open listings</li>`).join('')}</ul>` : ''}
+<h2>How many sign-ups actually submit?</h2>
+<p>Sign-up counts overstate the real field, so we measured the gap. We took 153 Devpost hackathons that ended between Oct 3 and Oct 13, 2026 and had at least 50 sign-ups. For each, we compared the participant count with the number of projects in its public gallery (checked Dec 13, 2026). Thirty-one had no public projects yet and were left out, which leaves 122.</p>
+<table class="facts-table"><thead><tr><th scope="col">Group</th><th scope="col">Events</th><th scope="col">Median projects per sign-up</th></tr></thead><tbody>
+<tr><td>All</td><td>122</td><td>14% (about 1 in 7)</td></tr>
+<tr><td>Online</td><td>43</td><td>9.6%</td></tr>
+<tr><td>In person or hybrid</td><td>79</td><td>17%</td></tr>
+<tr><td>500 or more sign-ups</td><td>17</td><td>2.6% (about 1 in 38)</td></tr>
+</tbody></table>
+<p>Projects are often team entries, so this counts projects, not people who finished. The takeaway: the prize-per-entrant figures above are cautious. The number of finished entries competing for a prize is usually much smaller than the sign-up count, especially at the biggest events.</p>
 <h2>How these numbers are made</h2>
 <ul><li>Prize per entrant = listed cash prize pool ÷ people signed up. We only score events with 10 or more sign-ups. Full method: <a href="/methodology/">how the odds work</a>.</li>
 <li>Prizes in other currencies, non-cash prizes and credits are left out, so some events offer more than shown.</li>

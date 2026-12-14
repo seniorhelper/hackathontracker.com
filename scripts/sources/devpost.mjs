@@ -89,7 +89,8 @@ export async function fetchEvents() {
         image: h.thumbnail_url ? (h.thumbnail_url.startsWith('//') ? 'https:' + h.thumbnail_url : h.thumbnail_url) : null,
         // Extra details (optional; null when the API leaves them out).
         regStatus: h.open_state === 'open' ? 'open' : h.open_state === 'upcoming' ? 'upcoming' : null,
-        cashPrizes: h.prizes_counts && typeof h.prizes_counts.cash === 'number' ? h.prizes_counts.cash : null,
+        // prizes_counts.cash is unreliable (Codegeist 2026 reports 1 while its prize list has several), so we do not show it.
+        cashPrizes: null,
       });
     }
     if (page < 15 && out.length < total) await sleep(1000);

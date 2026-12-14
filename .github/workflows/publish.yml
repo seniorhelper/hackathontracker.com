@@ -5,7 +5,7 @@ on:
     - cron: '17 12 * * *'
   push:
     branches: [main]
-    paths-ignore: ['data/seen.json']
+    paths-ignore: ['data/seen.json', 'data/signups.json']
   workflow_dispatch:
 
 permissions:
@@ -44,8 +44,8 @@ jobs:
         run: |
           git config user.name "hackathontracker-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/seen.json
-          git diff --cached --quiet || git commit -m "Update first-seen dates [skip ci]"
+          git add data/seen.json data/signups.json
+          git diff --cached --quiet || git commit -m "Update first-seen dates and sign-up history [skip ci]"
           git push origin HEAD:main || true
       - name: Publish
         run: |

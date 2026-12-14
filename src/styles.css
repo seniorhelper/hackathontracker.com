@@ -304,3 +304,4 @@ ul.plain { list-style: none; padding: 0; margin: 0; } ul.plain li { margin: 0 0 
 @media (max-width: 520px) { .cal-row { padding: 7px 8px; } .mini { flex-basis: 210px; } .subband .sub-btns { width: 100%; } }
 .more-panel > .row:first-child > label:first-child { grid-column: span 2; }
 @media (max-width: 340px) { .more-panel > .row:first-child > label:first-child { grid-column: auto; } }
+.prose ul.analysis { padding-left: 1.1em; } .prose ul.analysis li { margin: 0 0 10px; line-height: 1.55; }

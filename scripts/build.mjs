@@ -168,6 +168,22 @@ for (const e of events) {
 }
 if (events.length) await writeFile(seenFile, JSON.stringify({ bootstrap: seen.bootstrap, ids: live }));
 
+// ---------- 5b. Sign-up history (one reading per event per day; drives the sign-up pace on event pages) ----------
+// Only live fetches add a reading, so an --offline rebuild never invents a data point.
+const histFile = join(ROOT, 'data', 'signups.json');
+const hist = await readJSON(histFile, {});
+const histLive = {};
+for (const e of events) {
+  const pts = (hist[e.id] || []).filter((p) => Array.isArray(p) && p.length === 2);
+  if (!OFFLINE && e.registrants != null && e.checked) {
+    const last = pts[pts.length - 1];
+    if (last && last[0] === e.checked) last[1] = e.registrants; else pts.push([e.checked, e.registrants]);
+  }
+  if (pts.length) histLive[e.id] = pts.slice(-90);
+  e.history = histLive[e.id] || [];
+}
+if (!OFFLINE && events.length) await writeFile(histFile, JSON.stringify(histLive));
+
 // ---------- 6. Stats ----------
 // "Last refreshed" = when the listings were actually fetched (an --offline rebuild must not claim fresh data).
 const fetchedTimes = status.filter((s) => !s.local).map((s) => s.fetchedAt).filter(Boolean).sort();
@@ -184,7 +200,7 @@ const updatedText = dataTime.toLocaleString('en-US', { month: 'short', day: 'num
 // ---------- 7. Templates ----------
 const NAV = [['/top-50/', 'Top 50'], ['/calendar/', 'Calendar'], ['/submissions/', 'Entry wall'], ['/best-odds/', 'Best odds'], ['/online-hackathons/', 'Online'], ['/ai-hackathons/', 'AI'], ['/open-to-everyone/', 'No student ID'], ['/blog/', 'Blog']];
 
-const FOOT = [['/top-50/', 'Top 50'], ['/submissions/', 'Entry wall'], ['/submit/', 'Submit your project'], ['/calendar/', 'Deadline calendar'], ['/alerts/', 'Feeds & alerts'], ['/compare/', 'Compare'], ['/methodology/', 'How the odds work'], ['/sources/', 'Sources'], ['/blog/', 'Guides'], ['/about/', 'About'], ['/contact/', 'Contact'], ['/privacy/', 'Privacy Policy'], ['/terms/', 'Terms of Use']];
+const FOOT = [['/top-50/', 'Top 50'], ['/submissions/', 'Entry wall'], ['/submit/', 'Submit your project'], ['/calendar/', 'Deadline calendar'], ['/alerts/', 'Feeds & alerts'], ['/compare/', 'Compare'], ['/methodology/', 'How the odds work'], ['/hackathon-prize-data/', 'Prize data report'], ['/sources/', 'Sources'], ['/blog/', 'Guides'], ['/about/', 'About'], ['/contact/', 'Contact'], ['/privacy/', 'Privacy Policy'], ['/terms/', 'Terms of Use']];
 
 // Logo: icon + wordmark in one SVG, so it is exactly 280px wide on desktop whatever fonts the device has.
 const LOGO = `<svg class="logo-svg" viewBox="0 0 280 40" width="280" height="40" aria-hidden="true" focusable="false"><rect x="0" y="2" width="36" height="36" rx="8" fill="#c6f432"/><path d="M10.1 13.2l7.9 6.8-7.9 6.8M20.3 26.8h6.8" fill="none" stroke="#0c0f14" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><text x="46" y="27" textLength="233" lengthAdjust="spacingAndGlyphs" fill="currentColor" font-family="ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace" font-size="21" font-weight="800" letter-spacing="-0.5">hackathon_tracker</text></svg>`;
@@ -387,7 +403,73 @@ function eventLd(e) {
     ...(e.organizer ? { organizer: { '@type': 'Organization', name: e.organizer } } : {}),
   };
 }
-const eventIndexable = (e) => e.source === 'manual' || !!e.prizeUsd;
+// Index an event page only when we can add our own numbers to it (prize per entrant), or we wrote it by hand.
+// Listings with no sign-up count yet stay noindex,follow until they can be scored.
+const eventIndexable = (e) => e.source === 'manual' || (!!e.prizeUsd && e.perReg != null && (daysUntil(e.end, now) ?? 0) >= 0);
+
+// ---------- Our analysis for each event (computed only from the listing data above; nothing guessed) ----------
+const median = (a) => { const s = a.filter((x) => x != null).sort((x, y) => x - y); if (!s.length) return null; const m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
+const PEERS = {
+  all: median(scored.map((e) => e.perReg)),
+  online: median(scored.filter((e) => e.mode === 'online').map((e) => e.perReg)),
+  inperson: median(scored.filter((e) => e.mode === 'in-person' || e.mode === 'hybrid').map((e) => e.perReg)),
+  ai: median(scored.filter((e) => e.ai).map((e) => e.perReg)),
+  nonai: median(scored.filter((e) => !e.ai).map((e) => e.perReg)),
+};
+const byOrganizer = new Map();
+for (const e of events) if (e.organizer) byOrganizer.set(e.organizer, (byOrganizer.get(e.organizer) || 0) + 1);
+const times = (x, base) => { const r = x / base; return r >= 1.15 ? `${r >= 10 ? Math.round(r) : r.toFixed(1)}× the` : r <= 0.87 ? `${Math.round(r * 100)}% of the` : 'about the same as the'; };
+const plural = (n, w) => `${n.toLocaleString('en-US')} ${w}${n === 1 ? '' : 's'}`;
+// Sign-up pace: compare today's count with the oldest reading at least 3 days back.
+function pace(e) {
+  const h = e.history || [];
+  if (h.length < 2) return null;
+  const [d1, n1] = h[h.length - 1];
+  const back = [...h].reverse().find(([d]) => (Date.parse(d1) - Date.parse(d)) / 864e5 >= 3);
+  if (!back) return null;
+  const days = Math.round((Date.parse(d1) - Date.parse(back[0])) / 864e5);
+  return { from: back[0], fromN: back[1], to: d1, toN: n1, days, perDay: (n1 - back[1]) / days };
+}
+function analysis(e) {
+  const p = [];
+  const left = daysUntil(e.end, now);
+  if (e.perReg != null) {
+    const rank = scored.indexOf(e) + 1;
+    p.push(`<b>Rank:</b> #${rank} of ${scored.length} scored today. ${money(e.perReg)} per entrant is ${times(e.perReg, PEERS.all)} overall median (${money(PEERS.all)}).`);
+    const peer = e.mode === 'online' ? ['online', PEERS.online] : (e.mode === 'in-person' || e.mode === 'hybrid') ? ['in-person and hybrid', PEERS.inperson] : null;
+    const peer2 = e.ai ? ['AI-themed', PEERS.ai] : ['non-AI', PEERS.nonai];
+    const cmp = [peer, peer2].filter((x) => x && x[1]).map(([lbl, m]) => `${times(e.perReg, m)} median for ${lbl} events (${money(m)})`);
+    if (cmp.length) p.push(`<b>Against similar events:</b> ${cmp.join('; ')}.`);
+  } else if (e.early) {
+    p.push(`<b>Too early to score:</b> fewer than 10 people had signed up when we last checked, so a prize-per-entrant figure would mislead. We score it once 10 or more have joined.`);
+  }
+  if (e.prizes?.length >= 2) {
+    const amt = (s) => Number(String(s).replace(/[^0-9.]/g, '')) || 0;
+    const top = amt(e.prizes[0].amount), sum = e.prizes.reduce((s, x) => s + amt(x.amount), 0);
+    if (top && sum) p.push(`<b>How the pool is split:</b> first place takes ${Math.round((top / sum) * 100)}% of the listed amounts; the other ${e.prizes.length - 1} place${e.prizes.length > 2 ? 's share' : ' gets'} the rest.`);
+  }
+  const pc = pace(e);
+  if (pc && pc.perDay >= 0) {
+    let s = `<b>Sign-up pace:</b> ${pc.fromN.toLocaleString('en-US')} on ${fmtDate(pc.from)} to ${pc.toN.toLocaleString('en-US')} on ${fmtDate(pc.to)}, about ${Math.round(pc.perDay).toLocaleString('en-US')} a day.`;
+    if (left > 0 && e.prizeUsd && pc.perDay > 0) {
+      const proj = Math.round(pc.toN + pc.perDay * left);
+      s += ` If that pace held to the deadline there would be about ${proj.toLocaleString('en-US')}, or ${money(Math.round((e.prizeUsd / proj) * 100) / 100)} per entrant. That is a straight-line projection, not a forecast.`;
+    }
+    p.push(s);
+  }
+  if (left != null && left >= 0) {
+    const regWarn = e.regEnd && e.regEnd < e.end && daysUntil(e.regEnd, now) >= 0 ? ` Registration closes earlier, on ${fmtDate(e.regEnd)}, so sign up first even if you build later.` : '';
+    p.push(`<b>Time left:</b> ${left === 0 ? 'closes today' : plural(left, 'day')}${e.firstSeen ? `, listed here since ${fmtDate(e.firstSeen)}` : ''}.${regWarn}`);
+  }
+  const orgN = e.organizer ? byOrganizer.get(e.organizer) || 0 : 0;
+  if (orgN > 1) p.push(`<b>Organizer:</b> ${esc(e.organizer)} has ${orgN} open listings in our index right now. Comparing their rules side by side can show which one asks less for the same prize.`);
+  const elig = { students: 'The listing limits entry to students, which narrows the field compared with open events.', 'high-school': 'The listing limits entry to high-school students.', everyone: 'The listing says it is open to everyone.' }[e.eligibility];
+  if (elig) p.push(`<b>Who can enter:</b> ${elig} Confirm age and country limits in the official rules.`);
+  if (!p.length) return '';
+  return `<h2>Our read on the numbers</h2>
+<p class="small">Our math, from the ${esc(e.sourceLabel)} listing${e.checked ? ` (${esc(fmtDate(e.checked))})` : ''}. <a href="/methodology/">Method</a>.</p>
+<ul class="analysis">${p.map((x) => `<li>${x}</li>`).join('\n')}</ul>`;
+}
 const postBySlug = new Map(posts.map((p) => [p.slug, p]));
 function relatedGuides(e) {
   const want = [e.ai ? 'ai-agent-hackathons' : null, e.mode === 'online' ? 'online-hackathons-with-cash-prizes' : null, e.mode === 'in-person' || e.mode === 'hybrid' ? 'how-to-find-hackathons-near-me' : null,
@@ -400,7 +482,11 @@ for (const e of events) {
   const path = eventPath(e);
   const c = countdown(e, now);
   const g = gcalUrl(e);
-  const similar = sortEvents(events.filter((x) => x !== e && (x.mode === e.mode || (e.ai && x.ai))), 'prize', now).slice(0, 3);
+  // Similar = same format, ranked by shared themes, then closest prize per entrant (so each page shows its own neighbours).
+  const shared = (x) => x.themes.filter((t) => e.themes.includes(t)).length;
+  const gap = (x) => (x.perReg != null && e.perReg != null ? Math.abs(Math.log(x.perReg / e.perReg)) : 9);
+  const similar = events.filter((x) => x !== e && x.prizeUsd && (daysUntil(x.end, now) ?? 0) >= 0 && (x.mode === e.mode || (e.ai && x.ai)))
+    .sort((a, b) => shared(b) - shared(a) || gap(a) - gap(b) || (b.prizeUsd || 0) - (a.prizeUsd || 0)).slice(0, 3);
   const team = teamText(e);
   const why = oddsWhy(e);
   const sourceLink = `<a href="${esc(e.url)}" rel="noopener" target="_blank">${esc(e.sourceLabel)}</a>`;
@@ -446,11 +532,7 @@ for (const e of events) {
 <div class="wrap prose event-body">
 <h2 class="first">Key details</h2>
 <table class="facts-table"><tbody>${rows.map(([k, v]) => `<tr><th scope="row">${k}</th><td>${v}</td></tr>`).join('')}</tbody></table>
-<p class="small">Anything missing here was not in the listing. The <a href="${esc(e.url)}" rel="noopener" target="_blank">official page</a> has the full rules.</p>
-<h2>Before you enter</h2>
-<ul><li>Read the eligibility, judging and intellectual-property sections of the <a href="${esc(e.url)}" rel="noopener" target="_blank">official rules</a>. They override anything shown here.</li>
-<li>Check the exact closing time and time zone, then leave an hour spare for the submission form and video upload.</li>
-<li>Look at the prize breakdown. The headline figure is usually split across places and tracks. Our <a href="/blog/how-hackathons-are-judged/">guide to how hackathons are judged</a> shows what to look for.</li></ul>
+${analysis(e)}
 <p class="entry-cta">Entered this one? <a href="/submit/?hackathon=${encodeURIComponent(e.title)}">Post your entry on the wall</a> <label class="cmp"><input type="checkbox" data-compare="${esc(e.id)}"> Add to compare</label></p>
 ${guides.length ? `<h2>Related guides</h2><ul class="guides">${guides.map((p) => `<li><a href="/blog/${p.slug}/">${esc(p.title)}</a></li>`).join('')}</ul>` : ''}
 </div>
@@ -666,7 +748,7 @@ for (const p of posts) {
     ogType: 'article',
     jsonld: [{ '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.title, description: p.description, datePublished: p.date, dateModified: p.updated || p.date, mainEntityOfPage: `${SITE}/blog/${p.slug}/`, image: [SITE + '/assets/og.png'], author: { '@type': 'Organization', name: COPY.name, url: SITE + '/about/' }, publisher: { '@type': 'Organization', name: COPY.name, logo: { '@type': 'ImageObject', url: SITE + '/assets/apple-touch-icon.png' } } },
       ...(faq.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : [])],
-    body: `<section class="hero small"><div class="wrap"><p class="small"><a href="/blog/">Guides</a> · ${esc(fmtDate(p.date))}</p><h1>${esc(p.title)}</h1></div></section>
+    body: `<section class="hero small"><div class="wrap"><p class="small"><a href="/blog/">Guides</a> · ${esc(fmtDate(p.date))}${p.updated && p.updated !== p.date ? ` · Updated ${esc(fmtDate(p.updated))}` : ''}</p><h1>${esc(p.title)}</h1></div></section>
 ${prose(p.html + (faq.length ? `<section class="faq"><h2>FAQ</h2>${faq.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}</section>` : '') + `<p class="cta"><a class="btn" href="/">Search ${stats.total.toLocaleString('en-US')} live hackathons</a></p>`)}`,
   });
 }
@@ -677,6 +759,49 @@ await page({
 });
 
 // 404
+// ---------- Prize data report (our own daily numbers across every listing) ----------
+{
+  const withPrize = events.filter((e) => e.prizeUsd);
+  const pct = (a, b) => (b ? Math.round((a / b) * 100) : 0);
+  const bucket = [[0, 1], [1, 5], [5, 20], [20, 100], [100, Infinity]];
+  const bLabel = ([a, b]) => b === Infinity ? `${money(a)} or more` : `${money(a)} to ${money(b)}`;
+  const bRows = bucket.map((r) => { const n = scored.filter((e) => e.perReg >= r[0] && e.perReg < r[1]).length; return `<tr><td>${bLabel(r)}</td><td>${n}</td><td>${pct(n, scored.length)}%</td></tr>`; }).join('');
+  const groups = [['Online', scored.filter((e) => e.mode === 'online')], ['In person or hybrid', scored.filter((e) => e.mode === 'in-person' || e.mode === 'hybrid')], ['AI-themed', scored.filter((e) => e.ai)], ['Not AI-themed', scored.filter((e) => !e.ai)]];
+  for (const s of [...new Set(scored.map((e) => e.sourceLabel))].sort()) groups.push([`Listed on ${s}`, scored.filter((e) => e.sourceLabel === s)]);
+  const gRows = groups.filter(([, a]) => a.length).map(([l, a]) => `<tr><td>${esc(l)}</td><td>${a.length}</td><td>${money(median(a.map((e) => e.perReg)))}</td><td>${money(median(a.map((e) => e.prizeUsd)))}</td><td>${Math.round(median(a.map((e) => e.registrants))).toLocaleString('en-US')}</td></tr>`).join('');
+  const row = (e) => `<tr><td><a href="${eventPath(e)}">${esc(e.title)}</a></td><td>${money(e.prizeUsd)}</td><td>${e.registrants.toLocaleString('en-US')}</td><td>${money(e.perReg)}</td></tr>`;
+  const big = [...scored].sort((a, b) => b.registrants - a.registrants).slice(0, 10);
+  const top = scored.slice(0, 10);
+  const orgs = [...byOrganizer].filter(([, n]) => n > 1).sort((a, b) => b[1] - a[1]).slice(0, 8);
+  const all = scored.reduce((s, e) => s + e.prizeUsd, 0), ppl = scored.reduce((s, e) => s + e.registrants, 0);
+  await page({
+    path: '/hackathon-prize-data/', title: `Hackathon Prize Data: Prize per Entrant, ${fmtDate(today)} | ${COPY.name}`,
+    description: `Our daily numbers on ${scored.length} open hackathons: median prize per entrant ${money(PEERS.all)}, online vs in-person, AI vs non-AI, and where the crowds are.`,
+    jsonld: [{ '@context': 'https://schema.org', '@type': 'Dataset', name: 'Open hackathon prize-per-entrant data', description: 'Daily snapshot of open hackathons with a listed cash prize and sign-up count, scored by prize per entrant.', url: SITE + '/hackathon-prize-data/', creator: { '@type': 'Organization', name: COPY.name, url: SITE }, dateModified: today, isAccessibleForFree: true, distribution: [{ '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: SITE + '/data/events.json' }] }],
+    body: `<section class="hero small"><div class="wrap"><h1>Hackathon prize data</h1><p class="lede">Every day we score each open hackathon that lists both a cash prize and a sign-up count. This page sums up today’s numbers. Last data refresh: ${esc(updatedText)}.</p></div></section>
+<div class="wrap prose">
+<h2 class="first">The short answer</h2>
+<p>Of the ${events.length.toLocaleString('en-US')} open hackathons in our index today, ${withPrize.length} list a cash prize in US dollars and ${scored.length} also show how many people have signed up. Across those ${scored.length}, the median is <b>${money(PEERS.all)} in prize money per person signed up</b>. Put together they offer ${money(all)} to ${ppl.toLocaleString('en-US')} sign-ups, or ${money(Math.round((all / ppl) * 100) / 100)} per sign-up overall. ${all / ppl < PEERS.all ? 'That pooled figure is below the typical event because a few very large events hold most of the sign-ups.' : 'The pooled figure sits above the median because a few events with big pools and small fields pull it up.'}</p>
+<h2>How prize per entrant is spread</h2>
+<table class="facts-table"><thead><tr><th scope="col">Prize per entrant</th><th scope="col">Hackathons</th><th scope="col">Share</th></tr></thead><tbody>${bRows}</tbody></table>
+<h2>By type and by listing site</h2>
+<table class="facts-table"><thead><tr><th scope="col">Group</th><th scope="col">Scored</th><th scope="col">Median per entrant</th><th scope="col">Median prize pool</th><th scope="col">Median sign-ups</th></tr></thead><tbody>${gRows}</tbody></table>
+<p class="small">Small groups move a lot from day to day. Treat any group with fewer than 10 events as a hint, not a trend.</p>
+<h2>Best prize per entrant today</h2>
+<table class="facts-table"><thead><tr><th scope="col">Hackathon</th><th scope="col">Prizes</th><th scope="col">Signed up</th><th scope="col">Per entrant</th></tr></thead><tbody>${top.map(row).join('')}</tbody></table>
+<h2>Where the crowds are</h2>
+<p>The ten scored events with the most sign-ups. Their median is ${money(median(big.map((e) => e.perReg)))} per entrant, against ${money(PEERS.all)} for all scored events.</p>
+<table class="facts-table"><thead><tr><th scope="col">Hackathon</th><th scope="col">Prizes</th><th scope="col">Signed up</th><th scope="col">Per entrant</th></tr></thead><tbody>${big.map(row).join('')}</tbody></table>
+${orgs.length ? `<h2>Organizers with several open events</h2><ul>${orgs.map(([o, n]) => `<li>${esc(o)}: ${n} open listings</li>`).join('')}</ul>` : ''}
+<h2>How these numbers are made</h2>
+<ul><li>Prize per entrant = listed cash prize pool ÷ people signed up. We only score events with 10 or more sign-ups. Full method: <a href="/methodology/">how the odds work</a>.</li>
+<li>Prizes in other currencies, non-cash prizes and credits are left out, so some events offer more than shown.</li>
+<li>Sign-ups count people, not teams or finished entries, so real odds per entry are better than these figures suggest.</li>
+<li>Data comes from the public listings named on our <a href="/sources/">sources page</a> and refreshes once a day. The raw data is at <a href="/data/events.json">/data/events.json</a>.</li></ul>
+</div>`,
+  });
+}
+
 await out('404.html', layout({ path: '/404.html', title: `Page not found | ${COPY.name}`, description: 'Page not found.', noindex: true, body: prose('<h1>That page isn’t here</h1><p><a class="btn" href="/">Back to the hackathon search</a></p>') }));
 
 // Feeds

@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Moss Inference Hackathon (Bengaluru Edition): Build Sub-200ms 
+ AI Agents.
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:moss-inference-hackathon-bengaluru-edition-build-sub-200ms-a-1rxrb@hack
+ athontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20270119T105800Z
+DTEND:20270119T115800Z
+SUMMARY:Deadline: Moss Inference Hackathon (Bengaluru Edition): Build Sub-2
+ 00ms AI Agents.
+DESCRIPTION:Online\nCloses Jan 19\, 2027\, 11:58 AM UTC\nOfficial page: htt
+ ps://unstop.com/hackathons/moss-inference-hackathon-bengaluru-edition-buil
+ d-sub-200ms-ai-agents-moss-inference-hackathon-blr-hidevs-1856898\nCheck t
+ he official rules for the exact closing time and time zone.\nDetails: http
+ s://hackathontracker.com/hackathons/moss-inference-hackathon-bengaluru-edi
+ tion-build-sub-200ms-a-1rxrb/
+URL:https://unstop.com/hackathons/moss-inference-hackathon-bengaluru-editio
+ n-build-sub-200ms-ai-agents-moss-inference-hackathon-blr-hidevs-1856898
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Moss Inference Hackathon (Bengaluru Edition): Buil
+ d Sub-200ms AI Agents.
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

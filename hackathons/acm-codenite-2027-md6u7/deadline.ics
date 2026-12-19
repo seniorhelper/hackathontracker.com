@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ACM CodeNite 2027
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:acm-codenite-2027-md6u7@hackathontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20270117T143000Z
+DTEND:20270117T153000Z
+SUMMARY:Deadline: ACM CodeNite 2027
+DESCRIPTION:Gwalior\, Madhya Pradesh\, India + online\nCloses Jan 17\, 2027
+ \, 3:30 PM UTC\nOfficial page: https://unstop.com/hackathons/acm-codenite-
+ 2027-madhav-institute-of-technology-and-science-mits-gwalior-1859645\nChec
+ k the official rules for the exact closing time and time zone.\nDetails: h
+ ttps://hackathontracker.com/hackathons/acm-codenite-2027-md6u7/
+URL:https://unstop.com/hackathons/acm-codenite-2027-madhav-institute-of-tec
+ hnology-and-science-mits-gwalior-1859645
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: ACM CodeNite 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

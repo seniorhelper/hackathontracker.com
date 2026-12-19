@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Build Your Bharat
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:build-your-bharat-1dqmq@hackathontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20270324T143000Z
+DTEND:20270324T153000Z
+SUMMARY:Deadline: Build Your Bharat
+DESCRIPTION:INR 500\,000\nOnline\nCloses Mar 24\, 2027\, 3:30 PM UTC\nOffic
+ ial page: https://unstop.com/hackathons/build-your-bharat-hackathon-next-b
+ harat-ventures-1853486\nCheck the official rules for the exact closing tim
+ e and time zone.\nDetails: https://hackathontracker.com/hackathons/build-y
+ our-bharat-1dqmq/
+URL:https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-v
+ entures-1853486
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Build Your Bharat
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

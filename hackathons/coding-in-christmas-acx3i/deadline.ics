@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Coding in Christmas
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:coding-in-christmas-acx3i@hackathontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20261227T133000Z
+DTEND:20261227T143000Z
+SUMMARY:Deadline: Coding in Christmas
+DESCRIPTION:Online\nCloses Dec 27\, 2026\, 2:30 PM UTC\nOfficial page: http
+ s://unstop.com/hackathons/coding-in-christmas-unstop-igniters-club-srm-ap-
+ 1868053\nCheck the official rules for the exact closing time and time zone
+ .\nDetails: https://hackathontracker.com/hackathons/coding-in-christmas-ac
+ x3i/
+URL:https://unstop.com/hackathons/coding-in-christmas-unstop-igniters-club-
+ srm-ap-1868053
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Coding in Christmas
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

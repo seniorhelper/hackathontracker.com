@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hacktech by Caltech
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hacktech-by-caltech-1yx1i@hackathontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Deadline: Hacktech by Caltech
+DESCRIPTION:Pasadena\, California\, US\nOfficial page: https://www.mlh.com/
+ events/hacktech-by-caltech-df\nCheck the official rules for the exact clos
+ ing time and time zone.\nDetails: https://hackathontracker.com/hackathons/
+ hacktech-by-caltech-1yx1i/
+URL:https://www.mlh.com/events/hacktech-by-caltech-df
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Hacktech by Caltech
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

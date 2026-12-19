@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Project Zero 2027 | International 36-Hour Online Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:project-zero-2027-international-36-hour-online-hackathon-1lfv2@hackatho
+ ntracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20270215T134500Z
+DTEND:20270215T144500Z
+SUMMARY:Deadline: Project Zero 2027 | International 36-Hour Online Hackatho
+ n
+DESCRIPTION:Online\nCloses Feb 15\, 2027\, 2:45 PM UTC\nOfficial page: http
+ s://unstop.com/hackathons/project-zero-2027-international-36-hour-online-h
+ ackathon-code-a-nova-1870719\nCheck the official rules for the exact closi
+ ng time and time zone.\nDetails: https://hackathontracker.com/hackathons/p
+ roject-zero-2027-international-36-hour-online-hackathon-1lfv2/
+URL:https://unstop.com/hackathons/project-zero-2027-international-36-hour-o
+ nline-hackathon-code-a-nova-1870719
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Project Zero 2027 | International 36-Hour Online H
+ ackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

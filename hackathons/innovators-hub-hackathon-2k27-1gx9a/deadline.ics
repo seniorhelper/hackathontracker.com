@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Innovators Hub Hackathon 2K27
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:innovators-hub-hackathon-2k27-1gx9a@hackathontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20270109T180100Z
+DTEND:20270109T190100Z
+SUMMARY:Deadline: Innovators Hub Hackathon 2K27
+DESCRIPTION:INR 20\,000\nBhopal\, Madhya Pradesh\, India + online\nCloses J
+ an 9\, 2027\, 7:01 PM UTC\nOfficial page: https://unstop.com/hackathons/in
+ novators-hub-hackathon-2k27-code-crate-1868991\nCheck the official rules f
+ or the exact closing time and time zone.\nDetails: https://hackathontracke
+ r.com/hackathons/innovators-hub-hackathon-2k27-1gx9a/
+URL:https://unstop.com/hackathons/innovators-hub-hackathon-2k27-code-crate-
+ 1868991
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Innovators Hub Hackathon 2K27
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

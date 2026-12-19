@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ABHINAVA - 2K26
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:abhinava-2k26-6436u@hackathontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20261231T023000Z
+DTEND:20261231T033000Z
+SUMMARY:Deadline: ABHINAVA - 2K26
+DESCRIPTION:Bhimavaram\, Andhra Pradesh\, India\nCloses Dec 31\, 2026\, 3:3
+ 0 AM UTC\nOfficial page: https://unstop.com/hackathons/abhinava-2k26-vishn
+ u-institute-of-technology-vit-kovvada-andhra-pradesh-1832324\nCheck the of
+ ficial rules for the exact closing time and time zone.\nDetails: https://h
+ ackathontracker.com/hackathons/abhinava-2k26-6436u/
+URL:https://unstop.com/hackathons/abhinava-2k26-vishnu-institute-of-technol
+ ogy-vit-kovvada-andhra-pradesh-1832324
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: ABHINAVA - 2K26
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

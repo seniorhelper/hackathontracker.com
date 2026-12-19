@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JoyStix DTU Winter 2026 Game Jam
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:joystix-dtu-winter-2026-game-jam-vvdjj@hackathontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20270105T120000Z
+DTEND:20270105T130000Z
+SUMMARY:Deadline: JoyStix DTU Winter 2026 Game Jam
+DESCRIPTION:INR 5\,000\nOnline\nCloses Jan 5\, 2027\, 1:00 PM UTC\nOfficial
+  page: https://unstop.com/hackathons/joystix-winter-game-jam-dtu-new-delhi
+ -1870928\nCheck the official rules for the exact closing time and time zon
+ e.\nDetails: https://hackathontracker.com/hackathons/joystix-dtu-winter-20
+ 26-game-jam-vvdjj/
+URL:https://unstop.com/hackathons/joystix-winter-game-jam-dtu-new-delhi-187
+ 0928
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: JoyStix DTU Winter 2026 Game Jam
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

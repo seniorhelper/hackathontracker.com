@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ORIGINATE 2.0
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:originate-2-0-13dhp@hackathontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20261231T173000Z
+DTEND:20261231T183000Z
+SUMMARY:Deadline: ORIGINATE 2.0
+DESCRIPTION:Quthbullapur\, Telangana\, India\nCloses Dec 31\, 2026\, 6:30 P
+ M UTC\nOfficial page: https://unstop.com/hackathons/originate-20-st-peters
+ -engineering-college-spec-hyderabad-telangana-1835583\nCheck the official 
+ rules for the exact closing time and time zone.\nDetails: https://hackatho
+ ntracker.com/hackathons/originate-2-0-13dhp/
+URL:https://unstop.com/hackathons/originate-20-st-peters-engineering-colleg
+ e-spec-hyderabad-telangana-1835583
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: ORIGINATE 2.0
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Blockchain Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:blockchain-hackathon-xsqb7@hackathontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20270109T110020Z
+DTEND:20270109T120020Z
+SUMMARY:Deadline: Blockchain Hackathon
+DESCRIPTION:INR 20\,000\nHyderabad\, Telangana\, India + online\nCloses Jan
+  9\, 2027\, 12:00 PM UTC\nOfficial page: https://unstop.com/hackathons/blo
+ ckchain-hackathon-elan-nvision-2027-iit-hyderabad-1845922\nCheck the offic
+ ial rules for the exact closing time and time zone.\nDetails: https://hack
+ athontracker.com/hackathons/blockchain-hackathon-xsqb7/
+URL:https://unstop.com/hackathons/blockchain-hackathon-elan-nvision-2027-ii
+ t-hyderabad-1845922
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Blockchain Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

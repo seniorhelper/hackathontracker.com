@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hack Uttar Pradesh 2026
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hack-uttar-pradesh-2026-1ovja@hackathontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20270117T123000Z
+DTEND:20270117T133000Z
+SUMMARY:Deadline: Hack Uttar Pradesh 2026
+DESCRIPTION:INR 100\,315\,000\nKanpur\, Uttar Pradesh\, India + online\nClo
+ ses Jan 17\, 2027\, 1:30 PM UTC\nOfficial page: https://unstop.com/hackath
+ ons/hack-uttar-pradesh-2026-riwa-creatives-1817499\nCheck the official rul
+ es for the exact closing time and time zone.\nDetails: https://hackathontr
+ acker.com/hackathons/hack-uttar-pradesh-2026-1ovja/
+URL:https://unstop.com/hackathons/hack-uttar-pradesh-2026-riwa-creatives-18
+ 17499
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Hack Uttar Pradesh 2026
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

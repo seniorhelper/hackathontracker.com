@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AI Agent Innovation Challenge 2026
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:ai-agent-innovation-challenge-2026-1pfsb@hackathontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20261224T173000Z
+DTEND:20261224T183000Z
+SUMMARY:Deadline: AI Agent Innovation Challenge 2026
+DESCRIPTION:Online\nCloses Dec 24\, 2026\, 6:30 PM UTC\nOfficial page: http
+ s://unstop.com/hackathons/ai-agent-innovation-challenge-2026-hp-tech-board
+ -1860307\nCheck the official rules for the exact closing time and time zon
+ e.\nDetails: https://hackathontracker.com/hackathons/ai-agent-innovation-c
+ hallenge-2026-1pfsb/
+URL:https://unstop.com/hackathons/ai-agent-innovation-challenge-2026-hp-tec
+ h-board-1860307
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: AI Agent Innovation Challenge 2026
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

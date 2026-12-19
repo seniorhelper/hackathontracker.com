@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BUILD&BREAK || E-Summit '27
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:build-break-e-summit-27-ckuns@hackathontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20270131T063000Z
+DTEND:20270131T073000Z
+SUMMARY:Deadline: BUILD&BREAK || E-Summit '27
+DESCRIPTION:INR 80\,000\nRoorkee\, Uttarakhand\, India + online\nCloses Jan
+  31\, 2027\, 7:30 AM UTC\nOfficial page: https://unstop.com/hackathons/bui
+ ldbreak-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-
+ roorkee-1866770\nCheck the official rules for the exact closing time and t
+ ime zone.\nDetails: https://hackathontracker.com/hackathons/build-break-e-
+ summit-27-ckuns/
+URL:https://unstop.com/hackathons/buildbreak-e-summit-27-e-summit27-iit-roo
+ rkee-indian-institute-of-technology-roorkee-1866770
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: BUILD&BREAK || E-Summit '27
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SKYVEX'27
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:skyvex-27-83lyu@hackathontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20270124T053100Z
+DTEND:20270124T063100Z
+SUMMARY:Deadline: SKYVEX'27
+DESCRIPTION:INR 100\,000\nBhopal\, Madhya Pradesh\, India + online\nCloses 
+ Jan 24\, 2027\, 6:31 AM UTC\nOfficial page: https://unstop.com/hackathons/
+ skyvex26-technocrats-institute-of-technology-1839159\nCheck the official r
+ ules for the exact closing time and time zone.\nDetails: https://hackathon
+ tracker.com/hackathons/skyvex-27-83lyu/
+URL:https://unstop.com/hackathons/skyvex26-technocrats-institute-of-technol
+ ogy-1839159
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: SKYVEX'27
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

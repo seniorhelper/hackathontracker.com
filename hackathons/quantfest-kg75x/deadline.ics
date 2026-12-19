@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:QuantFest
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:quantfest-kg75x@hackathontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20270207T093043Z
+DTEND:20270207T103043Z
+SUMMARY:Deadline: QuantFest
+DESCRIPTION:INR 15\,000\nOnline\nCloses Feb 7\, 2027\, 10:30 AM UTC\nOffici
+ al page: https://unstop.com/hackathons/quantfest-d3-2026-tech-fest-iiit-bh
+ ubaneswar-international-institute-of-information-technology-iiit-bhubanesw
+ -1868952\nCheck the official rules for the exact closing time and time zon
+ e.\nDetails: https://hackathontracker.com/hackathons/quantfest-kg75x/
+URL:https://unstop.com/hackathons/quantfest-d3-2026-tech-fest-iiit-bhubanes
+ war-international-institute-of-information-technology-iiit-bhubanesw-18689
+ 52
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: QuantFest
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

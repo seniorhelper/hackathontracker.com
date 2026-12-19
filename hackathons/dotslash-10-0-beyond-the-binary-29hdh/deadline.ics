@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DotSlash 10.0 – Beyond the Binary
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:dotslash-10-0-beyond-the-binary-29hdh@hackathontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20270221T153700Z
+DTEND:20270221T163700Z
+SUMMARY:Deadline: DotSlash 10.0 – Beyond the Binary
+DESCRIPTION:INR 100\,000\nSurat\, Gujarat\, India\nCloses Feb 21\, 2027\, 4
+ :37 PM UTC\nOfficial page: https://unstop.com/hackathons/dotslash-100-beyo
+ nd-the-binary-svnit-surat-1872338\nCheck the official rules for the exact 
+ closing time and time zone.\nDetails: https://hackathontracker.com/hackath
+ ons/dotslash-10-0-beyond-the-binary-29hdh/
+URL:https://unstop.com/hackathons/dotslash-100-beyond-the-binary-svnit-sura
+ t-1872338
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: DotSlash 10.0 – Beyond the Binary
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

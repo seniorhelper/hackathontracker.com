@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pulse Quest
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:pulse-quest-uquol@hackathontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20261224T172928Z
+DTEND:20261224T182928Z
+SUMMARY:Deadline: Pulse Quest
+DESCRIPTION:INR 30\,000\nOnline\nCloses Dec 24\, 2026\, 6:29 PM UTC\nOffici
+ al page: https://unstop.com/hackathons/pulse-quest-elan-nvision-2027-iit-h
+ yderabad-1845929\nCheck the official rules for the exact closing time and 
+ time zone.\nDetails: https://hackathontracker.com/hackathons/pulse-quest-u
+ quol/
+URL:https://unstop.com/hackathons/pulse-quest-elan-nvision-2027-iit-hyderab
+ ad-1845929
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Pulse Quest
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

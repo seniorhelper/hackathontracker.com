@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hacktonix '27
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hacktonix-27-1n815@hackathontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20270328T023000Z
+DTEND:20270328T033000Z
+SUMMARY:Deadline: Hacktonix '27
+DESCRIPTION:Rajpur Sonarpur\, West Bengal\, India\nCloses Mar 28\, 2027\, 3
+ :30 AM UTC\nOfficial page: https://hacktonix-27.devfolio.co/\nCheck the of
+ ficial rules for the exact closing time and time zone.\nDetails: https://h
+ ackathontracker.com/hackathons/hacktonix-27-1n815/
+URL:https://hacktonix-27.devfolio.co/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Hacktonix '27
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

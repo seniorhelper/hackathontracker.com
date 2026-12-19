@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Open Source Code Camp 2.0 – Open-Source Coding Competition
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:open-source-code-camp-2-0-open-source-coding-competition-5d3me@hackatho
+ ntracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20270110T173100Z
+DTEND:20270110T183100Z
+SUMMARY:Deadline: Open Source Code Camp 2.0 – Open-Source Coding Competit
+ ion
+DESCRIPTION:Online\nCloses Jan 10\, 2027\, 6:31 PM UTC\nOfficial page: http
+ s://unstop.com/hackathons/open-source-code-camp-20-open-source-coding-comp
+ etition-atal-bihari-vajpayee-indian-institute-of-information--1860594\nChe
+ ck the official rules for the exact closing time and time zone.\nDetails: 
+ https://hackathontracker.com/hackathons/open-source-code-camp-2-0-open-sou
+ rce-coding-competition-5d3me/
+URL:https://unstop.com/hackathons/open-source-code-camp-20-open-source-codi
+ ng-competition-atal-bihari-vajpayee-indian-institute-of-information--18605
+ 94
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Open Source Code Camp 2.0 – Open-Source Coding C
+ ompetition
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

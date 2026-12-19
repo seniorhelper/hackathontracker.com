@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Enigma CTF
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:enigma-ctf-yolhj@hackathontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20271223T192934Z
+DTEND:20271223T202934Z
+SUMMARY:Deadline: Enigma CTF
+DESCRIPTION:INR 20\,000\nOnline\nCloses Dec 23\, 2027\, 8:29 PM UTC\nOffici
+ al page: https://unstop.com/hackathons/enigma-ctf-elan-nvision-2027-iit-hy
+ derabad-1845849\nCheck the official rules for the exact closing time and t
+ ime zone.\nDetails: https://hackathontracker.com/hackathons/enigma-ctf-yol
+ hj/
+URL:https://unstop.com/hackathons/enigma-ctf-elan-nvision-2027-iit-hyderaba
+ d-1845849
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Enigma CTF
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SuperKreatives Buildathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:superkreatives-buildathon-128ft@hackathontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20261220T033000Z
+DTEND:20261220T043000Z
+SUMMARY:Deadline: SuperKreatives Buildathon
+DESCRIPTION:Online\nCloses Dec 20\, 2026\, 4:30 AM UTC\nOfficial page: http
+ s://unstop.com/hackathons/superkreatives-buildathon-superkreatives-1867890
+ \nCheck the official rules for the exact closing time and time zone.\nDeta
+ ils: https://hackathontracker.com/hackathons/superkreatives-buildathon-128
+ ft/
+URL:https://unstop.com/hackathons/superkreatives-buildathon-superkreatives-
+ 1867890
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: SuperKreatives Buildathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

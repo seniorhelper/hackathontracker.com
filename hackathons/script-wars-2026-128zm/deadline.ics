@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Script Wars 2026
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:script-wars-2026-128zm@hackathontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20261220T172900Z
+DTEND:20261220T182900Z
+SUMMARY:Deadline: Script Wars 2026
+DESCRIPTION:INR 5\,000\nOnline\nCloses Dec 20\, 2026\, 6:29 PM UTC\nOfficia
+ l page: https://unstop.com/hackathons/script-wars-2026-opencode-indian-ins
+ titute-of-information-technology-iiit-allahabad-1862855\nCheck the officia
+ l rules for the exact closing time and time zone.\nDetails: https://hackat
+ hontracker.com/hackathons/script-wars-2026-128zm/
+URL:https://unstop.com/hackathons/script-wars-2026-opencode-indian-institut
+ e-of-information-technology-iiit-allahabad-1862855
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Script Wars 2026
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

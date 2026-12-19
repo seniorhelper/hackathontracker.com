@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ZŌKEI JAM - 造形
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:zokei-jam-1e2zy@hackathontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20261224T103000Z
+DTEND:20261224T113000Z
+SUMMARY:Deadline: ZŌKEI JAM - 造形
+DESCRIPTION:INR 5\,000\nOnline\nCloses Dec 24\, 2026\, 11:30 AM UTC\nOffici
+ al page: https://unstop.com/hackathons/zokei-jam-opencode-indian-institute
+ -of-information-technology-iiit-allahabad-1865177\nCheck the official rule
+ s for the exact closing time and time zone.\nDetails: https://hackathontra
+ cker.com/hackathons/zokei-jam-1e2zy/
+URL:https://unstop.com/hackathons/zokei-jam-opencode-indian-institute-of-in
+ formation-technology-iiit-allahabad-1865177
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: ZŌKEI JAM - 造形
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

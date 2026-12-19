@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:WEFARO AI Creator Challenge 2027 — Win a Custom Website & Br
+ and Identity
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:wefaro-ai-creator-challenge-2027-win-a-custom-website-brand-1kvsp@hacka
+ thontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20270110T172900Z
+DTEND:20270110T182900Z
+SUMMARY:Deadline: WEFARO AI Creator Challenge 2027 — Win a Custom Website
+  & Brand Identity
+DESCRIPTION:Online\nCloses Jan 10\, 2027\, 6:29 PM UTC\nOfficial page: http
+ s://unstop.com/hackathons/wefaro-ai-creator-challenge-2027-win-a-custom-we
+ bsite-brand-identity-wefaro-1870723\nCheck the official rules for the exac
+ t closing time and time zone.\nDetails: https://hackathontracker.com/hacka
+ thons/wefaro-ai-creator-challenge-2027-win-a-custom-website-brand-1kvsp/
+URL:https://unstop.com/hackathons/wefaro-ai-creator-challenge-2027-win-a-cu
+ stom-website-brand-identity-wefaro-1870723
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: WEFARO AI Creator Challenge 2027 — Win a Custom 
+ Website & Brand Identity
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

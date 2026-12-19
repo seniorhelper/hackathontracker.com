@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Agentic AI Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:agentic-ai-hackathon-16q6o@hackathontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20261227T172900Z
+DTEND:20261227T182900Z
+SUMMARY:Deadline: Agentic AI Hackathon
+DESCRIPTION:INR 100\,000\nOnline\nCloses Dec 27\, 2026\, 6:29 PM UTC\nOffic
+ ial page: https://unstop.com/hackathons/agentic-ai-hackathon-product-space
+ -1867330\nCheck the official rules for the exact closing time and time zon
+ e.\nDetails: https://hackathontracker.com/hackathons/agentic-ai-hackathon-
+ 16q6o/
+URL:https://unstop.com/hackathons/agentic-ai-hackathon-product-space-186733
+ 0
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Agentic AI Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

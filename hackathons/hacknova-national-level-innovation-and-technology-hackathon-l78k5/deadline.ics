@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hacknova - National Level Innovation and Technology Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hacknova-national-level-innovation-and-technology-hackathon-l78k5@hacka
+ thontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20270212T143000Z
+DTEND:20270212T153000Z
+SUMMARY:Deadline: Hacknova - National Level Innovation and Technology Hacka
+ thon
+DESCRIPTION:INR 83\,000\nOnline\nCloses Feb 12\, 2027\, 3:30 PM UTC\nOffici
+ al page: https://unstop.com/hackathons/hacknova-national-level-innovation-
+ and-technology-hackathon-bharat-academix-1863062\nCheck the official rules
+  for the exact closing time and time zone.\nDetails: https://hackathontrac
+ ker.com/hackathons/hacknova-national-level-innovation-and-technology-hacka
+ thon-l78k5/
+URL:https://unstop.com/hackathons/hacknova-national-level-innovation-and-te
+ chnology-hackathon-bharat-academix-1863062
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Hacknova - National Level Innovation and Technolog
+ y Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

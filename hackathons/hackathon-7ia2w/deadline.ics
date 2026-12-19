@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:𝐔𝐋𝐓𝐈𝐌𝐀𝐓𝐄 𝐗:-𝐈𝐃𝐄𝐀𝐓
+ 𝐇𝐎𝐍 [𝐃𝐄𝐋𝐇𝐈 𝐄𝐃𝐈𝐓𝐈𝐎𝐍]
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hackathon-7ia2w@hackathontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20270515T103000Z
+DTEND:20270515T113000Z
+SUMMARY:Deadline: 𝐔𝐋𝐓𝐈𝐌𝐀𝐓𝐄 𝐗:-𝐈𝐃𝐄𝐀
+ 𝐓𝐇𝐎𝐍 [𝐃𝐄𝐋𝐇𝐈 𝐄𝐃𝐈𝐓𝐈𝐎𝐍]
+DESCRIPTION:INR 200\,000\nNew Delhi\, Delhi\, India\nCloses May 15\, 2027\,
+  11:30 AM UTC\nOfficial page: https://unstop.com/hackathons/-swastik-commu
+ nity-1863433\nCheck the official rules for the exact closing time and time
+  zone.\nDetails: https://hackathontracker.com/hackathons/hackathon-7ia2w/
+URL:https://unstop.com/hackathons/-swastik-community-1863433
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: 𝐔𝐋𝐓𝐈𝐌𝐀𝐓𝐄 𝐗:-𝐈𝐃
+ 𝐄𝐀𝐓𝐇𝐎𝐍 [𝐃𝐄𝐋𝐇𝐈 𝐄𝐃𝐈𝐓𝐈𝐎
+ 𝐍]
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HackNovax'27
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hacknovax-27-1rwkq@hackathontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20270124T172923Z
+DTEND:20270124T182923Z
+SUMMARY:Deadline: HackNovax'27
+DESCRIPTION:Chennai\, Tamil Nadu\, India\nCloses Jan 24\, 2027\, 6:29 PM UT
+ C\nOfficial page: https://unstop.com/hackathons/hacknovax27-hacknovax27-sa
+ veetha-school-of-engineering-1864049\nCheck the official rules for the exa
+ ct closing time and time zone.\nDetails: https://hackathontracker.com/hack
+ athons/hacknovax-27-1rwkq/
+URL:https://unstop.com/hackathons/hacknovax27-hacknovax27-saveetha-school-o
+ f-engineering-1864049
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: HackNovax'27
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

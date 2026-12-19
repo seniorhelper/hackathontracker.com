@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CodeDreamer Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:codedreamer-hackathon-197r7@hackathontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20270120T053050Z
+DTEND:20270120T063050Z
+SUMMARY:Deadline: CodeDreamer Hackathon
+DESCRIPTION:Online\nCloses Jan 20\, 2027\, 6:30 AM UTC\nOfficial page: http
+ s://unstop.com/hackathons/codedreamer-hackathon-justcode-1872189\nCheck th
+ e official rules for the exact closing time and time zone.\nDetails: https
+ ://hackathontracker.com/hackathons/codedreamer-hackathon-197r7/
+URL:https://unstop.com/hackathons/codedreamer-hackathon-justcode-1872189
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: CodeDreamer Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

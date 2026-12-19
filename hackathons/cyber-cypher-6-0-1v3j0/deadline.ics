@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CYBER CYPHER 6.0
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:cyber-cypher-6-0-1v3j0@hackathontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20270228T053000Z
+DTEND:20270228T063000Z
+SUMMARY:Deadline: CYBER CYPHER 6.0
+DESCRIPTION:INR 200\,000\nOnline\nCloses Feb 28\, 2027\, 6:30 AM UTC\nOffic
+ ial page: https://unstop.com/hackathons/cyber-cypher-60-taqneeq-190-mukesh
+ -patel-school-of-technology-management-engineering-1860418\nCheck the offi
+ cial rules for the exact closing time and time zone.\nDetails: https://hac
+ kathontracker.com/hackathons/cyber-cypher-6-0-1v3j0/
+URL:https://unstop.com/hackathons/cyber-cypher-60-taqneeq-190-mukesh-patel-
+ school-of-technology-management-engineering-1860418
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: CYBER CYPHER 6.0
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

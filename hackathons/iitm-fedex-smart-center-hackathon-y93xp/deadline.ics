@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IITM FedEx SMART Center Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:iitm-fedex-smart-center-hackathon-y93xp@hackathontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20270105T173100Z
+DTEND:20270105T183100Z
+SUMMARY:Deadline: IITM FedEx SMART Center Hackathon
+DESCRIPTION:INR 100\,000\nChennai\, Tamil Nadu\, India + online\nCloses Jan
+  5\, 2027\, 6:31 PM UTC\nOfficial page: https://unstop.com/hackathons/shaa
+ stra-fedex-hackathon-2027-iit-madras-1866058\nCheck the official rules for
+  the exact closing time and time zone.\nDetails: https://hackathontracker.
+ com/hackathons/iitm-fedex-smart-center-hackathon-y93xp/
+URL:https://unstop.com/hackathons/shaastra-fedex-hackathon-2027-iit-madras-
+ 1866058
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: IITM FedEx SMART Center Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

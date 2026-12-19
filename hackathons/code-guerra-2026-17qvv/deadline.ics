@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Code Guerra 2026
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:code-guerra-2026-17qvv@hackathontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20270108T163000Z
+DTEND:20270108T173000Z
+SUMMARY:Deadline: Code Guerra 2026
+DESCRIPTION:INR 5\,000\nOnline\nCloses Jan 8\, 2027\, 5:30 PM UTC\nOfficial
+  page: https://unstop.com/hackathons/code-guerra-2026-opencode-indian-inst
+ itute-of-information-technology-iiit-allahabad-1863695\nCheck the official
+  rules for the exact closing time and time zone.\nDetails: https://hackath
+ ontracker.com/hackathons/code-guerra-2026-17qvv/
+URL:https://unstop.com/hackathons/code-guerra-2026-opencode-indian-institut
+ e-of-information-technology-iiit-allahabad-1863695
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Code Guerra 2026
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

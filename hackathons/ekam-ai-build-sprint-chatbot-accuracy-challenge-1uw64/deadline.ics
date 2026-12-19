@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ekam AI Build Sprint: Chatbot Accuracy Challenge
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:ekam-ai-build-sprint-chatbot-accuracy-challenge-1uw64@hackathontracker.
+ com
+DTSTAMP:20261219T170514Z
+DTSTART:20270104T123000Z
+DTEND:20270104T133000Z
+SUMMARY:Deadline: Ekam AI Build Sprint: Chatbot Accuracy Challenge
+DESCRIPTION:Online\nCloses Jan 4\, 2027\, 1:30 PM UTC\nOfficial page: https
+ ://unstop.com/hackathons/ekam-ai-build-sprint-chatbot-accuracy-challenge-e
+ kamapps-1870094\nCheck the official rules for the exact closing time and t
+ ime zone.\nDetails: https://hackathontracker.com/hackathons/ekam-ai-build-
+ sprint-chatbot-accuracy-challenge-1uw64/
+URL:https://unstop.com/hackathons/ekam-ai-build-sprint-chatbot-accuracy-cha
+ llenge-ekamapps-1870094
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Ekam AI Build Sprint: Chatbot Accuracy Challenge
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hackpulse : The heist
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hackpulse-the-heist-h5qbi@hackathontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20270130T143000Z
+DTEND:20270130T153000Z
+SUMMARY:Deadline: Hackpulse : The heist
+DESCRIPTION:Jaipur\, Rajasthan\, India\nCloses Jan 30\, 2027\, 3:30 PM UTC\
+ nOfficial page: https://hackpulse-the-heist.devfolio.co/\nCheck the offici
+ al rules for the exact closing time and time zone.\nDetails: https://hacka
+ thontracker.com/hackathons/hackpulse-the-heist-h5qbi/
+URL:https://hackpulse-the-heist.devfolio.co/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Hackpulse : The heist
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

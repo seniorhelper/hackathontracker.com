@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MCA - Coding Assessment
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:mca-coding-assessment-c7kgq@hackathontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20261222T063000Z
+DTEND:20261222T073000Z
+SUMMARY:Deadline: MCA - Coding Assessment
+DESCRIPTION:Online\nCloses Dec 22\, 2026\, 7:30 AM UTC\nOfficial page: http
+ s://unstop.com/hackathons/mca-coding-assessment-aditya-university-1872132\
+ nCheck the official rules for the exact closing time and time zone.\nDetai
+ ls: https://hackathontracker.com/hackathons/mca-coding-assessment-c7kgq/
+URL:https://unstop.com/hackathons/mca-coding-assessment-aditya-university-1
+ 872132
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: MCA - Coding Assessment
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

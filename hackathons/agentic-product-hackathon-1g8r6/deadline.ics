@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Agentic Product Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:agentic-product-hackathon-1g8r6@hackathontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20261227T172955Z
+DTEND:20261227T182955Z
+SUMMARY:Deadline: Agentic Product Hackathon
+DESCRIPTION:INR 100\,000\nOnline\nCloses Dec 27\, 2026\, 6:29 PM UTC\nOffic
+ ial page: https://unstop.com/hackathons/agentic-product-hackathon-product-
+ space-1867451\nCheck the official rules for the exact closing time and tim
+ e zone.\nDetails: https://hackathontracker.com/hackathons/agentic-product-
+ hackathon-1g8r6/
+URL:https://unstop.com/hackathons/agentic-product-hackathon-product-space-1
+ 867451
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Agentic Product Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

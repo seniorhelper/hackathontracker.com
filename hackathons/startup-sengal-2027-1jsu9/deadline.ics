@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Startup Sengal 2027
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:startup-sengal-2027-1jsu9@hackathontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20270107T091500Z
+DTEND:20270107T101500Z
+SUMMARY:Deadline: Startup Sengal 2027
+DESCRIPTION:Chennai\, Tamil Nadu\, India\nCloses Jan 7\, 2027\, 10:15 AM UT
+ C\nOfficial page: https://startup-sengal-2026.devfolio.co/\nCheck the offi
+ cial rules for the exact closing time and time zone.\nDetails: https://hac
+ kathontracker.com/hackathons/startup-sengal-2027-1jsu9/
+URL:https://startup-sengal-2026.devfolio.co/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Startup Sengal 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

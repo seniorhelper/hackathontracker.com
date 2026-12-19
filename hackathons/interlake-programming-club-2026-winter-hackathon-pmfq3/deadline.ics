@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Interlake Programming Club 2026 Winter Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:interlake-programming-club-2026-winter-hackathon-pmfq3@hackathontracker
+ .com
+DTSTAMP:20261219T170514Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: Interlake Programming Club 2026 Winter Hackathon
+DESCRIPTION:Interlake High School\nOfficial page: https://ipc-26-winter-hac
+ kathon.devpost.com/\nCheck the official rules for the exact closing time a
+ nd time zone.\nDetails: https://hackathontracker.com/hackathons/interlake-
+ programming-club-2026-winter-hackathon-pmfq3/
+URL:https://ipc-26-winter-hackathon.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Interlake Programming Club 2026 Winter Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

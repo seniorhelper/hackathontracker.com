@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mackathons Primus 2026 | ₹70\,000 Prize Pool Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:mackathons-primus-2026-70-000-prize-pool-hackathon-1rlcx@hackathontrack
+ er.com
+DTSTAMP:20261219T170514Z
+DTSTART:20261229T173000Z
+DTEND:20261229T183000Z
+SUMMARY:Deadline: Mackathons Primus 2026 | ₹70\,000 Prize Pool Hackathon
+DESCRIPTION:Online\nCloses Dec 29\, 2026\, 6:30 PM UTC\nOfficial page: http
+ s://unstop.com/hackathons/mackathons-primus-2026-rs70000-prize-pool-hackat
+ hon-pravin-patil-college-of-engineering-and-technology-mira-b-1867112\nChe
+ ck the official rules for the exact closing time and time zone.\nDetails: 
+ https://hackathontracker.com/hackathons/mackathons-primus-2026-70-000-priz
+ e-pool-hackathon-1rlcx/
+URL:https://unstop.com/hackathons/mackathons-primus-2026-rs70000-prize-pool
+ -hackathon-pravin-patil-college-of-engineering-and-technology-mira-b-18671
+ 12
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Mackathons Primus 2026 | ₹70\,000 Prize Pool Hac
+ kathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

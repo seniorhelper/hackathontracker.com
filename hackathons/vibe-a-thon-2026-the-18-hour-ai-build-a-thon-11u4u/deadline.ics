@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vibe-A-Thon 2026 | The 18-Hour AI Build-a-Thon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:vibe-a-thon-2026-the-18-hour-ai-build-a-thon-11u4u@hackathontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20261224T030001Z
+DTEND:20261224T040001Z
+SUMMARY:Deadline: Vibe-A-Thon 2026 | The 18-Hour AI Build-a-Thon
+DESCRIPTION:INR 50\,000\nAmravati\, Maharashtra\, India + online\nCloses De
+ c 24\, 2026\, 4:00 AM UTC\nOfficial page: https://unstop.com/hackathons/vi
+ be-a-thon-2026-the-18-hour-ai-build-a-thon-sipna-college-of-engineering-an
+ d-technology-scet-amravati-1862660\nCheck the official rules for the exact
+  closing time and time zone.\nDetails: https://hackathontracker.com/hackat
+ hons/vibe-a-thon-2026-the-18-hour-ai-build-a-thon-11u4u/
+URL:https://unstop.com/hackathons/vibe-a-thon-2026-the-18-hour-ai-build-a-t
+ hon-sipna-college-of-engineering-and-technology-scet-amravati-1862660
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Vibe-A-Thon 2026 | The 18-Hour AI Build-a-Thon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MedTech Innovators Challenge
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:medtech-innovators-challenge-13awn@hackathontracker.com
+DTSTAMP:20261219T170514Z
+DTSTART:20270217T120000Z
+DTEND:20270217T130000Z
+SUMMARY:Deadline: MedTech Innovators Challenge
+DESCRIPTION:Online\nCloses Feb 17\, 2027\, 1:00 PM UTC\nOfficial page: http
+ s://medtech-innovators-challenge.devfolio.co/\nCheck the official rules fo
+ r the exact closing time and time zone.\nDetails: https://hackathontracker
+ .com/hackathons/medtech-innovators-challenge-13awn/
+URL:https://medtech-innovators-challenge.devfolio.co/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: MedTech Innovators Challenge
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -200,7 +200,7 @@ const updatedText = dataTime.toLocaleString('en-US', { month: 'short', day: 'num
 // ---------- 7. Templates ----------
 const NAV = [['/top-50/', 'Top 50'], ['/calendar/', 'Calendar'], ['/submissions/', 'Entry wall'], ['/best-odds/', 'Best odds'], ['/online-hackathons/', 'Online'], ['/ai-hackathons/', 'AI'], ['/open-to-everyone/', 'No student ID'], ['/blog/', 'Blog']];
 
-const FOOT = [['/top-50/', 'Top 50'], ['/submissions/', 'Entry wall'], ['/submit/', 'Submit your project'], ['/calendar/', 'Deadline calendar'], ['/alerts/', 'Feeds & alerts'], ['/compare/', 'Compare'], ['/methodology/', 'How the odds work'], ['/hackathon-prize-data/', 'Prize data report'], ['/sources/', 'Sources'], ['/blog/', 'Guides'], ['/about/', 'About'], ['/contact/', 'Contact'], ['/privacy/', 'Privacy Policy'], ['/terms/', 'Terms of Use']];
+const FOOT = [['/top-50/', 'Top 50'], ['/submissions/', 'Entry wall'], ['/submit/', 'Submit your project'], ['/calendar/', 'Deadline calendar'], ['/alerts/', 'Feeds & alerts'], ['/compare/', 'Compare'], ['/methodology/', 'How the odds work'], ['/hackathon-prize-data/', 'Prize data report'], ['/sources/', 'Sources'], ['/blog/', 'Guides'], ['/about/', 'About'], ['/contact/', 'Contact'], ['/privacy/', 'Privacy Policy'], ['/terms/', 'Terms of Use'], ['/accessibility/', 'Accessibility']];
 
 // Logo: icon + wordmark in one SVG, so it is exactly 280px wide on desktop whatever fonts the device has.
 const LOGO = `<svg class="logo-svg" viewBox="0 0 280 40" width="280" height="40" aria-hidden="true" focusable="false"><rect x="0" y="2" width="36" height="36" rx="8" fill="#c6f432"/><path d="M10.1 13.2l7.9 6.8-7.9 6.8M20.3 26.8h6.8" fill="none" stroke="#0c0f14" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><text x="46" y="27" textLength="233" lengthAdjust="spacingAndGlyphs" fill="currentColor" font-family="ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace" font-size="21" font-weight="800" letter-spacing="-0.5">hackathon_tracker</text></svg>`;
@@ -230,6 +230,8 @@ ${noindex ? '<meta name="robots" content="noindex, follow">' : '<meta name="robo
 <link rel="alternate" type="text/calendar" title="Hackathon deadlines calendar" href="/calendar.ics">
 <link rel="stylesheet" href="/assets/styles.css">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE}" crossorigin="anonymous"></script>
+<link rel="manifest" href="/site.webmanifest">
+<script src="/install.js" defer></script>
 ${ld}
 </head>
 <body>
@@ -309,8 +311,9 @@ const ctx = { stats, status, events, scored, money, esc, fmtDate, updatedText, c
 // ---------- 8. Write site ----------
 await rm(DIST, { recursive: true, force: true });
 await mkdir(join(DIST, 'assets'), { recursive: true });
-for (const f of ['shared.js', 'app.js', 'site.js', 'watch.js', 'wall.js', 'form.js', 'lead-send.js', 'compare.js', 'styles.css', 'icon.svg', 'og.png', 'apple-touch-icon.png']) await cp(join(ROOT, 'src', f), join(DIST, 'assets', f));
+for (const f of ['shared.js', 'app.js', 'site.js', 'watch.js', 'wall.js', 'form.js', 'lead-send.js', 'compare.js', 'styles.css', 'icon.svg', 'og.png', 'apple-touch-icon.png', 'app-192.png', 'app-512.png', 'app-maskable-512.png']) await cp(join(ROOT, 'src', f), join(DIST, 'assets', f));
 await cp(join(ROOT, 'src', 'favicon.png'), join(DIST, 'favicon.png'));
+for (const f of ['install.js', 'site.webmanifest']) await cp(join(ROOT, 'src', f), join(DIST, f));
 const EXTRA = ['endAt', 'regStatus', 'regEnd', 'teamMin', 'teamMax', 'prizes', 'prizeNote', 'cashPrizes', 'eligibilityNote', 'venue', 'tagline', 'winnersDate', 'alsoOn'];
 const slim = events.map(({ lat, lon, ...e }) => {
   const o = { ...e, lat: lat == null ? null : Math.round(lat * 100) / 100, lon: lon == null ? null : Math.round(lon * 100) / 100 };
@@ -738,6 +741,13 @@ await page({
   body: `<section class="hero small"><div class="wrap"><h1>Thanks. Your message is on its way.</h1>
   <p class="lede">We read every message and reply by email.</p>
   <p class="ctas"><a class="btn" href="/">Back to the search</a><a class="btn ghost" href="/calendar/">Subscribe to deadlines</a></p></div></section>`,
+});
+
+await page({
+  path: '/accessibility/', noindex: true, title: 'Accessibility | Hackathon Tracker', description: 'How Hackathon Tracker works toward a website everyone can use, and how to report a problem.',
+  body: `<section class="hero small"><div class="wrap"><h1>Accessibility</h1></div></section>${prose(`<p>We want everyone to be able to use Hackathon Tracker, including people who use screen readers, keyboards, magnifiers or voice control. We aim to meet the Web Content Accessibility Guidelines (WCAG) 2.1, Level AA.</p>
+<h2>What may not be perfect yet</h2><p>Some pages, and content or ads from other companies, may not fully meet the guidelines. We cannot promise that every page is free of problems.</p>
+<h2>Tell us about a problem</h2><p>If something is hard to use, <a href="/contact/">send us a message</a> or call <a href="tel:18004818638">1-800-481-8638</a>. Tell us the page and what went wrong, and we will help you get what you came for.</p>`)}`,
 });
 
 // Blog

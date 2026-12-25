@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Beyond Tomorrow Summit Chapter 2
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:beyond-tomorrow-summit-chapter-2-pi4fg@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270125T042300Z
+DTEND:20270125T052300Z
+SUMMARY:Deadline: Beyond Tomorrow Summit Chapter 2
+DESCRIPTION:$1\,750 in prizes\nOnline\nCloses Jan 25\, 2027\, 5:23 AM UTC\n
+ Official page: https://unstop.com/hackathons/beyond-tomorrow-summit-chapte
+ r-2-datanovathon-1874525\nCheck the official rules for the exact closing t
+ ime and time zone.\nDetails: https://hackathontracker.com/hackathons/beyon
+ d-tomorrow-summit-chapter-2-pi4fg/
+URL:https://unstop.com/hackathons/beyond-tomorrow-summit-chapter-2-datanova
+ thon-1874525
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Beyond Tomorrow Summit Chapter 2
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

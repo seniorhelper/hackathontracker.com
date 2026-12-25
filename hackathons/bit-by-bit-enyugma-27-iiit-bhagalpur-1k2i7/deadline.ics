@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bit By Bit | Enyugma '27-IIIT Bhagalpur
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:bit-by-bit-enyugma-27-iiit-bhagalpur-1k2i7@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270219T153000Z
+DTEND:20270219T163000Z
+SUMMARY:Deadline: Bit By Bit | Enyugma '27-IIIT Bhagalpur
+DESCRIPTION:INR 55\,000\nBhagalpur\, Bihar\, India\nCloses Feb 19\, 2027\, 
+ 4:30 PM UTC\nOfficial page: https://unstop.com/hackathons/bit-by-bit-enyug
+ ma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology
+ -iiit-bhagalpur-1884563\nCheck the official rules for the exact closing ti
+ me and time zone.\nDetails: https://hackathontracker.com/hackathons/bit-by
+ -bit-enyugma-27-iiit-bhagalpur-1k2i7/
+URL:https://unstop.com/hackathons/bit-by-bit-enyugma-27-iiit-bhagalpur-enyu
+ gma-27-indian-institute-of-information-technology-iiit-bhagalpur-1884563
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Bit By Bit | Enyugma '27-IIIT Bhagalpur
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

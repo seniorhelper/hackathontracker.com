@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UI/UX Showdown
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:ui-ux-showdown-vbi7s@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270207T070014Z
+DTEND:20270207T080014Z
+SUMMARY:Deadline: UI/UX Showdown
+DESCRIPTION:INR 15\,000\nOnline\nCloses Feb 7\, 2027\, 8:00 AM UTC\nOfficia
+ l page: https://unstop.com/hackathons/uiux-showdown-d3-2026-tech-fest-iiit
+ -bhubaneswar-international-institute-of-information-technology-iiit-bhuba-
+ 1881125\nCheck the official rules for the exact closing time and time zone
+ .\nDetails: https://hackathontracker.com/hackathons/ui-ux-showdown-vbi7s/
+URL:https://unstop.com/hackathons/uiux-showdown-d3-2026-tech-fest-iiit-bhub
+ aneswar-international-institute-of-information-technology-iiit-bhuba-18811
+ 25
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: UI/UX Showdown
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

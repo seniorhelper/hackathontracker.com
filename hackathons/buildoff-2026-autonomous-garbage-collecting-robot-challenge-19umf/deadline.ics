@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BuildOff 2026: Autonomous Garbage-Collecting Robot Challenge
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:buildoff-2026-autonomous-garbage-collecting-robot-challenge-19umf@hacka
+ thontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20261228T173000Z
+DTEND:20261228T183000Z
+SUMMARY:Deadline: BuildOff 2026: Autonomous Garbage-Collecting Robot Challe
+ nge
+DESCRIPTION:Online\nCloses Dec 28\, 2026\, 6:30 PM UTC\nOfficial page: http
+ s://unstop.com/hackathons/buildoff-2026-autonomous-garbage-collecting-robo
+ t-challenge-centre-of-excellence-on-biologically-inspired-rob-1869836\nChe
+ ck the official rules for the exact closing time and time zone.\nDetails: 
+ https://hackathontracker.com/hackathons/buildoff-2026-autonomous-garbage-c
+ ollecting-robot-challenge-19umf/
+URL:https://unstop.com/hackathons/buildoff-2026-autonomous-garbage-collecti
+ ng-robot-challenge-centre-of-excellence-on-biologically-inspired-rob-18698
+ 36
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: BuildOff 2026: Autonomous Garbage-Collecting Robot
+  Challenge
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

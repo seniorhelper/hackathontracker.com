@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Open Terminal Season 1
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:open-terminal-season-1-17k5h@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270331T043500Z
+DTEND:20270331T053500Z
+SUMMARY:Deadline: Open Terminal Season 1
+DESCRIPTION:INR 100\,000\nDelhi\, Delhi\, India\nCloses Mar 31\, 2027\, 5:3
+ 5 AM UTC\nOfficial page: https://unstop.com/hackathons/open-terminal-seaso
+ n-1-eleccio-1867333\nCheck the official rules for the exact closing time a
+ nd time zone.\nDetails: https://hackathontracker.com/hackathons/open-termi
+ nal-season-1-17k5h/
+URL:https://unstop.com/hackathons/open-terminal-season-1-eleccio-1867333
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Open Terminal Season 1
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

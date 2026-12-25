@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CodeOrCope Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:codeorcope-hackathon-c9llh@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270130T033005Z
+DTEND:20270130T043005Z
+SUMMARY:Deadline: CodeOrCope Hackathon
+DESCRIPTION:Online\nCloses Jan 30\, 2027\, 4:30 AM UTC\nOfficial page: http
+ s://unstop.com/hackathons/codeorcope-hackathon-justcode-1887116\nCheck the
+  official rules for the exact closing time and time zone.\nDetails: https:
+ //hackathontracker.com/hackathons/codeorcope-hackathon-c9llh/
+URL:https://unstop.com/hackathons/codeorcope-hackathon-justcode-1887116
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: CodeOrCope Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

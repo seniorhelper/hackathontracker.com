@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Innov-AI-thon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:innov-ai-thon-1cp9w@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270110T053012Z
+DTEND:20270110T063012Z
+SUMMARY:Deadline: Innov-AI-thon
+DESCRIPTION:INR 50\,000\nSangareddi\, Telangana\, India + online\nCloses Ja
+ n 10\, 2027\, 6:30 AM UTC\nOfficial page: https://unstop.com/hackathons/in
+ nov-ai-thon-elan-nvision-2027-iit-hyderabad-1861730\nCheck the official ru
+ les for the exact closing time and time zone.\nDetails: https://hackathont
+ racker.com/hackathons/innov-ai-thon-1cp9w/
+URL:https://unstop.com/hackathons/innov-ai-thon-elan-nvision-2027-iit-hyder
+ abad-1861730
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Innov-AI-thon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

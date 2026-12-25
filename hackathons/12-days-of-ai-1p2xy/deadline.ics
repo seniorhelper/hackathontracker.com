@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:12 days of AI
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:12-days-of-ai-1p2xy@hackathontracker.com
+DTSTAMP:20261225T184355Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Deadline: 12 days of AI
+DESCRIPTION:Online\nOfficial page: https://12-days-of-ai.devpost.com/\nChec
+ k the official rules for the exact closing time and time zone.\nDetails: h
+ ttps://hackathontracker.com/hackathons/12-days-of-ai-1p2xy/
+URL:https://12-days-of-ai.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: 12 days of AI
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

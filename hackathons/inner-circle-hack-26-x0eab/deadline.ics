@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Inner Circle Hack '26
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:inner-circle-hack-26-x0eab@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270101T171500Z
+DTEND:20270101T181500Z
+SUMMARY:Deadline: Inner Circle Hack '26
+DESCRIPTION:Online\nCloses Jan 1\, 2027\, 6:15 PM UTC\nOfficial page: https
+ ://unstop.com/hackathons/inner-circle-hack-26-jaypee-institute-of-informat
+ ion-technology-jiit-noida-1871073\nCheck the official rules for the exact 
+ closing time and time zone.\nDetails: https://hackathontracker.com/hackath
+ ons/inner-circle-hack-26-x0eab/
+URL:https://unstop.com/hackathons/inner-circle-hack-26-jaypee-institute-of-
+ information-technology-jiit-noida-1871073
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Inner Circle Hack '26
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

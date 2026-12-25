@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DV Python Debugging Test - Unit 4 Set 1 (Interactive Visualiza
+ tion)
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:dv-python-debugging-test-unit-4-set-1-interactive-visualizat-ksgsc@hack
+ athontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270103T173000Z
+DTEND:20270103T183000Z
+SUMMARY:Deadline: DV Python Debugging Test - Unit 4 Set 1 (Interactive Visu
+ alization)
+DESCRIPTION:Online\nCloses Jan 3\, 2027\, 6:30 PM UTC\nOfficial page: https
+ ://unstop.com/hackathons/dv-python-debugging-test-unit-4-set-1-interactive
+ -visualization-abes-engineering-college-1877348\nCheck the official rules 
+ for the exact closing time and time zone.\nDetails: https://hackathontrack
+ er.com/hackathons/dv-python-debugging-test-unit-4-set-1-interactive-visual
+ izat-ksgsc/
+URL:https://unstop.com/hackathons/dv-python-debugging-test-unit-4-set-1-int
+ eractive-visualization-abes-engineering-college-1877348
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: DV Python Debugging Test - Unit 4 Set 1 (Interacti
+ ve Visualization)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

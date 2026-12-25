@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SS Hacker Team Cybersecurity & AI Global Challenge 2.0
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:ss-hacker-team-cybersecurity-ai-global-challenge-2-0-18h44@hackathontra
+ cker.com
+DTSTAMP:20261225T184355Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Deadline: SS Hacker Team Cybersecurity & AI Global Challenge 2.0
+DESCRIPTION:Global Online virtual online\nOfficial page: https://ss-hacker-
+ team-2-0.devpost.com/\nCheck the official rules for the exact closing time
+  and time zone.\nDetails: https://hackathontracker.com/hackathons/ss-hacke
+ r-team-cybersecurity-ai-global-challenge-2-0-18h44/
+URL:https://ss-hacker-team-2-0.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: SS Hacker Team Cybersecurity & AI Global Challenge
+  2.0
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

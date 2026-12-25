@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Coding Cascade
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:coding-cascade-i24a1@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270120T173000Z
+DTEND:20270120T183000Z
+SUMMARY:Deadline: Coding Cascade
+DESCRIPTION:INR 5\,000\nJaipur\, Rajasthan\, India\nCloses Jan 20\, 2027\, 
+ 6:30 PM UTC\nOfficial page: https://unstop.com/hackathons/coding-cascade-l
+ nm-institute-of-information-technology-lnmiit-jaipur-1883942\nCheck the of
+ ficial rules for the exact closing time and time zone.\nDetails: https://h
+ ackathontracker.com/hackathons/coding-cascade-i24a1/
+URL:https://unstop.com/hackathons/coding-cascade-lnm-institute-of-informati
+ on-technology-lnmiit-jaipur-1883942
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Coding Cascade
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

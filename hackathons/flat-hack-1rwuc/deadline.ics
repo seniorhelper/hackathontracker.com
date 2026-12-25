@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flat Hack
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:flat-hack-1rwuc@hackathontracker.com
+DTSTAMP:20261225T184355Z
+DTSTART:20270110T153000Z
+DTEND:20270110T163000Z
+SUMMARY:Deadline: Flat Hack
+DESCRIPTION:Noida\, Uttar Pradesh\, India\nCloses Jan 10\, 2027\, 4:30 PM U
+ TC\nOfficial page: https://flat-hack.devfolio.co/\nCheck the official rule
+ s for the exact closing time and time zone.\nDetails: https://hackathontra
+ cker.com/hackathons/flat-hack-1rwuc/
+URL:https://flat-hack.devfolio.co/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Flat Hack
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

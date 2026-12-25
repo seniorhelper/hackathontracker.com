@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Agentic AI Hackathon | Ignisia '27 : MIT-WPU International Tec
+ h Fest
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:agentic-ai-hackathon-ignisia-27-mit-wpu-international-tech-f-2rwti@hack
+ athontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270227T053000Z
+DTEND:20270227T063000Z
+SUMMARY:Deadline: Agentic AI Hackathon | Ignisia '27 : MIT-WPU Internationa
+ l Tech Fest
+DESCRIPTION:Pune\, Maharashtra\, India + online\nCloses Feb 27\, 2027\, 6:3
+ 0 AM UTC\nOfficial page: https://unstop.com/hackathons/agentic-ai-hackatho
+ n-ignisia27-mit-wpu-international-tech-fest-ignisia-international-tech-fes
+ t-mit-world-peac-1882169\nCheck the official rules for the exact closing t
+ ime and time zone.\nDetails: https://hackathontracker.com/hackathons/agent
+ ic-ai-hackathon-ignisia-27-mit-wpu-international-tech-f-2rwti/
+URL:https://unstop.com/hackathons/agentic-ai-hackathon-ignisia27-mit-wpu-in
+ ternational-tech-fest-ignisia-international-tech-fest-mit-world-peac-18821
+ 69
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Agentic AI Hackathon | Ignisia '27 : MIT-WPU Inter
+ national Tech Fest
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

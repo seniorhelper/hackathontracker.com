@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wellness Vault – National Health-Tech Hackathon | ₹1.5 Lak
+ h Prize Pool + 18-Month Incubation Opportunity
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:wellness-vault-national-health-tech-hackathon-1-5-lakh-prize-ccqe8@hack
+ athontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20261231T173000Z
+DTEND:20261231T183000Z
+SUMMARY:Deadline: Wellness Vault – National Health-Tech Hackathon | ₹1.
+ 5 Lakh Prize Pool + 18-Month Incubation Opportunity
+DESCRIPTION:Nagpur\, Maharashtra\, India\nCloses Dec 31\, 2026\, 6:30 PM UT
+ C\nOfficial page: https://unstop.com/hackathons/wellness-vault-national-he
+ alth-tech-hackathon-rs15-lakh-prize-pool-18-month-incubation-opportunity-v
+ nit-ventu-1889657\nCheck the official rules for the exact closing time and
+  time zone.\nDetails: https://hackathontracker.com/hackathons/wellness-vau
+ lt-national-health-tech-hackathon-1-5-lakh-prize-ccqe8/
+URL:https://unstop.com/hackathons/wellness-vault-national-health-tech-hacka
+ thon-rs15-lakh-prize-pool-18-month-incubation-opportunity-vnit-ventu-18896
+ 57
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Wellness Vault – National Health-Tech Hackathon 
+ | ₹1.5 Lakh Prize Pool + 18-Month Incubation Opportunity
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CTF – Capture The Flag
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:ctf-capture-the-flag-e4btm@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270109T173000Z
+DTEND:20270109T183000Z
+SUMMARY:Deadline: CTF – Capture The Flag
+DESCRIPTION:INR 3\,000\nOnline\nCloses Jan 9\, 2027\, 6:30 PM UTC\nOfficial
+  page: https://unstop.com/hackathons/ctf-capture-the-flag-alkemy-bharati-v
+ idyapeeth-deemed-university-department-of-engineering-and-technology-nav-1
+ 888814\nCheck the official rules for the exact closing time and time zone.
+ \nDetails: https://hackathontracker.com/hackathons/ctf-capture-the-flag-e4
+ btm/
+URL:https://unstop.com/hackathons/ctf-capture-the-flag-alkemy-bharati-vidya
+ peeth-deemed-university-department-of-engineering-and-technology-nav-18888
+ 14
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: CTF – Capture The Flag
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

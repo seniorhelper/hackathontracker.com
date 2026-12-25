@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SOZO
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:sozo-9j7s2@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270109T172900Z
+DTEND:20270109T182900Z
+SUMMARY:Deadline: SOZO
+DESCRIPTION:INR 300\,000\nOnline\nCloses Jan 9\, 2027\, 6:29 PM UTC\nOffici
+ al page: https://unstop.com/hackathons/crp-sozo-honda-digital-innovation-i
+ ndia-private-ltd-1883353\nCheck the official rules for the exact closing t
+ ime and time zone.\nDetails: https://hackathontracker.com/hackathons/sozo-
+ 9j7s2/
+URL:https://unstop.com/hackathons/crp-sozo-honda-digital-innovation-india-p
+ rivate-ltd-1883353
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: SOZO
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

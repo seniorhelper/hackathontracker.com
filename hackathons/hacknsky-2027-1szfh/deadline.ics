@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HACKnSKY 2027
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hacknsky-2027-1szfh@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270123T093000Z
+DTEND:20270123T103000Z
+SUMMARY:Deadline: HACKnSKY 2027
+DESCRIPTION:INR 50\,000\nThrissur\, Kerala\, India\nCloses Jan 23\, 2027\, 
+ 10:30 AM UTC\nOfficial page: https://unstop.com/hackathons/hacknsky-2027-c
+ hrist-college-of-engineering-irinjalakuda-1863289\nCheck the official rule
+ s for the exact closing time and time zone.\nDetails: https://hackathontra
+ cker.com/hackathons/hacknsky-2027-1szfh/
+URL:https://unstop.com/hackathons/hacknsky-2027-christ-college-of-engineeri
+ ng-irinjalakuda-1863289
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: HACKnSKY 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

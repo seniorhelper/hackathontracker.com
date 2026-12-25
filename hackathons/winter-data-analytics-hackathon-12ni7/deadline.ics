@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Winter Data analytics Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:winter-data-analytics-hackathon-12ni7@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270103T172900Z
+DTEND:20270103T182900Z
+SUMMARY:Deadline: Winter Data analytics Hackathon
+DESCRIPTION:INR 135\,000\nOnline\nCloses Jan 3\, 2027\, 6:29 PM UTC\nOffici
+ al page: https://unstop.com/hackathons/winter-data-analytics-hackathon-pro
+ duct-space-1881048\nCheck the official rules for the exact closing time an
+ d time zone.\nDetails: https://hackathontracker.com/hackathons/winter-data
+ -analytics-hackathon-12ni7/
+URL:https://unstop.com/hackathons/winter-data-analytics-hackathon-product-s
+ pace-1881048
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Winter Data analytics Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

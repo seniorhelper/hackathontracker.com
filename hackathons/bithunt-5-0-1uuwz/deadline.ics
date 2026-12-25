@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BitHunt 5.0
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:bithunt-5-0-1uuwz@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270110T010000Z
+DTEND:20270110T020000Z
+SUMMARY:Deadline: BitHunt 5.0
+DESCRIPTION:Online\nCloses Jan 10\, 2027\, 2:00 AM UTC\nOfficial page: http
+ s://unstop.com/hackathons/bithunt-50-indian-institute-of-technology-iit-dh
+ arwad-1888781\nCheck the official rules for the exact closing time and tim
+ e zone.\nDetails: https://hackathontracker.com/hackathons/bithunt-5-0-1uuw
+ z/
+URL:https://unstop.com/hackathons/bithunt-50-indian-institute-of-technology
+ -iit-dharwad-1888781
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: BitHunt 5.0
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

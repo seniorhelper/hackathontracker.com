@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CODE RED 5.0
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:code-red-5-0-1qt7x@hackathontracker.com
+DTSTAMP:20261225T184355Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Deadline: CODE RED 5.0
+DESCRIPTION:₹ 1\,800\,000\nJaipur\nOfficial page: https://code-red-5-0-32
+ 464.devpost.com/\nCheck the official rules for the exact closing time and 
+ time zone.\nDetails: https://hackathontracker.com/hackathons/code-red-5-0-
+ 1qt7x/
+URL:https://code-red-5-0-32464.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: CODE RED 5.0
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

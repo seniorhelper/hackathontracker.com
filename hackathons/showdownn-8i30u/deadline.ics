@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Showdownn
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:showdownn-8i30u@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270115T103000Z
+DTEND:20270115T113000Z
+SUMMARY:Deadline: Showdownn
+DESCRIPTION:INR 20\,000\nDurgapur\, West Bengal\, India\nCloses Jan 15\, 20
+ 27\, 11:30 AM UTC\nOfficial page: https://unstop.com/hackathons/showdownn-
+ mukti-nit-durgapur-1865347\nCheck the official rules for the exact closing
+  time and time zone.\nDetails: https://hackathontracker.com/hackathons/sho
+ wdownn-8i30u/
+URL:https://unstop.com/hackathons/showdownn-mukti-nit-durgapur-1865347
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Showdownn
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

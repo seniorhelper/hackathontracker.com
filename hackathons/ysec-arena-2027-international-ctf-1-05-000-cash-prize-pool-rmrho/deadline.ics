@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:YSEC ARENA 2027 | International CTF | ₹1\,05\,000 Cash Prize
+  Pool
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:ysec-arena-2027-international-ctf-1-05-000-cash-prize-pool-rmrho@hackat
+ hontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270103T183000Z
+DTEND:20270103T193000Z
+SUMMARY:Deadline: YSEC ARENA 2027 | International CTF | ₹1\,05\,000 Cash 
+ Prize Pool
+DESCRIPTION:INR 105\,000\nOnline\nCloses Jan 3\, 2027\, 7:30 PM UTC\nOffici
+ al page: https://unstop.com/hackathons/yseccyber-beginner-ctf-20-challenge
+ s-one-night-yseccyber-institute-1874207\nCheck the official rules for the 
+ exact closing time and time zone.\nDetails: https://hackathontracker.com/h
+ ackathons/ysec-arena-2027-international-ctf-1-05-000-cash-prize-pool-rmrho
+ /
+URL:https://unstop.com/hackathons/yseccyber-beginner-ctf-20-challenges-one-
+ night-yseccyber-institute-1874207
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: YSEC ARENA 2027 | International CTF | ₹1\,05\,00
+ 0 Cash Prize Pool
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

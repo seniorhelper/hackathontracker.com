@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Blinkpals AI Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:blinkpals-ai-hackathon-glf8n@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270114T173000Z
+DTEND:20270114T183000Z
+SUMMARY:Deadline: Blinkpals AI Hackathon
+DESCRIPTION:Online\nCloses Jan 14\, 2027\, 6:30 PM UTC\nOfficial page: http
+ s://unstop.com/hackathons/blinkpals-ai-hackathon-blinkpals-1886554\nCheck 
+ the official rules for the exact closing time and time zone.\nDetails: htt
+ ps://hackathontracker.com/hackathons/blinkpals-ai-hackathon-glf8n/
+URL:https://unstop.com/hackathons/blinkpals-ai-hackathon-blinkpals-1886554
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Blinkpals AI Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

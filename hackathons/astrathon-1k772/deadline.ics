@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Astrathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:astrathon-1k772@hackathontracker.com
+DTSTAMP:20261225T184355Z
+DTSTART:20270131T053000Z
+DTEND:20270131T063000Z
+SUMMARY:Deadline: Astrathon
+DESCRIPTION:Hamirpur\, Himachal Pradesh\, India\nCloses Jan 31\, 2027\, 6:3
+ 0 AM UTC\nOfficial page: https://astrathon.devfolio.co/\nCheck the officia
+ l rules for the exact closing time and time zone.\nDetails: https://hackat
+ hontracker.com/hackathons/astrathon-1k772/
+URL:https://astrathon.devfolio.co/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Astrathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

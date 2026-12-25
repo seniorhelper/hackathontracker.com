@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CUREX 2k27: 36-Hour National-Level Online Hackathon 2027
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:curex-2k27-36-hour-national-level-online-hackathon-2027-2ij8a@hackathon
+ tracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270130T173000Z
+DTEND:20270130T183000Z
+SUMMARY:Deadline: CUREX 2k27: 36-Hour National-Level Online Hackathon 2027
+DESCRIPTION:INR 5\,000\nOnline\nCloses Jan 30\, 2027\, 6:30 PM UTC\nOfficia
+ l page: https://unstop.com/hackathons/matrucare-ai-36-hour-national-level-
+ online-hackathon-2027-matrucare-ai-1886805\nCheck the official rules for t
+ he exact closing time and time zone.\nDetails: https://hackathontracker.co
+ m/hackathons/curex-2k27-36-hour-national-level-online-hackathon-2027-2ij8a
+ /
+URL:https://unstop.com/hackathons/matrucare-ai-36-hour-national-level-onlin
+ e-hackathon-2027-matrucare-ai-1886805
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: CUREX 2k27: 36-Hour National-Level Online Hackatho
+ n 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

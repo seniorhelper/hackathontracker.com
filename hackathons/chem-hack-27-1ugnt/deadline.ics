@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CHEM-HACK ’27
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:chem-hack-27-1ugnt@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270106T173000Z
+DTEND:20270106T183000Z
+SUMMARY:Deadline: CHEM-HACK ’27
+DESCRIPTION:Chennai\, Tamil Nadu\, India\nCloses Jan 6\, 2027\, 6:30 PM UTC
+ \nOfficial page: https://unstop.com/hackathons/chem-hack-27-hactivate-2027
+ -rajalakshmi-engineering-college-rec-chennai-1888478\nCheck the official r
+ ules for the exact closing time and time zone.\nDetails: https://hackathon
+ tracker.com/hackathons/chem-hack-27-1ugnt/
+URL:https://unstop.com/hackathons/chem-hack-27-hactivate-2027-rajalakshmi-e
+ ngineering-college-rec-chennai-1888478
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: CHEM-HACK ’27
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

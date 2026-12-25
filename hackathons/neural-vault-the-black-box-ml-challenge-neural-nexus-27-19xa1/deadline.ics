@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Neural Vault: The Black-Box ML Challenge | Neural Nexus'27
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:neural-vault-the-black-box-ml-challenge-neural-nexus-27-19xa1@hackathon
+ tracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270101T174800Z
+DTEND:20270101T184800Z
+SUMMARY:Deadline: Neural Vault: The Black-Box ML Challenge | Neural Nexus'2
+ 7
+DESCRIPTION:INR 15\,000\nNavi Mumbai\, Maharashtra\, India + online\nCloses
+  Jan 1\, 2027\, 6:48 PM UTC\nOfficial page: https://unstop.com/hackathons/
+ neural-vault-the-black-box-ml-challenge-neural-nexus27-neural-nexus27-the-
+ ai-bootcamp-dy-patil-ramrao-adik-in-1880095\nCheck the official rules for 
+ the exact closing time and time zone.\nDetails: https://hackathontracker.c
+ om/hackathons/neural-vault-the-black-box-ml-challenge-neural-nexus-27-19xa
+ 1/
+URL:https://unstop.com/hackathons/neural-vault-the-black-box-ml-challenge-n
+ eural-nexus27-neural-nexus27-the-ai-bootcamp-dy-patil-ramrao-adik-in-18800
+ 95
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Neural Vault: The Black-Box ML Challenge | Neural 
+ Nexus'27
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

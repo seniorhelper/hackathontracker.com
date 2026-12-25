@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DEAD NOCTIS CTF
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:dead-noctis-ctf-11imt@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270131T023000Z
+DTEND:20270131T033000Z
+SUMMARY:Deadline: DEAD NOCTIS CTF
+DESCRIPTION:INR 100\,000\nGuntur\, Andhra Pradesh\, India\nCloses Jan 31\, 
+ 2027\, 3:30 AM UTC\nOfficial page: https://unstop.com/hackathons/dead-noct
+ is-ctf-koneru-lakshmaiah-education-foundation-kl-university-guntur-1866684
+ \nCheck the official rules for the exact closing time and time zone.\nDeta
+ ils: https://hackathontracker.com/hackathons/dead-noctis-ctf-11imt/
+URL:https://unstop.com/hackathons/dead-noctis-ctf-koneru-lakshmaiah-educati
+ on-foundation-kl-university-guntur-1866684
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: DEAD NOCTIS CTF
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

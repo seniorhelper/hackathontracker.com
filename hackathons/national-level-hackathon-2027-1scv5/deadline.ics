@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:National Level Hackathon 2027
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:national-level-hackathon-2027-1scv5@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270114T173100Z
+DTEND:20270114T183100Z
+SUMMARY:Deadline: National Level Hackathon 2027
+DESCRIPTION:Mumbai Suburban\, Maharashtra\, India\nCloses Jan 14\, 2027\, 6
+ :31 PM UTC\nOfficial page: https://unstop.com/hackathons/national-level-ha
+ ckathon-2027-thakur-institute-of-management-studies-career-development-and
+ -research-timscdr--1747444\nCheck the official rules for the exact closing
+  time and time zone.\nDetails: https://hackathontracker.com/hackathons/nat
+ ional-level-hackathon-2027-1scv5/
+URL:https://unstop.com/hackathons/national-level-hackathon-2027-thakur-inst
+ itute-of-management-studies-career-development-and-research-timscdr--17474
+ 44
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: National Level Hackathon 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DV Python Debugging Test
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:dv-python-debugging-test-1nz56@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20261230T030500Z
+DTEND:20261230T040500Z
+SUMMARY:Deadline: DV Python Debugging Test
+DESCRIPTION:Online\nCloses Dec 30\, 2026\, 4:05 AM UTC\nOfficial page: http
+ s://unstop.com/hackathons/dv-python-debugging-test-abes-engineering-colleg
+ e-1883172\nCheck the official rules for the exact closing time and time zo
+ ne.\nDetails: https://hackathontracker.com/hackathons/dv-python-debugging-
+ test-1nz56/
+URL:https://unstop.com/hackathons/dv-python-debugging-test-abes-engineering
+ -college-1883172
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: DV Python Debugging Test
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

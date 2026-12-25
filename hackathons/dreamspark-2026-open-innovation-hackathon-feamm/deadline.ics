@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DREAMSPARK 2026 – Open Innovation Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:dreamspark-2026-open-innovation-hackathon-feamm@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270103T113000Z
+DTEND:20270103T123000Z
+SUMMARY:Deadline: DREAMSPARK 2026 – Open Innovation Hackathon
+DESCRIPTION:Online\nCloses Jan 3\, 2027\, 12:30 PM UTC\nOfficial page: http
+ s://unstop.com/hackathons/dreamspark-2026-open-innovation-hackathon-infote
+ chiezz-1880853\nCheck the official rules for the exact closing time and ti
+ me zone.\nDetails: https://hackathontracker.com/hackathons/dreamspark-2026
+ -open-innovation-hackathon-feamm/
+URL:https://unstop.com/hackathons/dreamspark-2026-open-innovation-hackathon
+ -infotechiezz-1880853
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: DREAMSPARK 2026 – Open Innovation Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

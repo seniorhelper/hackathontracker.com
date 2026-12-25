@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Quackathon - 24-Hour Coding Agent Hackathon by Produck
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:quackathon-24-hour-coding-agent-hackathon-by-produck-1mcap@hackathontra
+ cker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270106T133000Z
+DTEND:20270106T143000Z
+SUMMARY:Deadline: Quackathon - 24-Hour Coding Agent Hackathon by Produck
+DESCRIPTION:INR 68\,000\nOnline\nCloses Jan 6\, 2027\, 2:30 PM UTC\nOfficia
+ l page: https://unstop.com/hackathons/quackathon-24-hour-coding-agent-hack
+ athon-by-produck-produck-1864011\nCheck the official rules for the exact c
+ losing time and time zone.\nDetails: https://hackathontracker.com/hackatho
+ ns/quackathon-24-hour-coding-agent-hackathon-by-produck-1mcap/
+URL:https://unstop.com/hackathons/quackathon-24-hour-coding-agent-hackathon
+ -by-produck-produck-1864011
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Quackathon - 24-Hour Coding Agent Hackathon by Pro
+ duck
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hackcelerate '27 - National Level 24-Hour Innovation Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hackcelerate-27-national-level-24-hour-innovation-hackathon-x9n5q@hacka
+ thontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270130T033000Z
+DTEND:20270130T043000Z
+SUMMARY:Deadline: Hackcelerate '27 - National Level 24-Hour Innovation Hack
+ athon
+DESCRIPTION:INR 100\,000\nChennai\, Tamil Nadu\, India\nCloses Jan 30\, 202
+ 7\, 4:30 AM UTC\nOfficial page: https://unstop.com/hackathons/hackcelerate
+ -27-national-level-24-hour-innovation-hackathon-srm-university-ramapuram-c
+ hennai-1876816\nCheck the official rules for the exact closing time and ti
+ me zone.\nDetails: https://hackathontracker.com/hackathons/hackcelerate-27
+ -national-level-24-hour-innovation-hackathon-x9n5q/
+URL:https://unstop.com/hackathons/hackcelerate-27-national-level-24-hour-in
+ novation-hackathon-srm-university-ramapuram-chennai-1876816
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Hackcelerate '27 - National Level 24-Hour Innovati
+ on Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

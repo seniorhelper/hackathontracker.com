@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DotSlash 10.0
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:dotslash-10-0-14qou@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Deadline: DotSlash 10.0
+DESCRIPTION:Surat\, Gujarat\, India - 395007\, Gujarat\, IN\nOfficial page:
+  https://www.mlh.com/events/dotslash-10-0\nCheck the official rules for th
+ e exact closing time and time zone.\nDetails: https://hackathontracker.com
+ /hackathons/dotslash-10-0-14qou/
+URL:https://www.mlh.com/events/dotslash-10-0
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: DotSlash 10.0
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

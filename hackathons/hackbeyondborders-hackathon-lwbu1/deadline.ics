@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HackBeyondBorders Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hackbeyondborders-hackathon-lwbu1@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270128T030828Z
+DTEND:20270128T040828Z
+SUMMARY:Deadline: HackBeyondBorders Hackathon
+DESCRIPTION:Online\nCloses Jan 28\, 2027\, 4:08 AM UTC\nOfficial page: http
+ s://unstop.com/hackathons/hackbeyondborders-hackathon-wecodecoders-1868247
+ \nCheck the official rules for the exact closing time and time zone.\nDeta
+ ils: https://hackathontracker.com/hackathons/hackbeyondborders-hackathon-l
+ wbu1/
+URL:https://unstop.com/hackathons/hackbeyondborders-hackathon-wecodecoders-
+ 1868247
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: HackBeyondBorders Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

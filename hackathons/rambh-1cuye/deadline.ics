@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:आRAMBH
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:rambh-1cuye@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270207T033000Z
+DTEND:20270207T043000Z
+SUMMARY:Deadline: आRAMBH
+DESCRIPTION:Online\nCloses Feb 7\, 2027\, 4:30 AM UTC\nOfficial page: https
+ ://unstop.com/hackathons/aarambh-catalyst-crew-dev-community-1877113\nChec
+ k the official rules for the exact closing time and time zone.\nDetails: h
+ ttps://hackathontracker.com/hackathons/rambh-1cuye/
+URL:https://unstop.com/hackathons/aarambh-catalyst-crew-dev-community-18771
+ 13
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: आRAMBH
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

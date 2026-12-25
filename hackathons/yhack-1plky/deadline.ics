@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:YHack
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:yhack-1plky@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Deadline: YHack
+DESCRIPTION:New Haven\, Connecticut\, US\nOfficial page: https://www.mlh.co
+ m/events/yhack-94\nCheck the official rules for the exact closing time and
+  time zone.\nDetails: https://hackathontracker.com/hackathons/yhack-1plky/
+URL:https://www.mlh.com/events/yhack-94
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: YHack
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

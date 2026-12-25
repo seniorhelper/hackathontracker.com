@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hack On-Line
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hack-on-line-twai2@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270228T043000Z
+DTEND:20270228T053000Z
+SUMMARY:Deadline: Hack On-Line
+DESCRIPTION:Online\nCloses Feb 28\, 2027\, 5:30 AM UTC\nOfficial page: http
+ s://unstop.com/hackathons/hack-on-line-hack-on-line-1859718\nCheck the off
+ icial rules for the exact closing time and time zone.\nDetails: https://ha
+ ckathontracker.com/hackathons/hack-on-line-twai2/
+URL:https://unstop.com/hackathons/hack-on-line-hack-on-line-1859718
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Hack On-Line
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

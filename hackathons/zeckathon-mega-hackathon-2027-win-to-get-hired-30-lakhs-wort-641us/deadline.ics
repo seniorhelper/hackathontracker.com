@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ZECKATHON | Mega-Hackathon 2027 – Win to Get Hired | ₹30 L
+ akhs Worth of Stipends
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:zeckathon-mega-hackathon-2027-win-to-get-hired-30-lakhs-wort-641us@hack
+ athontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270217T172900Z
+DTEND:20270217T182900Z
+SUMMARY:Deadline: ZECKATHON | Mega-Hackathon 2027 – Win to Get Hired | 
+ ₹30 Lakhs Worth of Stipends
+DESCRIPTION:INR 500\,000\nOnline\nCloses Feb 17\, 2027\, 6:29 PM UTC\nOffic
+ ial page: https://unstop.com/hackathons/zeckathon-mega-hackathon-2027-win-
+ to-get-hired-rs30-lakhs-worth-of-stipends-zetheta-algorithms-pvt-ltd-18779
+ 58\nCheck the official rules for the exact closing time and time zone.\nDe
+ tails: https://hackathontracker.com/hackathons/zeckathon-mega-hackathon-20
+ 27-win-to-get-hired-30-lakhs-wort-641us/
+URL:https://unstop.com/hackathons/zeckathon-mega-hackathon-2027-win-to-get-
+ hired-rs30-lakhs-worth-of-stipends-zetheta-algorithms-pvt-ltd-1877958
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: ZECKATHON | Mega-Hackathon 2027 – Win to Get Hir
+ ed | ₹30 Lakhs Worth of Stipends
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

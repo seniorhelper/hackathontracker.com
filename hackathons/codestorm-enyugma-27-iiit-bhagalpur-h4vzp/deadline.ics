@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Codestorm | Enyugma '27-IIIT Bhagalpur
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:codestorm-enyugma-27-iiit-bhagalpur-h4vzp@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270221T053000Z
+DTEND:20270221T063000Z
+SUMMARY:Deadline: Codestorm | Enyugma '27-IIIT Bhagalpur
+DESCRIPTION:INR 57\,000\nBhagalpur\, Bihar\, India + online\nCloses Feb 21\
+ , 2027\, 6:30 AM UTC\nOfficial page: https://unstop.com/hackathons/codesto
+ rm-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-te
+ chnology-iiit-bhagalpur-1874969\nCheck the official rules for the exact cl
+ osing time and time zone.\nDetails: https://hackathontracker.com/hackathon
+ s/codestorm-enyugma-27-iiit-bhagalpur-h4vzp/
+URL:https://unstop.com/hackathons/codestorm-enyugma-27-iiit-bhagalpur-enyug
+ ma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874969
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Codestorm | Enyugma '27-IIIT Bhagalpur
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

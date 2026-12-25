@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SourceHacks V2
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:sourcehacks-v2-1ljls@hackathontracker.com
+DTSTAMP:20261225T184355Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Deadline: SourceHacks V2
+DESCRIPTION:$100 in prizes\nOnline\nOfficial page: https://sourcehacksv2.de
+ vpost.com/\nCheck the official rules for the exact closing time and time z
+ one.\nDetails: https://hackathontracker.com/hackathons/sourcehacks-v2-1ljl
+ s/
+URL:https://sourcehacksv2.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: SourceHacks V2
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

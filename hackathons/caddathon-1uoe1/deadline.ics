@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CADDATHON
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:caddathon-1uoe1@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270102T173000Z
+DTEND:20270102T183000Z
+SUMMARY:Deadline: CADDATHON
+DESCRIPTION:INR 240\,000\nChennai\, Tamil Nadu\, India + online\nCloses Jan
+  2\, 2027\, 6:30 PM UTC\nOfficial page: https://unstop.com/hackathons/cadd
+ athon-cadd-centre-sriperumbudur-1866812\nCheck the official rules for the 
+ exact closing time and time zone.\nDetails: https://hackathontracker.com/h
+ ackathons/caddathon-1uoe1/
+URL:https://unstop.com/hackathons/caddathon-cadd-centre-sriperumbudur-18668
+ 12
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: CADDATHON
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

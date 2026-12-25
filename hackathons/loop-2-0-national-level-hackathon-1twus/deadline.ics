@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LOOP 2.0 - National Level Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:loop-2-0-national-level-hackathon-1twus@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270312T093000Z
+DTEND:20270312T103000Z
+SUMMARY:Deadline: LOOP 2.0 - National Level Hackathon
+DESCRIPTION:INR 100\,000\nNavi Mumbai\, Maharashtra\, India\nCloses Mar 12\
+ , 2027\, 10:30 AM UTC\nOfficial page: https://unstop.com/hackathons/loop-2
+ 0-national-level-hackathon-bharati-vidyapeeth-college-of-engineering-bvcoe
+ -navi-mumbai-1856859\nCheck the official rules for the exact closing time 
+ and time zone.\nDetails: https://hackathontracker.com/hackathons/loop-2-0-
+ national-level-hackathon-1twus/
+URL:https://unstop.com/hackathons/loop-20-national-level-hackathon-bharati-
+ vidyapeeth-college-of-engineering-bvcoe-navi-mumbai-1856859
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: LOOP 2.0 - National Level Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

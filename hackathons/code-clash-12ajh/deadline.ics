@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Code Clash
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:code-clash-12ajh@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270109T173000Z
+DTEND:20270109T183000Z
+SUMMARY:Deadline: Code Clash
+DESCRIPTION:INR 15\,000\nOnline\nCloses Jan 9\, 2027\, 6:30 PM UTC\nOfficia
+ l page: https://unstop.com/hackathons/code-clash-elan-nvision-2027-iit-hyd
+ erabad-1845850\nCheck the official rules for the exact closing time and ti
+ me zone.\nDetails: https://hackathontracker.com/hackathons/code-clash-12aj
+ h/
+URL:https://unstop.com/hackathons/code-clash-elan-nvision-2027-iit-hyderaba
+ d-1845850
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Code Clash
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

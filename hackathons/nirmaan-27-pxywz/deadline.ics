@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nirmaan '27
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:nirmaan-27-pxywz@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270130T113000Z
+DTEND:20270130T123000Z
+SUMMARY:Deadline: Nirmaan '27
+DESCRIPTION:INR 20\,000\nMumbai\, Maharashtra\, India + online\nCloses Jan 
+ 30\, 2027\, 12:30 PM UTC\nOfficial page: https://unstop.com/hackathons/nir
+ maan-27-mukesh-patel-school-of-technology-management-and-engineering-nmims
+ -mumbai-1844726\nCheck the official rules for the exact closing time and t
+ ime zone.\nDetails: https://hackathontracker.com/hackathons/nirmaan-27-pxy
+ wz/
+URL:https://unstop.com/hackathons/nirmaan-27-mukesh-patel-school-of-technol
+ ogy-management-and-engineering-nmims-mumbai-1844726
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Nirmaan '27
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:INNERVE 11
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:innerve-11-9kkgl@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270130T130000Z
+DTEND:20270130T140000Z
+SUMMARY:Deadline: INNERVE 11
+DESCRIPTION:INR 290\,000\nPune\, Maharashtra\, India + online\nCloses Jan 3
+ 0\, 2027\, 2:00 PM UTC\nOfficial page: https://unstop.com/hackathons/inner
+ ve-11-army-institute-of-technology-ait-pune-1879265\nCheck the official ru
+ les for the exact closing time and time zone.\nDetails: https://hackathont
+ racker.com/hackathons/innerve-11-9kkgl/
+URL:https://unstop.com/hackathons/innerve-11-army-institute-of-technology-a
+ it-pune-1879265
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: INNERVE 11
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

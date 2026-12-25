@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:KU Hackathon 2027 : A 24-Hour Non-Stop Innovation Challenge
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:ku-hackathon-2027-a-24-hour-non-stop-innovation-challenge-1oknh@hackath
+ ontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270120T173000Z
+DTEND:20270120T183000Z
+SUMMARY:Deadline: KU Hackathon 2027 : A 24-Hour Non-Stop Innovation Challen
+ ge
+DESCRIPTION:Raipur\, Chhattisgarh\, India + online\nCloses Jan 20\, 2027\, 
+ 6:30 PM UTC\nOfficial page: https://unstop.com/hackathons/ku-hackathon-202
+ 7-a-24-hour-non-stop-innovation-challenge-kalinga-university-raipur-187835
+ 8\nCheck the official rules for the exact closing time and time zone.\nDet
+ ails: https://hackathontracker.com/hackathons/ku-hackathon-2027-a-24-hour-
+ non-stop-innovation-challenge-1oknh/
+URL:https://unstop.com/hackathons/ku-hackathon-2027-a-24-hour-non-stop-inno
+ vation-challenge-kalinga-university-raipur-1878358
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: KU Hackathon 2027 : A 24-Hour Non-Stop Innovation 
+ Challenge
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

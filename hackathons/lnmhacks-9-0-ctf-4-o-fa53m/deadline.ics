@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LNMHacks 9.0: CTF 4.O
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:lnmhacks-9-0-ctf-4-o-fa53m@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270120T173000Z
+DTEND:20270120T183000Z
+SUMMARY:Deadline: LNMHacks 9.0: CTF 4.O
+DESCRIPTION:Online\nCloses Jan 20\, 2027\, 6:30 PM UTC\nOfficial page: http
+ s://unstop.com/hackathons/lnmhacks-90-ctf-4o-lnm-institute-of-information-
+ technology-lnmiit-jaipur-1883952\nCheck the official rules for the exact c
+ losing time and time zone.\nDetails: https://hackathontracker.com/hackatho
+ ns/lnmhacks-9-0-ctf-4-o-fa53m/
+URL:https://unstop.com/hackathons/lnmhacks-90-ctf-4o-lnm-institute-of-infor
+ mation-technology-lnmiit-jaipur-1883952
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: LNMHacks 9.0: CTF 4.O
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

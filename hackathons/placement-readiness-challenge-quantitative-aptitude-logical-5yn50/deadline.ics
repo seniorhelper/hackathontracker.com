@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Placement Readiness Challenge – Quantitative Aptitude & Logi
+ cal Reasoning
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:placement-readiness-challenge-quantitative-aptitude-logical-5yn50@hacka
+ thontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270104T173100Z
+DTEND:20270104T183100Z
+SUMMARY:Deadline: Placement Readiness Challenge – Quantitative Aptitude &
+  Logical Reasoning
+DESCRIPTION:Online\nCloses Jan 4\, 2027\, 6:31 PM UTC\nOfficial page: https
+ ://unstop.com/hackathons/placement-readiness-challenge-quantitative-aptitu
+ de-logical-reasoning-unsaidtalks-education-1718550\nCheck the official rul
+ es for the exact closing time and time zone.\nDetails: https://hackathontr
+ acker.com/hackathons/placement-readiness-challenge-quantitative-aptitude-l
+ ogical-5yn50/
+URL:https://unstop.com/hackathons/placement-readiness-challenge-quantitativ
+ e-aptitude-logical-reasoning-unsaidtalks-education-1718550
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Placement Readiness Challenge – Quantitative Apt
+ itude & Logical Reasoning
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

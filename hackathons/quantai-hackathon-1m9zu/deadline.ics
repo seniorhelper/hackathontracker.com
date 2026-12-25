@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:QuantAI Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:quantai-hackathon-1m9zu@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270120T173000Z
+DTEND:20270120T183000Z
+SUMMARY:Deadline: QuantAI Hackathon
+DESCRIPTION:INR 15\,000\nJaipur\, Rajasthan\, India + online\nCloses Jan 20
+ \, 2027\, 6:30 PM UTC\nOfficial page: https://unstop.com/hackathons/quanta
+ i-hackathon-lnm-institute-of-information-technology-lnmiit-jaipur-1884813\
+ nCheck the official rules for the exact closing time and time zone.\nDetai
+ ls: https://hackathontracker.com/hackathons/quantai-hackathon-1m9zu/
+URL:https://unstop.com/hackathons/quantai-hackathon-lnm-institute-of-inform
+ ation-technology-lnmiit-jaipur-1884813
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: QuantAI Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

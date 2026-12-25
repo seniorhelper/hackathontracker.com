@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HACKWARTS – The Wizarding Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hackwarts-the-wizarding-hackathon-orzyt@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270120T033000Z
+DTEND:20270120T043000Z
+SUMMARY:Deadline: HACKWARTS – The Wizarding Hackathon
+DESCRIPTION:INR 35\,000\nVaghodia INA\, Gujarat\, India + online\nCloses Ja
+ n 20\, 2027\, 4:30 AM UTC\nOfficial page: https://unstop.com/hackathons/ha
+ ckwarts-the-wizarding-hackathon-tech-fusion-club-1871933\nCheck the offici
+ al rules for the exact closing time and time zone.\nDetails: https://hacka
+ thontracker.com/hackathons/hackwarts-the-wizarding-hackathon-orzyt/
+URL:https://unstop.com/hackathons/hackwarts-the-wizarding-hackathon-tech-fu
+ sion-club-1871933
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: HACKWARTS – The Wizarding Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

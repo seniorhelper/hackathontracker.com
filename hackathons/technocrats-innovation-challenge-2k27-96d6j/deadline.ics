@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Technocrats Innovation Challenge 2k27
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:technocrats-innovation-challenge-2k27-96d6j@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270305T100000Z
+DTEND:20270305T110000Z
+SUMMARY:Deadline: Technocrats Innovation Challenge 2k27
+DESCRIPTION:Bhopal\, Madhya Pradesh\, India\nCloses Mar 5\, 2027\, 11:00 AM
+  UTC\nOfficial page: https://unstop.com/hackathons/technocrats-innovation-
+ challenge-2k27-technocrats-institute-of-technology-science-1851454\nCheck 
+ the official rules for the exact closing time and time zone.\nDetails: htt
+ ps://hackathontracker.com/hackathons/technocrats-innovation-challenge-2k27
+ -96d6j/
+URL:https://unstop.com/hackathons/technocrats-innovation-challenge-2k27-tec
+ hnocrats-institute-of-technology-science-1851454
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Technocrats Innovation Challenge 2k27
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

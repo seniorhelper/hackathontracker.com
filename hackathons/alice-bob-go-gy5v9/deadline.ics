@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Alice\, Bob\, Go!
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:alice-bob-go-gy5v9@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270120T173000Z
+DTEND:20270120T183000Z
+SUMMARY:Deadline: Alice\, Bob\, Go!
+DESCRIPTION:Jaipur\, Rajasthan\, India\nCloses Jan 20\, 2027\, 6:30 PM UTC\
+ nOfficial page: https://unstop.com/hackathons/alice-bob-go-lnm-institute-o
+ f-information-technology-lnmiit-jaipur-1883946\nCheck the official rules f
+ or the exact closing time and time zone.\nDetails: https://hackathontracke
+ r.com/hackathons/alice-bob-go-gy5v9/
+URL:https://unstop.com/hackathons/alice-bob-go-lnm-institute-of-information
+ -technology-lnmiit-jaipur-1883946
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Alice\, Bob\, Go!
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

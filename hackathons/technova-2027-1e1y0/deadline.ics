@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TechNova 2027
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:technova-2027-1e1y0@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270113T173030Z
+DTEND:20270113T183030Z
+SUMMARY:Deadline: TechNova 2027
+DESCRIPTION:INR 100\,000\nMumbai\, Maharashtra\, India + online\nCloses Jan
+  13\, 2027\, 6:30 PM UTC\nOfficial page: https://unstop.com/hackathons/tec
+ hnova-2027-xavier-institute-of-engineering-1857150\nCheck the official rul
+ es for the exact closing time and time zone.\nDetails: https://hackathontr
+ acker.com/hackathons/technova-2027-1e1y0/
+URL:https://unstop.com/hackathons/technova-2027-xavier-institute-of-enginee
+ ring-1857150
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: TechNova 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

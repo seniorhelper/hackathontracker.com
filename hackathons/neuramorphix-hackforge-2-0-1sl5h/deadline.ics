@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NeuraMorphix HackForge 2.0
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:neuramorphix-hackforge-2-0-1sl5h@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270214T143000Z
+DTEND:20270214T153000Z
+SUMMARY:Deadline: NeuraMorphix HackForge 2.0
+DESCRIPTION:Online\nCloses Feb 14\, 2027\, 3:30 PM UTC\nOfficial page: http
+ s://unstop.com/hackathons/neuramorphix-hackforge-20-srm-institute-of-scien
+ ce-and-technology-kattankulathur-chennai-1868404\nCheck the official rules
+  for the exact closing time and time zone.\nDetails: https://hackathontrac
+ ker.com/hackathons/neuramorphix-hackforge-2-0-1sl5h/
+URL:https://unstop.com/hackathons/neuramorphix-hackforge-20-srm-institute-o
+ f-science-and-technology-kattankulathur-chennai-1868404
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: NeuraMorphix HackForge 2.0
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

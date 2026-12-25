@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UEC BuildFest Hackathon 2027
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:uec-buildfest-hackathon-2027-kp9o4@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270107T154300Z
+DTEND:20270107T164300Z
+SUMMARY:Deadline: UEC BuildFest Hackathon 2027
+DESCRIPTION:Ujjain\, Madhya Pradesh\, India + online\nCloses Jan 7\, 2027\,
+  4:43 PM UTC\nOfficial page: https://unstop.com/hackathons/uec-buildfest-h
+ ackathon-2027-uec-buildfest-ujjain-engineering-college-uec-ujjain-1857225\
+ nCheck the official rules for the exact closing time and time zone.\nDetai
+ ls: https://hackathontracker.com/hackathons/uec-buildfest-hackathon-2027-k
+ p9o4/
+URL:https://unstop.com/hackathons/uec-buildfest-hackathon-2027-uec-buildfes
+ t-ujjain-engineering-college-uec-ujjain-1857225
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: UEC BuildFest Hackathon 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

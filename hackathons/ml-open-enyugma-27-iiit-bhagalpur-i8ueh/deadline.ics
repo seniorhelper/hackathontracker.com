@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ML Open | Enyugma '27-IIIT Bhagalpur
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:ml-open-enyugma-27-iiit-bhagalpur-i8ueh@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270220T073000Z
+DTEND:20270220T083000Z
+SUMMARY:Deadline: ML Open | Enyugma '27-IIIT Bhagalpur
+DESCRIPTION:INR 55\,000\nBhagalpur\, Bihar\, India + online\nCloses Feb 20\
+ , 2027\, 8:30 AM UTC\nOfficial page: https://unstop.com/hackathons/ml-open
+ -enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-tech
+ nology-iiit-bhagalpur-1874965\nCheck the official rules for the exact clos
+ ing time and time zone.\nDetails: https://hackathontracker.com/hackathons/
+ ml-open-enyugma-27-iiit-bhagalpur-i8ueh/
+URL:https://unstop.com/hackathons/ml-open-enyugma-27-iiit-bhagalpur-enyugma
+ -27-indian-institute-of-information-technology-iiit-bhagalpur-1874965
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: ML Open | Enyugma '27-IIIT Bhagalpur
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

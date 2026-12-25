@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Algo15 – 24-Hour SDG Challenge (Software Edition)
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:algo15-24-hour-sdg-challenge-software-edition-14tu3@hackathontracker.co
+ m
+DTSTAMP:20261225T184356Z
+DTSTART:20270226T033000Z
+DTEND:20270226T043000Z
+SUMMARY:Deadline: Algo15 – 24-Hour SDG Challenge (Software Edition)
+DESCRIPTION:INR 30\,000\nCoimbatore\, Tamil Nadu\, India + online\nCloses F
+ eb 26\, 2027\, 4:30 AM UTC\nOfficial page: https://unstop.com/hackathons/a
+ lgo15-24-hour-sdg-challenge-software-edition-kpr-institute-of-engineering-
+ and-technology-kpriet-coimbatore-1882198\nCheck the official rules for the
+  exact closing time and time zone.\nDetails: https://hackathontracker.com/
+ hackathons/algo15-24-hour-sdg-challenge-software-edition-14tu3/
+URL:https://unstop.com/hackathons/algo15-24-hour-sdg-challenge-software-edi
+ tion-kpr-institute-of-engineering-and-technology-kpriet-coimbatore-1882198
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Algo15 – 24-Hour SDG Challenge (Software Edition
+ )
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

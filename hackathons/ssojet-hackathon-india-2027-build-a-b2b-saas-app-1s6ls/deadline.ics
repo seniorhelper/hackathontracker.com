@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SSOJet Hackathon India 2027: Build a B2B SaaS App
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:ssojet-hackathon-india-2027-build-a-b2b-saas-app-1s6ls@hackathontracker
+ .com
+DTSTAMP:20261225T184356Z
+DTSTART:20270228T172900Z
+DTEND:20270228T182900Z
+SUMMARY:Deadline: SSOJet Hackathon India 2027: Build a B2B SaaS App
+DESCRIPTION:INR 105\,000\nOnline\nCloses Feb 28\, 2027\, 6:29 PM UTC\nOffic
+ ial page: https://unstop.com/hackathons/ssojet-hackathon-india-2027-build-
+ a-b2b-saas-app-ssojet-1889873\nCheck the official rules for the exact clos
+ ing time and time zone.\nDetails: https://hackathontracker.com/hackathons/
+ ssojet-hackathon-india-2027-build-a-b2b-saas-app-1s6ls/
+URL:https://unstop.com/hackathons/ssojet-hackathon-india-2027-build-a-b2b-s
+ aas-app-ssojet-1889873
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: SSOJet Hackathon India 2027: Build a B2B SaaS App
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

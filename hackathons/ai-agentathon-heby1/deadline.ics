@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AI-Agentathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:ai-agentathon-heby1@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270118T172900Z
+DTEND:20270118T182900Z
+SUMMARY:Deadline: AI-Agentathon
+DESCRIPTION:INR 35\,000\nCoimbatore\, Tamil Nadu\, India\nCloses Jan 18\, 2
+ 027\, 6:29 PM UTC\nOfficial page: https://unstop.com/hackathons/ai-agentat
+ hon-thiran-2027-sri-eshwar-college-of-engineering-sece-1855669\nCheck the 
+ official rules for the exact closing time and time zone.\nDetails: https:/
+ /hackathontracker.com/hackathons/ai-agentathon-heby1/
+URL:https://unstop.com/hackathons/ai-agentathon-thiran-2027-sri-eshwar-coll
+ ege-of-engineering-sece-1855669
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: AI-Agentathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

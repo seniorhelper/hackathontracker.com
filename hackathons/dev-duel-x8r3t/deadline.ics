@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dev Duel
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:dev-duel-x8r3t@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270109T063029Z
+DTEND:20270109T073029Z
+SUMMARY:Deadline: Dev Duel
+DESCRIPTION:INR 40\,000\nSangareddi\, Telangana\, India + online\nCloses Ja
+ n 9\, 2027\, 7:30 AM UTC\nOfficial page: https://unstop.com/hackathons/dev
+ -duel-elan-nvision-2027-iit-hyderabad-1845920\nCheck the official rules fo
+ r the exact closing time and time zone.\nDetails: https://hackathontracker
+ .com/hackathons/dev-duel-x8r3t/
+URL:https://unstop.com/hackathons/dev-duel-elan-nvision-2027-iit-hyderabad-
+ 1845920
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Dev Duel
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

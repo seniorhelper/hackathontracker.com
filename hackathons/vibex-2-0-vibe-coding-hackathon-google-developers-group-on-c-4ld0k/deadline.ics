@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VibeX 2.0 – Vibe Coding Hackathon| Google Developers Group O
+ n Campus
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:vibex-2-0-vibe-coding-hackathon-google-developers-group-on-c-4ld0k@hack
+ athontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270129T100000Z
+DTEND:20270129T110000Z
+SUMMARY:Deadline: VibeX 2.0 – Vibe Coding Hackathon| Google Developers Gr
+ oup On Campus
+DESCRIPTION:Namakkal\, Tamil Nadu\, India\nCloses Jan 29\, 2027\, 11:00 AM 
+ UTC\nOfficial page: https://unstop.com/hackathons/vibex-20-gdg-on-campus-p
+ aavai-engineering-college-paavai-engineering-college-pec-namakkal-1887398\
+ nCheck the official rules for the exact closing time and time zone.\nDetai
+ ls: https://hackathontracker.com/hackathons/vibex-2-0-vibe-coding-hackatho
+ n-google-developers-group-on-c-4ld0k/
+URL:https://unstop.com/hackathons/vibex-20-gdg-on-campus-paavai-engineering
+ -college-paavai-engineering-college-pec-namakkal-1887398
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: VibeX 2.0 – Vibe Coding Hackathon| Google Develo
+ pers Group On Campus
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Neighborhood Hacks: Accessibility Challenge 2027
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:neighborhood-hacks-accessibility-challenge-2027-1m3hu@hackathontracker.
+ com
+DTSTAMP:20261225T184355Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Deadline: Neighborhood Hacks: Accessibility Challenge 2027
+DESCRIPTION:$10\,959 in prizes\nOnline\nOfficial page: https://neighborhood
+ -hacks-access-27.devpost.com/\nCheck the official rules for the exact clos
+ ing time and time zone.\nDetails: https://hackathontracker.com/hackathons/
+ neighborhood-hacks-accessibility-challenge-2027-1m3hu/
+URL:https://neighborhood-hacks-access-27.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Neighborhood Hacks: Accessibility Challenge 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

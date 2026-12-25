@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:India AI Fest 2027 | AI Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:india-ai-fest-2027-ai-hackathon-u9a2k@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270331T172900Z
+DTEND:20270331T182900Z
+SUMMARY:Deadline: India AI Fest 2027 | AI Hackathon
+DESCRIPTION:Online\nCloses Mar 31\, 2027\, 6:29 PM UTC\nOfficial page: http
+ s://unstop.com/hackathons/crp-india-ai-fest-2027-ai-hackathon-internet-and
+ -mobile-association-of-india-1814354\nCheck the official rules for the exa
+ ct closing time and time zone.\nDetails: https://hackathontracker.com/hack
+ athons/india-ai-fest-2027-ai-hackathon-u9a2k/
+URL:https://unstop.com/hackathons/crp-india-ai-fest-2027-ai-hackathon-inter
+ net-and-mobile-association-of-india-1814354
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: India AI Fest 2027 | AI Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

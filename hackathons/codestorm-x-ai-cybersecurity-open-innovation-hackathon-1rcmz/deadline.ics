@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CodeStorm X – AI Cybersecurity Open Innovation Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:codestorm-x-ai-cybersecurity-open-innovation-hackathon-1rcmz@hackathont
+ racker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270117T172900Z
+DTEND:20270117T182900Z
+SUMMARY:Deadline: CodeStorm X – AI Cybersecurity Open Innovation Hackatho
+ n
+DESCRIPTION:Online\nCloses Jan 17\, 2027\, 6:29 PM UTC\nOfficial page: http
+ s://unstop.com/hackathons/codestorm-x-ai-cybersecurity-open-innovation-hac
+ kathon-rankup-1889876\nCheck the official rules for the exact closing time
+  and time zone.\nDetails: https://hackathontracker.com/hackathons/codestor
+ m-x-ai-cybersecurity-open-innovation-hackathon-1rcmz/
+URL:https://unstop.com/hackathons/codestorm-x-ai-cybersecurity-open-innovat
+ ion-hackathon-rankup-1889876
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: CodeStorm X – AI Cybersecurity Open Innovation H
+ ackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

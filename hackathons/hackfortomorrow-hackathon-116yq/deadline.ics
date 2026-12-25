@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HackForTomorrow Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hackfortomorrow-hackathon-116yq@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270123T053228Z
+DTEND:20270123T063228Z
+SUMMARY:Deadline: HackForTomorrow Hackathon
+DESCRIPTION:Online\nCloses Jan 23\, 2027\, 6:32 AM UTC\nOfficial page: http
+ s://unstop.com/hackathons/hackfortomorrow-hackathon-justcode-1869009\nChec
+ k the official rules for the exact closing time and time zone.\nDetails: h
+ ttps://hackathontracker.com/hackathons/hackfortomorrow-hackathon-116yq/
+URL:https://unstop.com/hackathons/hackfortomorrow-hackathon-justcode-186900
+ 9
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: HackForTomorrow Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

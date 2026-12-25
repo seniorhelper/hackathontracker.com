@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:XYRON FLAGFALL 2027
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:xyron-flagfall-2027-1yzfe@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270126T193000Z
+DTEND:20270126T203000Z
+SUMMARY:Deadline: XYRON FLAGFALL 2027
+DESCRIPTION:INR 230\,000\nOnline\nCloses Jan 26\, 2027\, 8:30 PM UTC\nOffic
+ ial page: https://unstop.com/hackathons/xyron-flagfall-2027-xyronone-18811
+ 78\nCheck the official rules for the exact closing time and time zone.\nDe
+ tails: https://hackathontracker.com/hackathons/xyron-flagfall-2027-1yzfe/
+URL:https://unstop.com/hackathons/xyron-flagfall-2027-xyronone-1881178
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: XYRON FLAGFALL 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

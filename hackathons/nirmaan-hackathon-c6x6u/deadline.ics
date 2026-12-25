@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NIRMAAN Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:nirmaan-hackathon-c6x6u@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270123T143000Z
+DTEND:20270123T153000Z
+SUMMARY:Deadline: NIRMAAN Hackathon
+DESCRIPTION:INR 20\,000\nPune\, Maharashtra\, India\nCloses Jan 23\, 2027\,
+  3:30 PM UTC\nOfficial page: https://unstop.com/hackathons/nirmaan-hackath
+ on-gh-raisoni-college-of-engineering-and-management-pune-1874095\nCheck th
+ e official rules for the exact closing time and time zone.\nDetails: https
+ ://hackathontracker.com/hackathons/nirmaan-hackathon-c6x6u/
+URL:https://unstop.com/hackathons/nirmaan-hackathon-gh-raisoni-college-of-e
+ ngineering-and-management-pune-1874095
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: NIRMAAN Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

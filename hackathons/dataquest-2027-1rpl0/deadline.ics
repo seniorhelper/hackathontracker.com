@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DataQuest 2027
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:dataquest-2027-1rpl0@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270124T172900Z
+DTEND:20270124T182900Z
+SUMMARY:Deadline: DataQuest 2027
+DESCRIPTION:Online\nCloses Jan 24\, 2027\, 6:29 PM UTC\nOfficial page: http
+ s://unstop.com/hackathons/dataquest-2027-iit-kharagpur-1883713\nCheck the 
+ official rules for the exact closing time and time zone.\nDetails: https:/
+ /hackathontracker.com/hackathons/dataquest-2027-1rpl0/
+URL:https://unstop.com/hackathons/dataquest-2027-iit-kharagpur-1883713
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: DataQuest 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

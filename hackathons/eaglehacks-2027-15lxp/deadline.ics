@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:EagleHacks 2027
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:eaglehacks-2027-15lxp@hackathontracker.com
+DTSTAMP:20261225T184355Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Deadline: EagleHacks 2027
+DESCRIPTION:$250 in prizes\nFlorida Gulf Coast University\nOfficial page: h
+ ttps://eaglehacks2027.devpost.com/\nCheck the official rules for the exact
+  closing time and time zone.\nDetails: https://hackathontracker.com/hackat
+ hons/eaglehacks-2027-15lxp/
+URL:https://eaglehacks2027.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: EagleHacks 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

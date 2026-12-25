@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LNMHacks 9.0: Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:lnmhacks-9-0-hackathon-f08nf@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270120T173000Z
+DTEND:20270120T183000Z
+SUMMARY:Deadline: LNMHacks 9.0: Hackathon
+DESCRIPTION:Jaipur\, Rajasthan\, India\nCloses Jan 20\, 2027\, 6:30 PM UTC\
+ nOfficial page: https://unstop.com/hackathons/lnmhacks-90-hackathon-lnm-in
+ stitute-of-information-technology-lnmiit-jaipur-1883949\nCheck the officia
+ l rules for the exact closing time and time zone.\nDetails: https://hackat
+ hontracker.com/hackathons/lnmhacks-9-0-hackathon-f08nf/
+URL:https://unstop.com/hackathons/lnmhacks-90-hackathon-lnm-institute-of-in
+ formation-technology-lnmiit-jaipur-1883949
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: LNMHacks 9.0: Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

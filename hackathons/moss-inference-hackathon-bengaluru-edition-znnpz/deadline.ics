@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Moss Inference Hackathon (Bengaluru Edition)
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:moss-inference-hackathon-bengaluru-edition-znnpz@hackathontracker.com
+DTSTAMP:20261225T184355Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Deadline: Moss Inference Hackathon (Bengaluru Edition)
+DESCRIPTION:₹ 50\,000\nOJone Building\nOfficial page: https://moss-infere
+ nce-hackathon-blb.devpost.com/\nCheck the official rules for the exact clo
+ sing time and time zone.\nDetails: https://hackathontracker.com/hackathons
+ /moss-inference-hackathon-bengaluru-edition-znnpz/
+URL:https://moss-inference-hackathon-blb.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Moss Inference Hackathon (Bengaluru Edition)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HackRift
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hackrift-xcsxc@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270225T052900Z
+DTEND:20270225T062900Z
+SUMMARY:Deadline: HackRift
+DESCRIPTION:Delhi\, Delhi\, India\nCloses Feb 25\, 2027\, 6:29 AM UTC\nOffi
+ cial page: https://unstop.com/hackathons/hackrift-hoollow-1865420\nCheck t
+ he official rules for the exact closing time and time zone.\nDetails: http
+ s://hackathontracker.com/hackathons/hackrift-xcsxc/
+URL:https://unstop.com/hackathons/hackrift-hoollow-1865420
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: HackRift
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

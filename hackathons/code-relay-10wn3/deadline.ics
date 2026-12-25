@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Code Relay
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:code-relay-10wn3@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270109T173000Z
+DTEND:20270109T183000Z
+SUMMARY:Deadline: Code Relay
+DESCRIPTION:Navi Mumbai\, Maharashtra\, India\nCloses Jan 9\, 2027\, 6:30 P
+ M UTC\nOfficial page: https://unstop.com/hackathons/code-relay-alkemy-bhar
+ ati-vidyapeeth-deemed-university-department-of-engineering-and-technology-
+ navi-mumbai-1882172\nCheck the official rules for the exact closing time a
+ nd time zone.\nDetails: https://hackathontracker.com/hackathons/code-relay
+ -10wn3/
+URL:https://unstop.com/hackathons/code-relay-alkemy-bharati-vidyapeeth-deem
+ ed-university-department-of-engineering-and-technology-navi-mumbai-1882172
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Code Relay
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

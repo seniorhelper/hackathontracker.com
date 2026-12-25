@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Brand Rebrand 2026
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:brand-rebrand-2026-19624@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20261231T155900Z
+DTEND:20261231T165900Z
+SUMMARY:Deadline: Brand Rebrand 2026
+DESCRIPTION:INR 5\,000\nOnline\nCloses Dec 31\, 2026\, 4:59 PM UTC\nOfficia
+ l page: https://unstop.com/hackathons/brand-rebrand-2026-opencode-indian-i
+ nstitute-of-information-technology-iiit-allahabad-1878816\nCheck the offic
+ ial rules for the exact closing time and time zone.\nDetails: https://hack
+ athontracker.com/hackathons/brand-rebrand-2026-19624/
+URL:https://unstop.com/hackathons/brand-rebrand-2026-opencode-indian-instit
+ ute-of-information-technology-iiit-allahabad-1878816
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Brand Rebrand 2026
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Binary v3
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:binary-v3-1mnrk@hackathontracker.com
+DTSTAMP:20261225T184355Z
+DTSTART:20270314T093000Z
+DTEND:20270314T103000Z
+SUMMARY:Deadline: Binary v3
+DESCRIPTION:Kalyani\, West Bengal\, India\nCloses Mar 14\, 2027\, 10:30 AM 
+ UTC\nOfficial page: https://binary-v3.devfolio.co/\nCheck the official rul
+ es for the exact closing time and time zone.\nDetails: https://hackathontr
+ acker.com/hackathons/binary-v3-1mnrk/
+URL:https://binary-v3.devfolio.co/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Binary v3
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HackTheThrone Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hackthethrone-hackathon-miahq@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270122T094407Z
+DTEND:20270122T104407Z
+SUMMARY:Deadline: HackTheThrone Hackathon
+DESCRIPTION:Online\nCloses Jan 22\, 2027\, 10:44 AM UTC\nOfficial page: htt
+ ps://unstop.com/hackathons/hackthethrone-hackathon-hackwithpune-1874819\nC
+ heck the official rules for the exact closing time and time zone.\nDetails
+ : https://hackathontracker.com/hackathons/hackthethrone-hackathon-miahq/
+URL:https://unstop.com/hackathons/hackthethrone-hackathon-hackwithpune-1874
+ 819
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: HackTheThrone Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

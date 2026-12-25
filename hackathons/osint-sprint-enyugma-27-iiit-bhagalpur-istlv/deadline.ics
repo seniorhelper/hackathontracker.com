@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OSINT Sprint | Enyugma '27-IIIT Bhagalpur
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:osint-sprint-enyugma-27-iiit-bhagalpur-istlv@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270219T163100Z
+DTEND:20270219T173100Z
+SUMMARY:Deadline: OSINT Sprint | Enyugma '27-IIIT Bhagalpur
+DESCRIPTION:INR 35\,000\nBhagalpur\, Bihar\, India + online\nCloses Feb 19\
+ , 2027\, 5:31 PM UTC\nOfficial page: https://unstop.com/hackathons/osint-s
+ print-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information
+ -technology-iiit-bhagalpur-1874967\nCheck the official rules for the exact
+  closing time and time zone.\nDetails: https://hackathontracker.com/hackat
+ hons/osint-sprint-enyugma-27-iiit-bhagalpur-istlv/
+URL:https://unstop.com/hackathons/osint-sprint-enyugma-27-iiit-bhagalpur-en
+ yugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874967
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: OSINT Sprint | Enyugma '27-IIIT Bhagalpur
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

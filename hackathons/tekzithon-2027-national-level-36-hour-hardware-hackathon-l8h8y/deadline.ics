@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TEKZITHON 2027 – National Level 36-Hour Hardware Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:tekzithon-2027-national-level-36-hour-hardware-hackathon-l8h8y@hackatho
+ ntracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20261230T173000Z
+DTEND:20261230T183000Z
+SUMMARY:Deadline: TEKZITHON 2027 – National Level 36-Hour Hardware Hackat
+ hon
+DESCRIPTION:Hyderabad\, Telangana\, India\nCloses Dec 30\, 2026\, 6:30 PM U
+ TC\nOfficial page: https://unstop.com/hackathons/tekzithon-2027-national-l
+ evel-36-hour-hardware-hackathon-st-peters-engineering-college-1829233\nChe
+ ck the official rules for the exact closing time and time zone.\nDetails: 
+ https://hackathontracker.com/hackathons/tekzithon-2027-national-level-36-h
+ our-hardware-hackathon-l8h8y/
+URL:https://unstop.com/hackathons/tekzithon-2027-national-level-36-hour-har
+ dware-hackathon-st-peters-engineering-college-1829233
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: TEKZITHON 2027 – National Level 36-Hour Hardware
+  Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

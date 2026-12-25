@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HackOverflow 5.0
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hackoverflow-5-0-xaoho@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270131T172941Z
+DTEND:20270131T182941Z
+SUMMARY:Deadline: HackOverflow 5.0
+DESCRIPTION:Panvel\, Maharashtra\, India\nCloses Jan 31\, 2027\, 6:29 PM UT
+ C\nOfficial page: https://unstop.com/hackathons/hackoverflow-50-pillai-hoc
+ -college-of-engineering-technology-phcet-maharashtra-1866332\nCheck the of
+ ficial rules for the exact closing time and time zone.\nDetails: https://h
+ ackathontracker.com/hackathons/hackoverflow-5-0-xaoho/
+URL:https://unstop.com/hackathons/hackoverflow-50-pillai-hoc-college-of-eng
+ ineering-technology-phcet-maharashtra-1866332
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: HackOverflow 5.0
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

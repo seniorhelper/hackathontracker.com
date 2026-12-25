@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Maharashtra Student Innovation Hackathon 2027
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:maharashtra-student-innovation-hackathon-2027-8qkvo@hackathontracker.co
+ m
+DTSTAMP:20261225T184356Z
+DTSTART:20270119T173000Z
+DTEND:20270119T183000Z
+SUMMARY:Deadline: Maharashtra Student Innovation Hackathon 2027
+DESCRIPTION:Pipri\, Maharashtra\, India\nCloses Jan 19\, 2027\, 6:30 PM UTC
+ \nOfficial page: https://unstop.com/hackathons/maharashtra-student-innovat
+ ion-hackathon-2027-acharya-shrimannarayan-polytechnic-pipri-meghe-wardha-1
+ 862838\nCheck the official rules for the exact closing time and time zone.
+ \nDetails: https://hackathontracker.com/hackathons/maharashtra-student-inn
+ ovation-hackathon-2027-8qkvo/
+URL:https://unstop.com/hackathons/maharashtra-student-innovation-hackathon-
+ 2027-acharya-shrimannarayan-polytechnic-pipri-meghe-wardha-1862838
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Maharashtra Student Innovation Hackathon 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

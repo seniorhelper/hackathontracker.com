@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ai Agent Sprint Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:ai-agent-sprint-hackathon-1mmbq@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20261227T172900Z
+DTEND:20261227T182900Z
+SUMMARY:Deadline: Ai Agent Sprint Hackathon
+DESCRIPTION:INR 100\,000\nOnline\nCloses Dec 27\, 2026\, 6:29 PM UTC\nOffic
+ ial page: https://unstop.com/hackathons/ai-agent-sprint-hackathon-product-
+ space-1867476\nCheck the official rules for the exact closing time and tim
+ e zone.\nDetails: https://hackathontracker.com/hackathons/ai-agent-sprint-
+ hackathon-1mmbq/
+URL:https://unstop.com/hackathons/ai-agent-sprint-hackathon-product-space-1
+ 867476
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Ai Agent Sprint Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

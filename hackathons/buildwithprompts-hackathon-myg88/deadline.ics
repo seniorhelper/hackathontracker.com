@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BuildWithPrompts Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:buildwithprompts-hackathon-myg88@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270127T035130Z
+DTEND:20270127T045130Z
+SUMMARY:Deadline: BuildWithPrompts Hackathon
+DESCRIPTION:Online\nCloses Jan 27\, 2027\, 4:51 AM UTC\nOfficial page: http
+ s://unstop.com/hackathons/buildwithprompts-hackathon-buildx-1870113\nCheck
+  the official rules for the exact closing time and time zone.\nDetails: ht
+ tps://hackathontracker.com/hackathons/buildwithprompts-hackathon-myg88/
+URL:https://unstop.com/hackathons/buildwithprompts-hackathon-buildx-1870113
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: BuildWithPrompts Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hack4Insights 2026–27: 24-Hour Data Analytics Hackathon | IT
+ M DataMinds Club
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hack4insights-2026-27-24-hour-data-analytics-hackathon-itm-d-2gq8v@hack
+ athontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270119T173000Z
+DTEND:20270119T183000Z
+SUMMARY:Deadline: Hack4Insights 2026–27: 24-Hour Data Analytics Hackathon
+  | ITM DataMinds Club
+DESCRIPTION:INR 30\,000\nNavi Mumbai\, Maharashtra\, India + online\nCloses
+  Jan 19\, 2027\, 6:30 PM UTC\nOfficial page: https://unstop.com/hackathons
+ /hack4insights-2026-27-24-hour-data-analytics-hackathon-itm-dataminds-club
+ -itm-skills-university-1879955\nCheck the official rules for the exact clo
+ sing time and time zone.\nDetails: https://hackathontracker.com/hackathons
+ /hack4insights-2026-27-24-hour-data-analytics-hackathon-itm-d-2gq8v/
+URL:https://unstop.com/hackathons/hack4insights-2026-27-24-hour-data-analyt
+ ics-hackathon-itm-dataminds-club-itm-skills-university-1879955
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Hack4Insights 2026–27: 24-Hour Data Analytics Ha
+ ckathon | ITM DataMinds Club
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

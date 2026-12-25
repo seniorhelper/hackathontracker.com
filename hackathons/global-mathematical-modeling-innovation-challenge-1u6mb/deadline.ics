@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Global Mathematical Modeling & Innovation Challenge
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:global-mathematical-modeling-innovation-challenge-1u6mb@hackathontracke
+ r.com
+DTSTAMP:20261225T184355Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Deadline: Global Mathematical Modeling & Innovation Challenge
+DESCRIPTION:Online\nOfficial page: https://gil-math-modeling.devpost.com/\n
+ Check the official rules for the exact closing time and time zone.\nDetail
+ s: https://hackathontracker.com/hackathons/global-mathematical-modeling-in
+ novation-challenge-1u6mb/
+URL:https://gil-math-modeling.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Global Mathematical Modeling & Innovation Challeng
+ e
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

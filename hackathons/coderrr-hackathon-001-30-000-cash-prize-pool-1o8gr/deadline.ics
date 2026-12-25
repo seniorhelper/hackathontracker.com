@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Coderrr Hackathon 001 — ₹30\,000 Cash Prize Pool
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:coderrr-hackathon-001-30-000-cash-prize-pool-1o8gr@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270119T041300Z
+DTEND:20270119T051300Z
+SUMMARY:Deadline: Coderrr Hackathon 001 — ₹30\,000 Cash Prize Pool
+DESCRIPTION:INR 30\,000\nOnline\nCloses Jan 19\, 2027\, 5:13 AM UTC\nOffici
+ al page: https://unstop.com/hackathons/coderrr-hackathon-001-rs30000-cash-
+ prize-pool-vishwakarma-institute-of-information-technology-viit-pune-mahar
+ -1874821\nCheck the official rules for the exact closing time and time zon
+ e.\nDetails: https://hackathontracker.com/hackathons/coderrr-hackathon-001
+ -30-000-cash-prize-pool-1o8gr/
+URL:https://unstop.com/hackathons/coderrr-hackathon-001-rs30000-cash-prize-
+ pool-vishwakarma-institute-of-information-technology-viit-pune-mahar-18748
+ 21
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Coderrr Hackathon 001 — ₹30\,000 Cash Prize Po
+ ol
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

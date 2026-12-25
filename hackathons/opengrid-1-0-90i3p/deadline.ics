@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OpenGrid 1.0
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:opengrid-1-0-90i3p@hackathontracker.com
+DTSTAMP:20261225T184356Z
+DTSTART:20270121T103000Z
+DTEND:20270121T113000Z
+SUMMARY:Deadline: OpenGrid 1.0
+DESCRIPTION:Online\nCloses Jan 21\, 2027\, 11:30 AM UTC\nOfficial page: htt
+ ps://unstop.com/hackathons/opengrid-10-hackhire-1879273\nCheck the officia
+ l rules for the exact closing time and time zone.\nDetails: https://hackat
+ hontracker.com/hackathons/opengrid-1-0-90i3p/
+URL:https://unstop.com/hackathons/opengrid-10-hackhire-1879273
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: OpenGrid 1.0
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

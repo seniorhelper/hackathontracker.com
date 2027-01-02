@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bengaluru Hacks 2027
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:bengaluru-hacks-2027-z5h3r@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270228T172900Z
+DTEND:20270228T182900Z
+SUMMARY:Deadline: Bengaluru Hacks 2027
+DESCRIPTION:INR 60\,000\nOnline\nCloses Feb 28\, 2027\, 6:29 PM UTC\nOffici
+ al page: https://unstop.com/hackathons/bengaluru-hacks-2027-dotrepo-corp-1
+ 891199\nCheck the official rules for the exact closing time and time zone.
+ \nDetails: https://hackathontracker.com/hackathons/bengaluru-hacks-2027-z5
+ h3r/
+URL:https://unstop.com/hackathons/bengaluru-hacks-2027-dotrepo-corp-1891199
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Bengaluru Hacks 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

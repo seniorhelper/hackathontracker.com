@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ASIA Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:asia-hackathon-1mzbk@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270103T125203Z
+DTEND:20270103T135203Z
+SUMMARY:Deadline: ASIA Hackathon
+DESCRIPTION:INR 13\,000\nOnline\nCloses Jan 3\, 2027\, 1:52 PM UTC\nOfficia
+ l page: https://unstop.com/hackathons/asia-hackathon-2027-devharbour-18596
+ 09\nCheck the official rules for the exact closing time and time zone.\nDe
+ tails: https://hackathontracker.com/hackathons/asia-hackathon-1mzbk/
+URL:https://unstop.com/hackathons/asia-hackathon-2027-devharbour-1859609
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: ASIA Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

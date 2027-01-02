@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Parallax - Quantitative Trading Challenge
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:parallax-quantitative-trading-challenge-cgsiv@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270131T093000Z
+DTEND:20270131T103000Z
+SUMMARY:Deadline: Parallax - Quantitative Trading Challenge
+DESCRIPTION:INR 30\,000\nNew Delhi\, Delhi\, India + online\nCloses Jan 31\
+ , 2027\, 10:30 AM UTC\nOfficial page: https://unstop.com/hackathons/parall
+ ax-quantitative-trading-challenge-netaji-subhas-university-of-technology-n
+ sut-delhi-1906319\nCheck the official rules for the exact closing time and
+  time zone.\nDetails: https://hackathontracker.com/hackathons/parallax-qua
+ ntitative-trading-challenge-cgsiv/
+URL:https://unstop.com/hackathons/parallax-quantitative-trading-challenge-n
+ etaji-subhas-university-of-technology-nsut-delhi-1906319
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Parallax - Quantitative Trading Challenge
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

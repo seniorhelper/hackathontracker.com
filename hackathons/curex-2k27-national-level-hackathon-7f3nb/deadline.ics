@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CUREX 2K27 National-Level Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:curex-2k27-national-level-hackathon-7f3nb@hackathontracker.com
+DTSTAMP:20270102T182434Z
+DTSTART:20270327T143000Z
+DTEND:20270327T153000Z
+SUMMARY:Deadline: CUREX 2K27 National-Level Hackathon
+DESCRIPTION:Online\nCloses Mar 27\, 2027\, 3:30 PM UTC\nOfficial page: http
+ s://curex-2k27.devfolio.co/\nCheck the official rules for the exact closin
+ g time and time zone.\nDetails: https://hackathontracker.com/hackathons/cu
+ rex-2k27-national-level-hackathon-7f3nb/
+URL:https://curex-2k27.devfolio.co/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: CUREX 2K27 National-Level Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

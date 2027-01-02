@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Synapverse Hackathon – 2nd Global AI Summit 2027
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:synapverse-hackathon-2nd-global-ai-summit-2027-17wqc@hackathontracker.c
+ om
+DTSTAMP:20270102T182435Z
+DTSTART:20270120T052900Z
+DTEND:20270120T062900Z
+SUMMARY:Deadline: Synapverse Hackathon – 2nd Global AI Summit 2027
+DESCRIPTION:INR 200\,000\nGreater Noida\, Uttar Pradesh\, India\nCloses Jan
+  20\, 2027\, 6:29 AM UTC\nOfficial page: https://unstop.com/hackathons/syn
+ apverse-hackathon-2nd-global-ai-summit-2027-gla-university-greater-noida-u
+ ttar-pradesh-1891373\nCheck the official rules for the exact closing time 
+ and time zone.\nDetails: https://hackathontracker.com/hackathons/synapvers
+ e-hackathon-2nd-global-ai-summit-2027-17wqc/
+URL:https://unstop.com/hackathons/synapverse-hackathon-2nd-global-ai-summit
+ -2027-gla-university-greater-noida-uttar-pradesh-1891373
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Synapverse Hackathon – 2nd Global AI Summit 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ignition: online project competition\, January 2027
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:ignition-online-project-competition-january-2027-glfi4@hackathontracker
+ .com
+DTSTAMP:20270102T182435Z
+DTSTART:20270120T172000Z
+DTEND:20270120T182000Z
+SUMMARY:Deadline: Ignition: online project competition\, January 2027
+DESCRIPTION:Online\nCloses Jan 20\, 2027\, 6:20 PM UTC\nOfficial page: http
+ s://unstop.com/hackathons/ignition-online-project-competition-january-2027
+ -onewho-1899726\nCheck the official rules for the exact closing time and t
+ ime zone.\nDetails: https://hackathontracker.com/hackathons/ignition-onlin
+ e-project-competition-january-2027-glfi4/
+URL:https://unstop.com/hackathons/ignition-online-project-competition-janua
+ ry-2027-onewho-1899726
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Ignition: online project competition\, January 202
+ 7
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GIT.COMMIT.PUSH HACKATHON
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:git-commit-push-hackathon-ljtqy@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270214T024600Z
+DTEND:20270214T034600Z
+SUMMARY:Deadline: GIT.COMMIT.PUSH HACKATHON
+DESCRIPTION:INR 100\,000\nPune\, Maharashtra\, India\nCloses Feb 14\, 2027\
+ , 3:46 AM UTC\nOfficial page: https://unstop.com/hackathons/gitcommitpush-
+ hackathon-swiftscale-software-llp-1865987\nCheck the official rules for th
+ e exact closing time and time zone.\nDetails: https://hackathontracker.com
+ /hackathons/git-commit-push-hackathon-ljtqy/
+URL:https://unstop.com/hackathons/gitcommitpush-hackathon-swiftscale-softwa
+ re-llp-1865987
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: GIT.COMMIT.PUSH HACKATHON
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PROMPT TO PRODUCT 2K27 – AI-Assisted Software Development Ch
+ allenge
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:prompt-to-product-2k27-ai-assisted-software-development-chal-159x1@hack
+ athontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270109T173000Z
+DTEND:20270109T183000Z
+SUMMARY:Deadline: PROMPT TO PRODUCT 2K27 – AI-Assisted Software Developme
+ nt Challenge
+DESCRIPTION:INR 1\,000\nOnline\nCloses Jan 9\, 2027\, 6:30 PM UTC\nOfficial
+  page: https://unstop.com/hackathons/prompt-to-product-2k27-ai-assisted-so
+ ftware-development-challenge-jadavpur-university-kolkata-1910706\nCheck th
+ e official rules for the exact closing time and time zone.\nDetails: https
+ ://hackathontracker.com/hackathons/prompt-to-product-2k27-ai-assisted-soft
+ ware-development-chal-159x1/
+URL:https://unstop.com/hackathons/prompt-to-product-2k27-ai-assisted-softwa
+ re-development-challenge-jadavpur-university-kolkata-1910706
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: PROMPT TO PRODUCT 2K27 – AI-Assisted Software De
+ velopment Challenge
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

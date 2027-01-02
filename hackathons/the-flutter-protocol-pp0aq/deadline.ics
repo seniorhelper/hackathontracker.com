@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Flutter Protocol
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:the-flutter-protocol-pp0aq@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270116T123000Z
+DTEND:20270116T133000Z
+SUMMARY:Deadline: The Flutter Protocol
+DESCRIPTION:Gurgaon\, Haryana\, India\nCloses Jan 16\, 2027\, 1:30 PM UTC\n
+ Official page: https://unstop.com/hackathons/the-flutter-protocol-hackers-
+ cult-1883760\nCheck the official rules for the exact closing time and time
+  zone.\nDetails: https://hackathontracker.com/hackathons/the-flutter-proto
+ col-pp0aq/
+URL:https://unstop.com/hackathons/the-flutter-protocol-hackers-cult-1883760
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: The Flutter Protocol
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

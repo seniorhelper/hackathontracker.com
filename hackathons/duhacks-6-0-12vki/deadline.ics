@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DUHacks 6.0
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:duhacks-6-0-12vki@hackathontracker.com
+DTSTAMP:20270102T182434Z
+DTSTART:20270314T120000Z
+DTEND:20270314T130000Z
+SUMMARY:Deadline: DUHacks 6.0
+DESCRIPTION:In person\nCloses Mar 14\, 2027\, 1:00 PM UTC\nOfficial page: h
+ ttps://duhacks6.devfolio.co/\nCheck the official rules for the exact closi
+ ng time and time zone.\nDetails: https://hackathontracker.com/hackathons/d
+ uhacks-6-0-12vki/
+URL:https://duhacks6.devfolio.co/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: DUHacks 6.0
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

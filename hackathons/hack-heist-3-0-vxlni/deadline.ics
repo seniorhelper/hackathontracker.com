@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HACK HEIST 3.0
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hack-heist-3-0-vxlni@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270131T073000Z
+DTEND:20270131T083000Z
+SUMMARY:Deadline: HACK HEIST 3.0
+DESCRIPTION:Meerut\, Uttar Pradesh\, India\nCloses Jan 31\, 2027\, 8:30 AM 
+ UTC\nOfficial page: https://unstop.com/hackathons/hack-heist-30-meerut-ins
+ titute-of-engineering-technology-miet-in-meerut-uttar-pradesh-1903749\nChe
+ ck the official rules for the exact closing time and time zone.\nDetails: 
+ https://hackathontracker.com/hackathons/hack-heist-3-0-vxlni/
+URL:https://unstop.com/hackathons/hack-heist-30-meerut-institute-of-enginee
+ ring-technology-miet-in-meerut-uttar-pradesh-1903749
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: HACK HEIST 3.0
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

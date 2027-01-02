@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Build a Bot 4.0
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:build-a-bot-4-0-r13i5@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270130T013000Z
+DTEND:20270130T023000Z
+SUMMARY:Deadline: Build a Bot 4.0
+DESCRIPTION:INR 45\,000\nDharwad\, Karnataka\, India + online\nCloses Jan 3
+ 0\, 2027\, 2:30 AM UTC\nOfficial page: https://unstop.com/hackathons/build
+ -a-bot-40-parsec-70-indian-institute-of-technology-iit-dharwad-1877443\nCh
+ eck the official rules for the exact closing time and time zone.\nDetails:
+  https://hackathontracker.com/hackathons/build-a-bot-4-0-r13i5/
+URL:https://unstop.com/hackathons/build-a-bot-40-parsec-70-indian-institute
+ -of-technology-iit-dharwad-1877443
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Build a Bot 4.0
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

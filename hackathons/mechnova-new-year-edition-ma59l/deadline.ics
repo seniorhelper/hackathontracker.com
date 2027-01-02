@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MechNova: New Year Edition
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:mechnova-new-year-edition-ma59l@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270109T033000Z
+DTEND:20270109T043000Z
+SUMMARY:Deadline: MechNova: New Year Edition
+DESCRIPTION:Chennai\, Tamil Nadu\, India + online\nCloses Jan 9\, 2027\, 4:
+ 30 AM UTC\nOfficial page: https://unstop.com/hackathons/mechnova-new-year-
+ edition-vellore-institute-of-technology-vit-chennai-1894842\nCheck the off
+ icial rules for the exact closing time and time zone.\nDetails: https://ha
+ ckathontracker.com/hackathons/mechnova-new-year-edition-ma59l/
+URL:https://unstop.com/hackathons/mechnova-new-year-edition-vellore-institu
+ te-of-technology-vit-chennai-1894842
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: MechNova: New Year Edition
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

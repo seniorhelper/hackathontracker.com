@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Build with AI Hackahton
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:build-with-ai-hackahton-2o7gv@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270103T172943Z
+DTEND:20270103T182943Z
+SUMMARY:Deadline: Build with AI Hackahton
+DESCRIPTION:INR 100\,000\nOnline\nCloses Jan 3\, 2027\, 6:29 PM UTC\nOffici
+ al page: https://unstop.com/hackathons/build-with-ai-hackahton-product-spa
+ ce-1901533\nCheck the official rules for the exact closing time and time z
+ one.\nDetails: https://hackathontracker.com/hackathons/build-with-ai-hacka
+ hton-2o7gv/
+URL:https://unstop.com/hackathons/build-with-ai-hackahton-product-space-190
+ 1533
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Build with AI Hackahton
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AdaptBuildX
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:adaptbuildx-i86oh@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270212T172900Z
+DTEND:20270212T182900Z
+SUMMARY:Deadline: AdaptBuildX
+DESCRIPTION:INR 25\,000\nOnline\nCloses Feb 12\, 2027\, 6:29 PM UTC\nOffici
+ al page: https://unstop.com/hackathons/adaptbuildx-campus-code-1905771\nCh
+ eck the official rules for the exact closing time and time zone.\nDetails:
+  https://hackathontracker.com/hackathons/adaptbuildx-i86oh/
+URL:https://unstop.com/hackathons/adaptbuildx-campus-code-1905771
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: AdaptBuildX
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

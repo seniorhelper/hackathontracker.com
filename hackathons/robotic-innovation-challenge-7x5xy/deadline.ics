@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Robotic Innovation Challenge
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:robotic-innovation-challenge-7x5xy@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270106T173000Z
+DTEND:20270106T183000Z
+SUMMARY:Deadline: Robotic Innovation Challenge
+DESCRIPTION:Kota\, Rajasthan\, India\nCloses Jan 6\, 2027\, 6:30 PM UTC\nOf
+ ficial page: https://unstop.com/hackathons/robotic-innovation-challenge-te
+ chnovation-2027-career-point-cp-university-kota-1906626\nCheck the officia
+ l rules for the exact closing time and time zone.\nDetails: https://hackat
+ hontracker.com/hackathons/robotic-innovation-challenge-7x5xy/
+URL:https://unstop.com/hackathons/robotic-innovation-challenge-technovation
+ -2027-career-point-cp-university-kota-1906626
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Robotic Innovation Challenge
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

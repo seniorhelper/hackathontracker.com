@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TECHNOVATION 2027 - Bug Hunt & Code Auditor
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:technovation-2027-bug-hunt-code-auditor-b0g8z@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270107T173000Z
+DTEND:20270107T183000Z
+SUMMARY:Deadline: TECHNOVATION 2027 - Bug Hunt & Code Auditor
+DESCRIPTION:Kota\, Rajasthan\, India\nCloses Jan 7\, 2027\, 6:30 PM UTC\nOf
+ ficial page: https://unstop.com/hackathons/technovation-2027-bug-hunt-code
+ -auditor-career-point-cp-university-kota-1903120\nCheck the official rules
+  for the exact closing time and time zone.\nDetails: https://hackathontrac
+ ker.com/hackathons/technovation-2027-bug-hunt-code-auditor-b0g8z/
+URL:https://unstop.com/hackathons/technovation-2027-bug-hunt-code-auditor-c
+ areer-point-cp-university-kota-1903120
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: TECHNOVATION 2027 - Bug Hunt & Code Auditor
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

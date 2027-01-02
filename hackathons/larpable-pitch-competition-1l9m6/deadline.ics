@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Larpable Pitch Competition
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:larpable-pitch-competition-1l9m6@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Larpable Pitch Competition
+DESCRIPTION:$150 in prizes\nOnline\nOfficial page: https://larpable-pitch-c
+ ompetition.devpost.com/\nCheck the official rules for the exact closing ti
+ me and time zone.\nDetails: https://hackathontracker.com/hackathons/larpab
+ le-pitch-competition-1l9m6/
+URL:https://larpable-pitch-competition.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Larpable Pitch Competition
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

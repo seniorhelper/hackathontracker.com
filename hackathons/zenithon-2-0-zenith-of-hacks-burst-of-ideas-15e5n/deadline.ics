@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Zenithon 2.0 – Zenith of Hacks Burst of Ideas
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:zenithon-2-0-zenith-of-hacks-burst-of-ideas-15e5n@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270205T053000Z
+DTEND:20270205T063000Z
+SUMMARY:Deadline: Zenithon 2.0 – Zenith of Hacks Burst of Ideas
+DESCRIPTION:INR 18\,000\nChennai\, Tamil Nadu\, India + online\nCloses Feb 
+ 5\, 2027\, 6:30 AM UTC\nOfficial page: https://unstop.com/hackathons/zenit
+ hon-20-zenith-of-hacks-burst-of-ideas-panimalar-engineering-college-pec-ch
+ ennai-1891302\nCheck the official rules for the exact closing time and tim
+ e zone.\nDetails: https://hackathontracker.com/hackathons/zenithon-2-0-zen
+ ith-of-hacks-burst-of-ideas-15e5n/
+URL:https://unstop.com/hackathons/zenithon-20-zenith-of-hacks-burst-of-idea
+ s-panimalar-engineering-college-pec-chennai-1891302
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Zenithon 2.0 – Zenith of Hacks Burst of Ideas
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

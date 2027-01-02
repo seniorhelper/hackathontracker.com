@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fin-IdeaThon 2027 | Hackathon by Zetheta | ₹30 Lakhs Worth o
+ f Internship Stipends
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:fin-ideathon-2027-hackathon-by-zetheta-30-lakhs-worth-of-int-qa8vh@hack
+ athontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270113T173000Z
+DTEND:20270113T183000Z
+SUMMARY:Deadline: Fin-IdeaThon 2027 | Hackathon by Zetheta | ₹30 Lakhs Wo
+ rth of Internship Stipends
+DESCRIPTION:INR 3\,250\,000\nOnline\nCloses Jan 13\, 2027\, 6:30 PM UTC\nOf
+ ficial page: https://unstop.com/hackathons/fin-ideathon-2027-hackathon-by-
+ zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-
+ 1897033\nCheck the official rules for the exact closing time and time zone
+ .\nDetails: https://hackathontracker.com/hackathons/fin-ideathon-2027-hack
+ athon-by-zetheta-30-lakhs-worth-of-int-qa8vh/
+URL:https://unstop.com/hackathons/fin-ideathon-2027-hackathon-by-zetheta-rs
+ 5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897033
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Fin-IdeaThon 2027 | Hackathon by Zetheta | ₹30 L
+ akhs Worth of Internship Stipends
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

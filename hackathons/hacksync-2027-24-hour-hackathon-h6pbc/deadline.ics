@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HackSync 2027 -24 hour hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hacksync-2027-24-hour-hackathon-h6pbc@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270123T093000Z
+DTEND:20270123T103000Z
+SUMMARY:Deadline: HackSync 2027 -24 hour hackathon
+DESCRIPTION:Bandra\, Maharashtra\, India + online\nCloses Jan 23\, 2027\, 1
+ 0:30 AM UTC\nOfficial page: https://unstop.com/hackathons/hacksync-2027-24
+ -hour-hackathon-thadomal-sahani-engineering-college-1899209\nCheck the off
+ icial rules for the exact closing time and time zone.\nDetails: https://ha
+ ckathontracker.com/hackathons/hacksync-2027-24-hour-hackathon-h6pbc/
+URL:https://unstop.com/hackathons/hacksync-2027-24-hour-hackathon-thadomal-
+ sahani-engineering-college-1899209
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: HackSync 2027 -24 hour hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

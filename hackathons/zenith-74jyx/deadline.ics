@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Zenith
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:zenith-74jyx@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270112T173000Z
+DTEND:20270112T183000Z
+SUMMARY:Deadline: Zenith
+DESCRIPTION:Khadki\, Maharashtra\, India + online\nCloses Jan 12\, 2027\, 6
+ :30 PM UTC\nOfficial page: https://unstop.com/hackathons/zenith-army-insti
+ tute-of-technology-ait-pune-1905076\nCheck the official rules for the exac
+ t closing time and time zone.\nDetails: https://hackathontracker.com/hacka
+ thons/zenith-74jyx/
+URL:https://unstop.com/hackathons/zenith-army-institute-of-technology-ait-p
+ une-1905076
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Zenith
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

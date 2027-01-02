@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AgentSprint India 2027: AI Agent Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:agentsprint-india-2027-ai-agent-hackathon-u2eoz@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270207T172900Z
+DTEND:20270207T182900Z
+SUMMARY:Deadline: AgentSprint India 2027: AI Agent Hackathon
+DESCRIPTION:INR 70\,000\nOnline\nCloses Feb 7\, 2027\, 6:29 PM UTC\nOfficia
+ l page: https://unstop.com/hackathons/agentsprint-india-2027-ai-agent-hack
+ athon-studio-hexraei-1909602\nCheck the official rules for the exact closi
+ ng time and time zone.\nDetails: https://hackathontracker.com/hackathons/a
+ gentsprint-india-2027-ai-agent-hackathon-u2eoz/
+URL:https://unstop.com/hackathons/agentsprint-india-2027-ai-agent-hackathon
+ -studio-hexraei-1909602
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: AgentSprint India 2027: AI Agent Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

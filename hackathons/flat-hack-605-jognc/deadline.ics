@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flat Hack 605
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:flat-hack-605-jognc@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270131T153000Z
+DTEND:20270131T163000Z
+SUMMARY:Deadline: Flat Hack 605
+DESCRIPTION:INR 80\,000\nNoida\, Uttar Pradesh\, India\nCloses Jan 31\, 202
+ 7\, 4:30 PM UTC\nOfficial page: https://unstop.com/hackathons/flat-hack-60
+ 5-ceptra-labs-1892403\nCheck the official rules for the exact closing time
+  and time zone.\nDetails: https://hackathontracker.com/hackathons/flat-hac
+ k-605-jognc/
+URL:https://unstop.com/hackathons/flat-hack-605-ceptra-labs-1892403
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Flat Hack 605
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

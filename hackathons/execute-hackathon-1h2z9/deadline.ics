@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Execute Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:execute-hackathon-1h2z9@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270119T173000Z
+DTEND:20270119T183000Z
+SUMMARY:Deadline: Execute Hackathon
+DESCRIPTION:New Delhi\, Delhi\, India\nCloses Jan 19\, 2027\, 6:30 PM UTC\n
+ Official page: https://unstop.com/hackathons/execute-hackathon-dtu-new-del
+ hi-1896163\nCheck the official rules for the exact closing time and time z
+ one.\nDetails: https://hackathontracker.com/hackathons/execute-hackathon-1
+ h2z9/
+URL:https://unstop.com/hackathons/execute-hackathon-dtu-new-delhi-1896163
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Execute Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

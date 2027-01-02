@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CSC Kickstartathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:csc-kickstartathon-1qx6l@hackathontracker.com
+DTSTAMP:20270102T182434Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: CSC Kickstartathon
+DESCRIPTION:$350 in prizes\nOnline\nOfficial page: https://csc-kickstartath
+ on.devpost.com/\nCheck the official rules for the exact closing time and t
+ ime zone.\nDetails: https://hackathontracker.com/hackathons/csc-kickstarta
+ thon-1qx6l/
+URL:https://csc-kickstartathon.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: CSC Kickstartathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

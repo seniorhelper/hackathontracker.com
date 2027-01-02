@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hack With Mumbai 4.0
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hack-with-mumbai-4-0-1p4n0@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270214T173000Z
+DTEND:20270214T183000Z
+SUMMARY:Deadline: Hack With Mumbai 4.0
+DESCRIPTION:Navi Mumbai\, Maharashtra\, India\nCloses Feb 14\, 2027\, 6:30 
+ PM UTC\nOfficial page: https://unstop.com/hackathons/hack-with-mumbai-40-b
+ harati-vidyapeeth-deemed-university-department-of-engineering-and-technolo
+ gy-navi-mumbai-1889868\nCheck the official rules for the exact closing tim
+ e and time zone.\nDetails: https://hackathontracker.com/hackathons/hack-wi
+ th-mumbai-4-0-1p4n0/
+URL:https://unstop.com/hackathons/hack-with-mumbai-40-bharati-vidyapeeth-de
+ emed-university-department-of-engineering-and-technology-navi-mumbai-18898
+ 68
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Hack With Mumbai 4.0
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

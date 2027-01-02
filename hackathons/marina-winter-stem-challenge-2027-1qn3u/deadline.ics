@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Marina Winter STEM Challenge 2027
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:marina-winter-stem-challenge-2027-1qn3u@hackathontracker.com
+DTSTAMP:20270102T182434Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Deadline: Marina Winter STEM Challenge 2027
+DESCRIPTION:$25 in prizes\nOnline\nOfficial page: https://marina-stem-winte
+ r-2027.devpost.com/\nCheck the official rules for the exact closing time a
+ nd time zone.\nDetails: https://hackathontracker.com/hackathons/marina-win
+ ter-stem-challenge-2027-1qn3u/
+URL:https://marina-stem-winter-2027.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Marina Winter STEM Challenge 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

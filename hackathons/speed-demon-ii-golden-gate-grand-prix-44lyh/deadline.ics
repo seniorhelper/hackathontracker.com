@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Speed Demon II: Golden Gate Grand Prix
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:speed-demon-ii-golden-gate-grand-prix-44lyh@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270201T140000Z
+DTEND:20270201T150000Z
+SUMMARY:Deadline: Speed Demon II: Golden Gate Grand Prix
+DESCRIPTION:$2\,000 in prizes\nOnline\nCloses Feb 1\, 2027\, 3:00 PM UTC\nO
+ fficial page: https://unstop.com/hackathons/speed-demon-ii-golden-gate-gra
+ nd-prix-hackathon-raptors-1842258\nCheck the official rules for the exact 
+ closing time and time zone.\nDetails: https://hackathontracker.com/hackath
+ ons/speed-demon-ii-golden-gate-grand-prix-44lyh/
+URL:https://unstop.com/hackathons/speed-demon-ii-golden-gate-grand-prix-hac
+ kathon-raptors-1842258
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Speed Demon II: Golden Gate Grand Prix
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

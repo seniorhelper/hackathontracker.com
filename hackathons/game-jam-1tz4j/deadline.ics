@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Game Jam
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:game-jam-1tz4j@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270107T172948Z
+DTEND:20270107T182948Z
+SUMMARY:Deadline: Game Jam
+DESCRIPTION:INR 20\,000\nOnline\nCloses Jan 7\, 2027\, 6:29 PM UTC\nOfficia
+ l page: https://unstop.com/hackathons/game-jam-elan-nvision-2027-iit-hyder
+ abad-1845918\nCheck the official rules for the exact closing time and time
+  zone.\nDetails: https://hackathontracker.com/hackathons/game-jam-1tz4j/
+URL:https://unstop.com/hackathons/game-jam-elan-nvision-2027-iit-hyderabad-
+ 1845918
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Game Jam
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

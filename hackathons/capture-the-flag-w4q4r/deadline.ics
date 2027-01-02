@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Capture The Flag
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:capture-the-flag-w4q4r@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270126T173000Z
+DTEND:20270126T183000Z
+SUMMARY:Deadline: Capture The Flag
+DESCRIPTION:INR 100\,000\nNew Delhi\, Delhi\, India\nCloses Jan 26\, 2027\,
+  6:30 PM UTC\nOfficial page: https://unstop.com/hackathons/capture-the-fla
+ g-spacecon-2027-netaji-subhas-university-of-technology-nsut-delhi-1892665\
+ nCheck the official rules for the exact closing time and time zone.\nDetai
+ ls: https://hackathontracker.com/hackathons/capture-the-flag-w4q4r/
+URL:https://unstop.com/hackathons/capture-the-flag-spacecon-2027-netaji-sub
+ has-university-of-technology-nsut-delhi-1892665
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Capture The Flag
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

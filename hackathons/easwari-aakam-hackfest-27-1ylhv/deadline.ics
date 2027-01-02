@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Easwari AAKAM Hackfest '27
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:easwari-aakam-hackfest-27-1ylhv@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270121T063000Z
+DTEND:20270121T073000Z
+SUMMARY:Deadline: Easwari AAKAM Hackfest '27
+DESCRIPTION:INR 3\,062\,000\nChennai\, Tamil Nadu\, India + online\nCloses 
+ Jan 21\, 2027\, 7:30 AM UTC\nOfficial page: https://unstop.com/hackathons/
+ easwari-aakam-hackfest-27-srm-easwari-engineering-college-srmeec-ramapuram
+ -1890458\nCheck the official rules for the exact closing time and time zon
+ e.\nDetails: https://hackathontracker.com/hackathons/easwari-aakam-hackfes
+ t-27-1ylhv/
+URL:https://unstop.com/hackathons/easwari-aakam-hackfest-27-srm-easwari-eng
+ ineering-college-srmeec-ramapuram-1890458
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Easwari AAKAM Hackfest '27
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

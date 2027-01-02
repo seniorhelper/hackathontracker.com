@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LancerHacks X
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:lancerhacks-x-1pmx5@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Deadline: LancerHacks X
+DESCRIPTION:Mountain View\nOfficial page: https://lancerhacks-x-32290.devpo
+ st.com/\nCheck the official rules for the exact closing time and time zone
+ .\nDetails: https://hackathontracker.com/hackathons/lancerhacks-x-1pmx5/
+URL:https://lancerhacks-x-32290.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: LancerHacks X
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Project Expo
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:project-expo-16hma@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270106T173000Z
+DTEND:20270106T183000Z
+SUMMARY:Deadline: Project Expo
+DESCRIPTION:Kota\, Rajasthan\, India\nCloses Jan 6\, 2027\, 6:30 PM UTC\nOf
+ ficial page: https://unstop.com/hackathons/project-expo-technovation-2027-
+ career-point-cp-university-kota-1906593\nCheck the official rules for the 
+ exact closing time and time zone.\nDetails: https://hackathontracker.com/h
+ ackathons/project-expo-16hma/
+URL:https://unstop.com/hackathons/project-expo-technovation-2027-career-poi
+ nt-cp-university-kota-1906593
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Project Expo
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

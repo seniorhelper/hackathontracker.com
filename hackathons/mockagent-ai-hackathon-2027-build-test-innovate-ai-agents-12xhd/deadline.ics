@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MockAgent AI Hackathon 2027 – Build\, Test & Innovate AI Age
+ nts
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:mockagent-ai-hackathon-2027-build-test-innovate-ai-agents-12xhd@hackath
+ ontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270113T173000Z
+DTEND:20270113T183000Z
+SUMMARY:Deadline: MockAgent AI Hackathon 2027 – Build\, Test & Innovate A
+ I Agents
+DESCRIPTION:Online\nCloses Jan 13\, 2027\, 6:30 PM UTC\nOfficial page: http
+ s://unstop.com/hackathons/mockagent-ai-hackathon-2027-build-test-innovate-
+ ai-agents-mockagent-ai-innovation-challenge-2027-mockagent-1908207\nCheck 
+ the official rules for the exact closing time and time zone.\nDetails: htt
+ ps://hackathontracker.com/hackathons/mockagent-ai-hackathon-2027-build-tes
+ t-innovate-ai-agents-12xhd/
+URL:https://unstop.com/hackathons/mockagent-ai-hackathon-2027-build-test-in
+ novate-ai-agents-mockagent-ai-innovation-challenge-2027-mockagent-1908207
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: MockAgent AI Hackathon 2027 – Build\, Test & Inn
+ ovate AI Agents
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

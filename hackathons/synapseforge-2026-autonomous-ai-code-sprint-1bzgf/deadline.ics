@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SynapseForge 2026: Autonomous AI & Code Sprint
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:synapseforge-2026-autonomous-ai-code-sprint-1bzgf@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270113T093106Z
+DTEND:20270113T103106Z
+SUMMARY:Deadline: SynapseForge 2026: Autonomous AI & Code Sprint
+DESCRIPTION:INR 150\nOnline\nCloses Jan 13\, 2027\, 10:31 AM UTC\nOfficial 
+ page: https://unstop.com/hackathons/synapseforge-2026-autonomous-ai-code-s
+ print-youth-in-ai-1801661\nCheck the official rules for the exact closing 
+ time and time zone.\nDetails: https://hackathontracker.com/hackathons/syna
+ pseforge-2026-autonomous-ai-code-sprint-1bzgf/
+URL:https://unstop.com/hackathons/synapseforge-2026-autonomous-ai-code-spri
+ nt-youth-in-ai-1801661
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: SynapseForge 2026: Autonomous AI & Code Sprint
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

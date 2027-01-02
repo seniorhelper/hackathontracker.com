@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bank-a-Thon 2027 | Hackathon by Zetheta | ₹30 Lakhs Worth of
+  Internship Stipends
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:bank-a-thon-2027-hackathon-by-zetheta-30-lakhs-worth-of-inte-1toxw@hack
+ athontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270113T173000Z
+DTEND:20270113T183000Z
+SUMMARY:Deadline: Bank-a-Thon 2027 | Hackathon by Zetheta | ₹30 Lakhs Wor
+ th of Internship Stipends
+DESCRIPTION:INR 3\,000\,000\nOnline\nCloses Jan 13\, 2027\, 6:30 PM UTC\nOf
+ ficial page: https://unstop.com/hackathons/bank-a-thon-2027-hackathon-by-z
+ etheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1
+ 897001\nCheck the official rules for the exact closing time and time zone.
+ \nDetails: https://hackathontracker.com/hackathons/bank-a-thon-2027-hackat
+ hon-by-zetheta-30-lakhs-worth-of-inte-1toxw/
+URL:https://unstop.com/hackathons/bank-a-thon-2027-hackathon-by-zetheta-rs5
+ -lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897001
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Bank-a-Thon 2027 | Hackathon by Zetheta | ₹30 La
+ khs Worth of Internship Stipends
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

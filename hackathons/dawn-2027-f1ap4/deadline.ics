@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DAWN 2027
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:dawn-2027-f1ap4@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270118T173000Z
+DTEND:20270118T183000Z
+SUMMARY:Deadline: DAWN 2027
+DESCRIPTION:INR 12\,000\nOnline\nCloses Jan 18\, 2027\, 6:30 PM UTC\nOffici
+ al page: https://unstop.com/hackathons/dawn-2027-httpschatwhatsappcomgamvf
+ 2eggsy0omplhfnw0esclpaiam2-stampers-1909377\nCheck the official rules for 
+ the exact closing time and time zone.\nDetails: https://hackathontracker.c
+ om/hackathons/dawn-2027-f1ap4/
+URL:https://unstop.com/hackathons/dawn-2027-httpschatwhatsappcomgamvf2eggsy
+ 0omplhfnw0esclpaiam2-stampers-1909377
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: DAWN 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

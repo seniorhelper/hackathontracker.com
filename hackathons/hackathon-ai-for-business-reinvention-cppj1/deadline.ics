@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hackathon-AI for Business Reinvention
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hackathon-ai-for-business-reinvention-cppj1@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270119T173000Z
+DTEND:20270119T183000Z
+SUMMARY:Deadline: Hackathon-AI for Business Reinvention
+DESCRIPTION:INR 50\,000\nMadurai\, Tamil Nadu\, India\nCloses Jan 19\, 2027
+ \, 6:30 PM UTC\nOfficial page: https://unstop.com/hackathons/hackathon-ai-
+ for-business-reinvention-yukti-27-thiagarajar-school-of-management-tsm-tam
+ il-nadu-1888883\nCheck the official rules for the exact closing time and t
+ ime zone.\nDetails: https://hackathontracker.com/hackathons/hackathon-ai-f
+ or-business-reinvention-cppj1/
+URL:https://unstop.com/hackathons/hackathon-ai-for-business-reinvention-yuk
+ ti-27-thiagarajar-school-of-management-tsm-tamil-nadu-1888883
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Hackathon-AI for Business Reinvention
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

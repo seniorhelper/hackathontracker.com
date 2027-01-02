@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BYTEBLITZ – INSTRONOVA 2K27
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:byteblitz-instronova-2k27-2ns7m@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270116T172900Z
+DTEND:20270116T182900Z
+SUMMARY:Deadline: BYTEBLITZ – INSTRONOVA 2K27
+DESCRIPTION:Kolkata\, West Bengal\, India\nCloses Jan 16\, 2027\, 6:29 PM U
+ TC\nOfficial page: https://unstop.com/hackathons/byteblitz-instronova-2k27
+ -instronova-2k27-jadavpur-university-kolkata-1881640\nCheck the official r
+ ules for the exact closing time and time zone.\nDetails: https://hackathon
+ tracker.com/hackathons/byteblitz-instronova-2k27-2ns7m/
+URL:https://unstop.com/hackathons/byteblitz-instronova-2k27-instronova-2k27
+ -jadavpur-university-kolkata-1881640
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: BYTEBLITZ – INSTRONOVA 2K27
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

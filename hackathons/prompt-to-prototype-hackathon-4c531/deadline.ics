@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Prompt to Prototype Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:prompt-to-prototype-hackathon-4c531@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270103T172950Z
+DTEND:20270103T182950Z
+SUMMARY:Deadline: Prompt to Prototype Hackathon
+DESCRIPTION:Online\nCloses Jan 3\, 2027\, 6:29 PM UTC\nOfficial page: https
+ ://unstop.com/hackathons/prompt-to-prototype-hackathon-product-space-19015
+ 39\nCheck the official rules for the exact closing time and time zone.\nDe
+ tails: https://hackathontracker.com/hackathons/prompt-to-prototype-hackath
+ on-4c531/
+URL:https://unstop.com/hackathons/prompt-to-prototype-hackathon-product-spa
+ ce-1901539
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Prompt to Prototype Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

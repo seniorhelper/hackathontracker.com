@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Starquest
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:starquest-31zx5@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270112T172900Z
+DTEND:20270112T182900Z
+SUMMARY:Deadline: Starquest
+DESCRIPTION:Dharwad\, Karnataka\, India + online\nCloses Jan 12\, 2027\, 6:
+ 29 PM UTC\nOfficial page: https://unstop.com/hackathons/starquest-parsec-7
+ 0-iit-dharwad-1877977\nCheck the official rules for the exact closing time
+  and time zone.\nDetails: https://hackathontracker.com/hackathons/starques
+ t-31zx5/
+URL:https://unstop.com/hackathons/starquest-parsec-70-iit-dharwad-1877977
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Starquest
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

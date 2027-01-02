@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bharat Edge Builders 2027
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:bharat-edge-builders-2027-12iem@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270104T172900Z
+DTEND:20270104T182900Z
+SUMMARY:Deadline: Bharat Edge Builders 2027
+DESCRIPTION:Online\nCloses Jan 4\, 2027\, 6:29 PM UTC\nOfficial page: https
+ ://unstop.com/hackathons/bharat-edge-builders-2027-iiti-drishti-cps-founda
+ tion-iit-indore-1903973\nCheck the official rules for the exact closing ti
+ me and time zone.\nDetails: https://hackathontracker.com/hackathons/bharat
+ -edge-builders-2027-12iem/
+URL:https://unstop.com/hackathons/bharat-edge-builders-2027-iiti-drishti-cp
+ s-foundation-iit-indore-1903973
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Bharat Edge Builders 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

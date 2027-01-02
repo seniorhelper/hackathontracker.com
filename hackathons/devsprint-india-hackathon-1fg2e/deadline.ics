@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DevSprint India Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:devsprint-india-hackathon-1fg2e@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270207T172900Z
+DTEND:20270207T182900Z
+SUMMARY:Deadline: DevSprint India Hackathon
+DESCRIPTION:INR 34\,180\nOnline\nCloses Feb 7\, 2027\, 6:29 PM UTC\nOfficia
+ l page: https://unstop.com/hackathons/devsprint-india-hackathon-devharbour
+ -1893905\nCheck the official rules for the exact closing time and time zon
+ e.\nDetails: https://hackathontracker.com/hackathons/devsprint-india-hacka
+ thon-1fg2e/
+URL:https://unstop.com/hackathons/devsprint-india-hackathon-devharbour-1893
+ 905
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: DevSprint India Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

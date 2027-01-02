@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Codeft 7.0
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:codeft-7-0-fdng2@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270227T172900Z
+DTEND:20270227T182900Z
+SUMMARY:Deadline: Codeft 7.0
+DESCRIPTION:INR 50\,000\nPune\, Maharashtra\, India + online\nCloses Feb 27
+ \, 2027\, 6:29 PM UTC\nOfficial page: https://unstop.com/hackathons/codeft
+ -70-army-institute-of-technology-ait-pune-1902457\nCheck the official rule
+ s for the exact closing time and time zone.\nDetails: https://hackathontra
+ cker.com/hackathons/codeft-7-0-fdng2/
+URL:https://unstop.com/hackathons/codeft-70-army-institute-of-technology-ai
+ t-pune-1902457
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Codeft 7.0
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

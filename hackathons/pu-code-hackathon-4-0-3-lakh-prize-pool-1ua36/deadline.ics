@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PU Code Hackathon 4.0 | ₹3 Lakh Prize Pool
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:pu-code-hackathon-4-0-3-lakh-prize-pool-1ua36@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270225T173100Z
+DTEND:20270225T183100Z
+SUMMARY:Deadline: PU Code Hackathon 4.0 | ₹3 Lakh Prize Pool
+DESCRIPTION:INR 300\,000\nVadodara\, Gujarat\, India\nCloses Feb 25\, 2027\
+ , 6:31 PM UTC\nOfficial page: https://unstop.com/hackathons/pu-code-hackat
+ hon-40-rs3-lakh-prize-pool-parul-university-1906958\nCheck the official ru
+ les for the exact closing time and time zone.\nDetails: https://hackathont
+ racker.com/hackathons/pu-code-hackathon-4-0-3-lakh-prize-pool-1ua36/
+URL:https://unstop.com/hackathons/pu-code-hackathon-40-rs3-lakh-prize-pool-
+ parul-university-1906958
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: PU Code Hackathon 4.0 | ₹3 Lakh Prize Pool
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

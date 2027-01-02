@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HACKWARTS: THE 24-HOUR HACKATHON
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hackwarts-the-24-hour-hackathon-fwtnr@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270129T173000Z
+DTEND:20270129T183000Z
+SUMMARY:Deadline: HACKWARTS: THE 24-HOUR HACKATHON
+DESCRIPTION:INR 50\,000\nGhaziabad\, Uttar Pradesh\, India\nCloses Jan 29\,
+  2027\, 6:30 PM UTC\nOfficial page: https://unstop.com/hackathons/hackwart
+ s-the-24-hour-hackathon-inderprastha-engineering-college-ghaziabad-1882531
+ \nCheck the official rules for the exact closing time and time zone.\nDeta
+ ils: https://hackathontracker.com/hackathons/hackwarts-the-24-hour-hackath
+ on-fwtnr/
+URL:https://unstop.com/hackathons/hackwarts-the-24-hour-hackathon-inderpras
+ tha-engineering-college-ghaziabad-1882531
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: HACKWARTS: THE 24-HOUR HACKATHON
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

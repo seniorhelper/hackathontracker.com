@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ARONEX 1.0 – 24 Hours National Level Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:aronex-1-0-24-hours-national-level-hackathon-1np78@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270114T173000Z
+DTEND:20270114T183000Z
+SUMMARY:Deadline: ARONEX 1.0 – 24 Hours National Level Hackathon
+DESCRIPTION:INR 25\,000\nPune\, Maharashtra\, India\nCloses Jan 14\, 2027\,
+  6:30 PM UTC\nOfficial page: https://unstop.com/hackathons/aronex-10-24-ho
+ urs-national-level-hackathon-sharadchandra-pawar-colloge-of-engineering-du
+ mbareadi-1876231\nCheck the official rules for the exact closing time and 
+ time zone.\nDetails: https://hackathontracker.com/hackathons/aronex-1-0-24
+ -hours-national-level-hackathon-1np78/
+URL:https://unstop.com/hackathons/aronex-10-24-hours-national-level-hackath
+ on-sharadchandra-pawar-colloge-of-engineering-dumbareadi-1876231
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: ARONEX 1.0 – 24 Hours National Level Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

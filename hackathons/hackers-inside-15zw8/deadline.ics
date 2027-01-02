@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hackers Inside
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hackers-inside-15zw8@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270131T132500Z
+DTEND:20270131T142500Z
+SUMMARY:Deadline: Hackers Inside
+DESCRIPTION:South West Delhi\, Delhi\, India + online\nCloses Jan 31\, 2027
+ \, 2:25 PM UTC\nOfficial page: https://unstop.com/hackathons/hackers-insid
+ e-ganeshi-lal-bajaj-institute-of-technology-and-management-glbitm-greater-
+ noida-1902670\nCheck the official rules for the exact closing time and tim
+ e zone.\nDetails: https://hackathontracker.com/hackathons/hackers-inside-1
+ 5zw8/
+URL:https://unstop.com/hackathons/hackers-inside-ganeshi-lal-bajaj-institut
+ e-of-technology-and-management-glbitm-greater-noida-1902670
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Hackers Inside
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

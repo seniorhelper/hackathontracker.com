@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ANVAY : IGNITE THE IMPOSSIBLE
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:anvay-ignite-the-impossible-13cxj@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270119T173000Z
+DTEND:20270119T183000Z
+SUMMARY:Deadline: ANVAY : IGNITE THE IMPOSSIBLE
+DESCRIPTION:INR 15\,000\nPune\, Maharashtra\, India\nCloses Jan 19\, 2027\,
+  6:30 PM UTC\nOfficial page: https://unstop.com/hackathons/anvay-ignite-th
+ e-impossible-pimpri-chinchwad-college-of-engineering-research-pccoe-r-pimp
+ ri-chinchwad-pune-1892393\nCheck the official rules for the exact closing 
+ time and time zone.\nDetails: https://hackathontracker.com/hackathons/anva
+ y-ignite-the-impossible-13cxj/
+URL:https://unstop.com/hackathons/anvay-ignite-the-impossible-pimpri-chinch
+ wad-college-of-engineering-research-pccoe-r-pimpri-chinchwad-pune-1892393
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: ANVAY : IGNITE THE IMPOSSIBLE
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

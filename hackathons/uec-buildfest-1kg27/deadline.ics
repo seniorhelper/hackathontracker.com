@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UEC BuildFest
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:uec-buildfest-1kg27@hackathontracker.com
+DTSTAMP:20270102T182434Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Deadline: UEC BuildFest
+DESCRIPTION:Online\nOfficial page: https://uec-buildfest.devpost.com/\nChec
+ k the official rules for the exact closing time and time zone.\nDetails: h
+ ttps://hackathontracker.com/hackathons/uec-buildfest-1kg27/
+URL:https://uec-buildfest.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: UEC BuildFest
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

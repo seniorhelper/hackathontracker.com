@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:QUESTCON CTF 27
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:questcon-ctf-27-13dry@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270115T173000Z
+DTEND:20270115T183000Z
+SUMMARY:Deadline: QUESTCON CTF 27
+DESCRIPTION:INR 45\,000\nPune\, Maharashtra\, India\nCloses Jan 15\, 2027\,
+  6:30 PM UTC\nOfficial page: https://unstop.com/hackathons/questcon-ctf-27
+ -owasp-student-chapter-pccoe-1879484\nCheck the official rules for the exa
+ ct closing time and time zone.\nDetails: https://hackathontracker.com/hack
+ athons/questcon-ctf-27-13dry/
+URL:https://unstop.com/hackathons/questcon-ctf-27-owasp-student-chapter-pcc
+ oe-1879484
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: QUESTCON CTF 27
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

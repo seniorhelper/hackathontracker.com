@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HackXelerate ’27 – National Level 24-Hour Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hackxelerate-27-national-level-24-hour-hackathon-1y7ei@hackathontracker
+ .com
+DTSTAMP:20270102T182435Z
+DTSTART:20270203T093000Z
+DTEND:20270203T103000Z
+SUMMARY:Deadline: HackXelerate ’27 – National Level 24-Hour Hackathon
+DESCRIPTION:INR 40\,000\nCoimbatore\, Tamil Nadu\, India + online\nCloses F
+ eb 3\, 2027\, 10:30 AM UTC\nOfficial page: https://unstop.com/hackathons/h
+ ackxelerate-27-national-level-24-hour-hackathon-kpr-institution-of-enginee
+ ring-and-technology-1905339\nCheck the official rules for the exact closin
+ g time and time zone.\nDetails: https://hackathontracker.com/hackathons/ha
+ ckxelerate-27-national-level-24-hour-hackathon-1y7ei/
+URL:https://unstop.com/hackathons/hackxelerate-27-national-level-24-hour-ha
+ ckathon-kpr-institution-of-engineering-and-technology-1905339
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: HackXelerate ’27 – National Level 24-Hour Hack
+ athon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

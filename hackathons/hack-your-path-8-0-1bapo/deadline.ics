@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hack Your Path 8.0
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hack-your-path-8-0-1bapo@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270115T093034Z
+DTEND:20270115T103034Z
+SUMMARY:Deadline: Hack Your Path 8.0
+DESCRIPTION:INR 53\,000\nMedchal\, Telangana\, India\nCloses Jan 15\, 2027\
+ , 10:30 AM UTC\nOfficial page: https://unstop.com/hackathons/hack-your-pat
+ h-80-hyderabad-institute-of-technology-and-management-hitm-hyderabad-18991
+ 91\nCheck the official rules for the exact closing time and time zone.\nDe
+ tails: https://hackathontracker.com/hackathons/hack-your-path-8-0-1bapo/
+URL:https://unstop.com/hackathons/hack-your-path-80-hyderabad-institute-of-
+ technology-and-management-hitm-hyderabad-1899191
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Hack Your Path 8.0
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

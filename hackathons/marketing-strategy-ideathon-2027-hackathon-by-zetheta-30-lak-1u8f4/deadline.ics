@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Marketing Strategy IdeaThon 2027 | Hackathon by Zetheta | ₹3
+ 0 Lakhs Worth of Internship Stipends
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:marketing-strategy-ideathon-2027-hackathon-by-zetheta-30-lak-1u8f4@hack
+ athontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270113T173000Z
+DTEND:20270113T183000Z
+SUMMARY:Deadline: Marketing Strategy IdeaThon 2027 | Hackathon by Zetheta |
+  ₹30 Lakhs Worth of Internship Stipends
+DESCRIPTION:INR 3\,000\,000\nOnline\nCloses Jan 13\, 2027\, 6:30 PM UTC\nOf
+ ficial page: https://unstop.com/hackathons/marketing-strategy-ideathon-202
+ 7-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algo
+ rith-1897053\nCheck the official rules for the exact closing time and time
+  zone.\nDetails: https://hackathontracker.com/hackathons/marketing-strateg
+ y-ideathon-2027-hackathon-by-zetheta-30-lak-1u8f4/
+URL:https://unstop.com/hackathons/marketing-strategy-ideathon-2027-hackatho
+ n-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorith-18970
+ 53
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Marketing Strategy IdeaThon 2027 | Hackathon by Ze
+ theta | ₹30 Lakhs Worth of Internship Stipends
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

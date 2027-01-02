@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FirstCheq's Build with AI challenge || Entrepreneurship Cell
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:firstcheq-s-build-with-ai-challenge-entrepreneurship-cell-ywsgo@hackath
+ ontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270109T173000Z
+DTEND:20270109T183000Z
+SUMMARY:Deadline: FirstCheq's Build with AI challenge || Entrepreneurship C
+ ell
+DESCRIPTION:Mumbai\, Maharashtra\, India + online\nCloses Jan 9\, 2027\, 6:
+ 30 PM UTC\nOfficial page: https://unstop.com/hackathons/firstcheqs-build-w
+ ith-ai-challenge-entrepreneurship-cel-e-cell-iit-bombay-1892683\nCheck the
+  official rules for the exact closing time and time zone.\nDetails: https:
+ //hackathontracker.com/hackathons/firstcheq-s-build-with-ai-challenge-entr
+ epreneurship-cell-ywsgo/
+URL:https://unstop.com/hackathons/firstcheqs-build-with-ai-challenge-entrep
+ reneurship-cel-e-cell-iit-bombay-1892683
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: FirstCheq's Build with AI challenge || Entrepreneu
+ rship Cell
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

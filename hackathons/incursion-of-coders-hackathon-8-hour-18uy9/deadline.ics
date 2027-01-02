@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Incursion of Coders -Hackathon (8 Hour)
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:incursion-of-coders-hackathon-8-hour-18uy9@hackathontracker.com
+DTSTAMP:20270102T182434Z
+DTSTART:20270104T093000Z
+DTEND:20270104T103000Z
+SUMMARY:Deadline: Incursion of Coders -Hackathon (8 Hour)
+DESCRIPTION:Ujjain\, Madhya Pradesh\, India\nCloses Jan 4\, 2027\, 10:30 AM
+  UTC\nOfficial page: https://incursion-of-coders-hackathon-hour.devfolio.c
+ o/\nCheck the official rules for the exact closing time and time zone.\nDe
+ tails: https://hackathontracker.com/hackathons/incursion-of-coders-hackath
+ on-8-hour-18uy9/
+URL:https://incursion-of-coders-hackathon-hour.devfolio.co/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Incursion of Coders -Hackathon (8 Hour)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Stupid Ideas Hackathon (NYC W27)
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:stupid-ideas-hackathon-nyc-w27-qgku6@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Deadline: Stupid Ideas Hackathon (NYC W27)
+DESCRIPTION:$375 in prizes\nNew York\nOfficial page: https://stupideas-nyc-
+ w27.devpost.com/\nCheck the official rules for the exact closing time and 
+ time zone.\nDetails: https://hackathontracker.com/hackathons/stupid-ideas-
+ hackathon-nyc-w27-qgku6/
+URL:https://stupideas-nyc-w27.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Stupid Ideas Hackathon (NYC W27)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

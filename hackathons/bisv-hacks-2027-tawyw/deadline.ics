@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BISV Hacks 2027
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:bisv-hacks-2027-tawyw@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Deadline: BISV Hacks 2027
+DESCRIPTION:$250 in prizes\nBASIS Independent Silicon Valley\nOfficial page
+ : https://bisv-hacks-2027.devpost.com/\nCheck the official rules for the e
+ xact closing time and time zone.\nDetails: https://hackathontracker.com/ha
+ ckathons/bisv-hacks-2027-tawyw/
+URL:https://bisv-hacks-2027.devpost.com/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: BISV Hacks 2027
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AndroForge '27
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:androforge-27-1qpmo@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270108T185800Z
+DTEND:20270108T195800Z
+SUMMARY:Deadline: AndroForge '27
+DESCRIPTION:Online\nCloses Jan 8\, 2027\, 7:58 PM UTC\nOfficial page: https
+ ://unstop.com/hackathons/androforge-27-andropedia-community-srmistrmp-1882
+ 664\nCheck the official rules for the exact closing time and time zone.\nD
+ etails: https://hackathontracker.com/hackathons/androforge-27-1qpmo/
+URL:https://unstop.com/hackathons/androforge-27-andropedia-community-srmist
+ rmp-1882664
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: AndroForge '27
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

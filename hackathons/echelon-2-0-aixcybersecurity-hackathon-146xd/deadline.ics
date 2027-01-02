@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Echelon 2.0 AIxCyberSecurity Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:echelon-2-0-aixcybersecurity-hackathon-146xd@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270321T172900Z
+DTEND:20270321T182900Z
+SUMMARY:Deadline: Echelon 2.0 AIxCyberSecurity Hackathon
+DESCRIPTION:Surat\, Gujarat\, India + online\nCloses Mar 21\, 2027\, 6:29 P
+ M UTC\nOfficial page: https://unstop.com/hackathons/echelon-20-aixcybersec
+ urity-hackathon-acm-nit-surat-1903911\nCheck the official rules for the ex
+ act closing time and time zone.\nDetails: https://hackathontracker.com/hac
+ kathons/echelon-2-0-aixcybersecurity-hackathon-146xd/
+URL:https://unstop.com/hackathons/echelon-20-aixcybersecurity-hackathon-acm
+ -nit-surat-1903911
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Echelon 2.0 AIxCyberSecurity Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

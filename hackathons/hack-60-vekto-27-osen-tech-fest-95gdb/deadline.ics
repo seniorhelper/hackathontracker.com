@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HACK 60 | VEKTO ’27 × OSEN Tech Fest
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:hack-60-vekto-27-osen-tech-fest-95gdb@hackathontracker.com
+DTSTAMP:20270102T182435Z
+DTSTART:20270112T172900Z
+DTEND:20270112T182900Z
+SUMMARY:Deadline: HACK 60 | VEKTO ’27 × OSEN Tech Fest
+DESCRIPTION:INR 350\,000\nThiruvananthapuram\, Kerala\, India\nCloses Jan 1
+ 2\, 2027\, 6:29 PM UTC\nOfficial page: https://unstop.com/hackathons/hack-
+ 60-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-gove
+ rnment-polytechnic-college-att-1909294\nCheck the official rules for the e
+ xact closing time and time zone.\nDetails: https://hackathontracker.com/ha
+ ckathons/hack-60-vekto-27-osen-tech-fest-95gdb/
+URL:https://unstop.com/hackathons/hack-60-vekto-27-osen-tech-fest-vekto-27-
+ osen-kerala-state-level-tech-fest-government-polytechnic-college-att-19092
+ 94
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: HACK 60 | VEKTO ’27 × OSEN Tech Fest
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

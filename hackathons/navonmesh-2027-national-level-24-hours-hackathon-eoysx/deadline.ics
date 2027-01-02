@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hackathon Tracker//hackathontracker.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Navonmesh 2027 National Level 24 Hours Hackathon
+X-WR-CALDESC:Hackathon deadlines from hackathontracker.com. Always confirm 
+ the exact time on the official page.
+BEGIN:VEVENT
+UID:navonmesh-2027-national-level-24-hours-hackathon-eoysx@hackathontracker
+ .com
+DTSTAMP:20270102T182435Z
+DTSTART:20270227T113000Z
+DTEND:20270227T123000Z
+SUMMARY:Deadline: Navonmesh 2027 National Level 24 Hours Hackathon
+DESCRIPTION:INR 300\,000\nPune\, Maharashtra\, India\nCloses Feb 27\, 2027\
+ , 12:30 PM UTC\nOfficial page: https://unstop.com/hackathons/navonmesh-27-
+ mes-institute-of-management-career-courses-imcc-pune-1906321\nCheck the of
+ ficial rules for the exact closing time and time zone.\nDetails: https://h
+ ackathontracker.com/hackathons/navonmesh-2027-national-level-24-hours-hack
+ athon-eoysx/
+URL:https://unstop.com/hackathons/navonmesh-27-mes-institute-of-management-
+ career-courses-imcc-pune-1906321
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:3 days left: Navonmesh 2027 National Level 24 Hours Hackathon
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
